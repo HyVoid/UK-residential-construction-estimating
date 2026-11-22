@@ -18,6 +18,18 @@
 >
 > [📥 Download the Plug-and-Play UK Builders Estimating & Job Costing Excel Template (Auto-Formula Workbook + 30-Day Guarantee)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
 
+
+## Questions, Feedback & Product Updates
+
+This costing tool is designed around UK residential building quotes, measured work, trade costs, and client-facing estimates. Feedback from builders and estimators helps identify where a work section, rate assumption, or quotation workflow needs clarification.
+
+- **Questions & workflow fit:** [Ask about measurements, Schedule of Works, labour and material costs, subcontractors, preliminaries, or builder's quotes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+- **Ideas & improvements:** [Suggest missing residential work sections, cost rules, quote outputs, or usability improvements](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+- **Report a technical problem:** [Open the UK residential costing issue form](https://github.com/HyVoid/uk-residential-costing-software/issues/new?template=bug-report.yml).
+- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+When describing a costing issue, mention the relevant work section, measurement/unit, rate input, and expected versus actual result. Use anonymized quantities and rates; do not share live client quotations, addresses, supplier prices, or confidential project documents.
+
 ---
 
 ## What It Helps You Track: Construction Estimating Pain Points & Automated Spreadsheet Solutions
