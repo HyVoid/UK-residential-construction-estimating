@@ -14,7 +14,7 @@
 > **Web Calculator:** Free online tool for quick single-job testing.  
 > **Excel Workbook:** Full offline template for unlimited quotes, backed by a 30-day money-back guarantee.  
 >
-> [🌐 Launch the Free Online UK Construction Estimating & Extension Cost Calculator (Instant Browser Demo)](https://hyvoid.github.io/uk-residential-costing-software/)
+> [🌐 Launch the Free Online UK Construction Estimating & Extension Cost Calculator (Instant Browser Demo)](https://hyvoid.github.io/UK-residential-construction-estimating/)
 >
 > [📥 Download the Plug-and-Play UK Builders Estimating & Job Costing Excel Template (Auto-Formula Workbook + 30-Day Guarantee)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
 
@@ -152,7 +152,7 @@ You do not need an accounting degree to run a profitable building company, becau
 I design practical, plug-and-play business decision tools and automated Excel templates for operators who want clear commercial answers without complex software setup or manual formula maintenance. Every template is built around a single goal: **paste your raw numbers and get decision-ready financial clarity in 1 minute.**
 
 - [📥 **Download the UK Residential Construction Estimating & Job Costing Excel Template (Includes 30-Day Money-Back Guarantee)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
-- [🌐 **Try the Free Browser-Based UK Construction Costing Calculator First**](https://hyvoid.github.io/uk-residential-costing-software/)
+- [🌐 **Try the Free Browser-Based UK Construction Costing Calculator First**](https://hyvoid.github.io/UK-residential-construction-estimating/)
 - [🛠️ **Browse All Plug-and-Play Excel Costing Engines, Cash Flow Dashboards & Estimating Toolkits at Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
 
 ---
