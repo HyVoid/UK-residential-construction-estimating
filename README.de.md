@@ -1,201 +1,242 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Excel-Vorlage für die Baukalkulation im britischen Wohnungsbau, Kostenkalkulationstabelle für Bauunternehmer und kostenloser Angebotsrechner für Hausanbauten
-<img width="1116" height="790" alt="image" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
-
+# Excel-Vorlage für die Baukalkulation im britischen Wohnungsbau, Kostenkalkulationstabelle für Bauunternehmer & kostenloser Angebotsrechner für Hausanbauten
+<img width="1116" height="790" alt="UK Residential Construction Estimating Excel Template Dashboard" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%7C%20Plug--and--Play%20Excel-emerald.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%7C%20Local%20Excel-emerald.svg)](#)
+[![Pricing](https://img.shields.io/badge/Pricing-One--Time%20Purchase%20%C2%B7%20No%20SaaS-2251FF.svg)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
 [![Audience](https://img.shields.io/badge/Built%20For-UK%20Builders%2C%20Trades%20%26%20First--Time%20Estimators-orange.svg)](#)
 
-**Eine sofort einsatzbereite Excel-Vorlage für die Baukalkulation im britischen Wohnungsbau, eine Kostenkalkulationstabelle für Bauunternehmer und ein kostenloser Online-Bauangebotsrechner. Entwickelt für lokale Bauunternehmer, Handwerksbetriebe, Bauträger und Einsteiger, die Maße aus Architekturzeichnungen in einer Minute in präzise Arbeits- und Materialaufstellungen, Preisvergleiche für Nachunternehmer und kundenfertige Bauangebote verwandeln müssen. Keinerlei Formeleinrichtung erforderlich.**
+**Hören Sie auf, bei Hausanbauten und Dachausbauten £4.000+ durch übersehenen Verschnitt, nicht verrechnete Container/Gerüste und Sonntagabend-Spreadsheet-Rätselraten zu verlieren.** Diese Plug-and-Play-**Excel-Vorlage für die Baukalkulation im britischen Wohnungsbau** und der **kostenlose Online-Bauangebotsrechner** verwandeln rohe Architekturmaße in Minuten in genaue Aufschlüsselungen für Arbeit, Material und Nachunternehmer – plus ein sauberes, kundenfertiges Bauangebot. Keine Formel-Einrichtung erforderlich.
 
-> **Sofortiger Zugriff im Browser • Kein Formelziehen mehr • Vorkonfigurierte automatische Zuordnungsregeln**  
-> **Web-Rechner:** Kostenloses Online-Tool zum schnellen Testen eines einzelnen Auftrags.  
-> **Excel-Arbeitsmappe:** Vollständige Offline-Vorlage für unbegrenzt viele Angebote, abgesichert durch eine 30-Tage-Geld-zurück-Garantie.  
+> ### Wählen Sie, wie Sie starten möchten
 >
-> [🌐 Den kostenlosen Online-Rechner für Baukalkulation und Anbaukosten in Großbritannien starten (sofortige Browser-Demo)](https://hyvoid.github.io/uk-residential-costing-software/)
->
-> [📥 Die sofort einsatzbereite Excel-Vorlage für Baukalkulation und Auftragskostenrechnung britischer Bauunternehmer herunterladen (Arbeitsmappe mit Auto-Formeln + 30-Tage-Garantie)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+> - **Option 1 — Laden Sie die vollständige wiederverwendbare lokale Excel-Arbeitsmappe herunter (Einmalkauf · 30-Tage-Geld-zurück-Garantie):** [Holen Sie sich die komplette 8-Tab-Excel-Vorlage für Baukalkulation & Auftragskostenrechnung britischer Bauunternehmer auf Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README) — vorbefüllt mit selbstaktualisierenden Formeln, wiederverwendbar für unbegrenzt viele Ausschreibungen, 100 % offline für kommerzielle Vertraulichkeit, ohne monatliche SaaS-Abonnements.
+> - **Option 2 — Testen Sie zuerst den kostenlosen Browser-Rechner (keine Anmeldung, sofortiger Test):** [Starten Sie den kostenlosen Online-Rechner für Baukalkulation & Anbaukosten im Vereinigten Königreich](https://hyvoid.github.io/UK-residential-construction-estimating/), um direkt in Ihrem Browser eine schnelle Einzelprojekt-Schätzung durchzuführen.
+> - **Neu bei Theseus Workshop? Testen Sie unsere Offline-Excel-Qualität zuerst für £0:** Holen Sie sich unsere Begleitvorlage **[Kostenlose (0 £+ „Zahlen Sie, was Sie wollen") Monats-CVR- & Accruals-Excel-Vorlage für Bauunternehmen](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** und sehen Sie, wie unsere Plug-and-Play-Arbeitsmappen auf Ihrem Desktop laufen, bevor Sie Ihren Kalkulations-Workflow aufrüsten.
 
 ---
 
-## Was Sie damit verfolgen: Schmerzpunkte der Baukalkulation und automatisierte Tabellenlösungen
+## Der vollständige Baugewinn-Workflow: Vor dem Bau richtig kalkulieren → Ihre Marge auf der Baustelle schützen
 
-Die meisten Bauangebote verlieren Geld, weil gewöhnliche Tabellenkalkulationen physische Maße mit groben Schätzungen vermischen. Diese **Excel-Vorlage für Leistungsverzeichnis (BOQ) und Arbeitsplan** erfasst jeden Kostentreiber automatisch, sodass Einsteiger und ausgelastete Bauunternehmer Aufträge schon beim ersten Versuch korrekt kalkulieren.
+Die meisten heimischen Bauunternehmer leiden unter einem zweiteiligen Gewinnleck: Sie **kalkulieren Aufträge vor der Unterschrift zu niedrig**, weil Verschnitt und Baustellengemeinkosten übersehen werden, und dann **verlieren sie den echten Gewinn während der Bauausführung aus den Augen**, weil Lieferantenrechnungen dem Baufortschritt hinterherhinken.
 
-| Schmerzpunkt der Baukalkulation (häufige Suchanfrage) | Automatisierte Lösung in der Kostenkalkulationstabelle für Bauunternehmer |
-| :--- | :--- |
-| **Rechner für Aufschlag vs. Gewinnmarge des Bauunternehmers** | Trennt direkte Gewerkekosten, Baustellengemeinkosten, Geschäftsgemeinkosten und Risikorücklage von Ihrem Gewinnziel, sodass aus einem kalkulierten Aufschlag nie ein Cashflow-Verlust auf der Baustelle wird. |
-| **Vergleich von Nachunternehmerangeboten und Wechsel der Sätze** | Vergleicht, wie sich ein Wechsel der Gewerke-Teams (zum Beispiel örtliche Maurer gegenüber regionalen Tiefbau-Nachunternehmern) auf die Gesamtauftragskosten und den Nettogewinn bei exakt denselben Zeichnungsmaßen auswirkt. |
-| **Aufschlüsselung nach Arbeit, Material, Gerätemiete und Nachunternehmern** | Verfolgt exakte Aufteilungen auf Pfund und Pence über Arbeit, Baumaterialien, Spezialnachunternehmer und Geräte-/Werkzeugmiete für jede Phase des Wohnungsbaus. |
-| **Rechner für Verschnitt bei Mauerwerk, Holz und Dachziegeln** | Berechnet auf Positionsebene die zusätzlichen Einkaufsmengen für Zuschnittverschnitt und Bruch auf der Baustelle (etwa 10 % bei Vormauerziegeln oder 7 % bei Konstruktionsholz), bevor Sie Ihre Materialliste bepreisen. |
-| **Kostendeckung für Baustellengemeinkosten und Overhead** | Erfasst Muldenmiete, Gerüstbau, mobile Toiletten, Heras-Bauzäune und Baustellenleitungskosten und verteilt sie anschließend auf die Arbeitspositionen, sodass Kunden Ihr Betriebsbudget nicht wegverhandeln können. |
-| **Generator für Kundenangebote vs. versteckte Gewerkekosten** | Erzeugt eine saubere, eigentümergerechte Angebotsaufstellung, die Ihre internen Tagessätze der Nachunternehmer, Materialansätze und Gewinnprozentsätze verbirgt, während Ihre interne Summe bis auf 0,01 £ übereinstimmt. |
-| **Fehlersichere BOQ-Abstimmung und Warnungen bei fehlenden Preisen** | Markiert automatisch unbepreiste Mengenermittlungs-Codes, Gewerkesätze mit Nullwert oder Summenabweichungen, damit Sie nie ein unterbewertetes Bauangebot versenden. |
+Diese beiden schlanken Theseus-Workshop-Excel-Arbeitsmappen fügen sich zu einem sauberen, durchgängigen kommerziellen Workflow zusammen – ganz ohne £150/Monat für aufgeblähte Bau-ERP-Software:
 
----
+| Projektphase | Toolkit | Was es schützt | Zugang |
+| :--- | :--- | :--- | :--- |
+| **Phase 1: Kalkulation & Angebot vor Vertragsabschluss** *(Diese Arbeitsmappe)* | **Excel-Kalkulations- & Angebots-Engine für den britischen Wohnungsbau** | Sichert positionsgenaue Verschnitte, Nachunternehmer-Ratenvergleiche, verrechnete Baustellengemeinkosten, Break-even-Untergrenze und ein eigenheimtaugliches PDF-Angebot ein – **bevor Sie den Auftrag gewinnen**. | **[Einmalkauf · 30-Tage-Garantie](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)** |
+| **Phase 2: Monatliche Kostenkontrolle auf der Baustelle** *(Kostenlose Begleitvorlage)* | **Monatlicher Bau-CVR- & Baustellen-Rückstellungs-Tracker** | Nimmt Ihre erfolgreiche Basismarge aus Phase 1 und gleicht gebuchte Kosten, abgerechnete Baustellenrückstellungen, Nachtragsrisiken und Estimate at Completion (EAC) **jeden Monat auf der Baustelle** ab. | **[Kostenlos (0 £+ Zahl nach eigenem Ermessen)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** |
 
-## Schnellstart-Anleitung: Wie Sie einen Bauauftrag kalkulieren und in 1 Minute ein Kundenangebot erstellen
-
-Sie benötigen weder eine Ausbildung als Baukostenplaner noch Excel-Kenntnisse, um eine professionelle Baukostenanalyse durchzuführen. Folgen Sie diesen 4 Schritten, um einen Hausanbau, einen Dachausbau oder eine Komplettsanierung zu kalkulieren:
-
-1. **Gewerkesätze und Zielgewinnmarge auswählen (`01_Setup`)**: Öffnen Sie den Einrichtungsreiter und wählen Sie Ihr aktives Preispräferenzprofil für Gewerke aus dem Dropdown-Menü. Geben Sie Ihre Zielwerte für **Overhead & Profit (OHP %)**, **Risikozuschlag %**, den **Modus zur Deckung der Baustellengemeinkosten** und den **britischen VAT-Satz** ein.
-2. **Baumengen kopieren und einfügen (`04_Project_Estimate`)**: Fügen Sie Ihre Positionscodes (`Takeoff_Item_Code`) und Zeichnungsmaße (`Measured_Quantity`) direkt in das Blatt ein. Die vorkonfigurierte Berechnungsengine ordnet jede Position automatisch ihren Sätzen für Arbeit, Material, Geräte und Verschnitt zu.
-3. **Baustellengemeinkosten und Kundenzulagen hinzufügen (`05_Adjustments`)**: Tragen Sie projektspezifische Kosten für die Baustelleneinrichtung (Gerüstwochen, Abfuhr-Mulden, temporäre Sozialeinrichtungen) und Zulagen des Eigentümers (Küchenelemente, Sanitärkeramik fürs Bad, Falttüren) ein.
-4. **Ihre 1-Minuten-Gewinnübersicht prüfen und das Kundenangebot exportieren (von `06` bis `08`)**: Prüfen Sie Ihre tatsächliche Gewinnschwelle und Ihren Netto-Cashgewinn in `06_Internal_Estimate`, bestätigen Sie die grünen Prüfsignale in `08_Checks` und drucken Sie das eigentümergerechte Angebot aus `07_Customer_Estimate` direkt als PDF.
-
-### Warum ausgelastete Bauunternehmer von der Web-Demo zur wiederverwendbaren Excel-Vorlage wechseln
-
-Die Baukostenrechnung ist im Hintergrund komplex, doch **diese Excel-Arbeitsmappe enthält bereits jede Nachschlageregel, jeden Verschnittfaktor und jede dynamische Spill-Formel vorkonfiguriert und fest verankert**.
-
-Sie müssen nie eine Formel schreiben, einen defekten `VLOOKUP` reparieren oder auch nur die Zellecke doppelklicken, um Formeln eine Spalte hinunterzuziehen. Laden Sie die Datei auf Ihren Desktop, **kopieren Sie Ihre eigenen Auftragsmaße hinein** und erhalten Sie mit einem Klick eine vollständige kaufmännische Aufschlüsselung:
-- **1 Minute bis zur professionellen Kostenanalyse**: Von rohen Zahlen aus Architekturzeichnungen zu einem vollständig geprüften Angebot, ohne einen freiberuflichen Kalkulator zu beauftragen.
-- **1 Minute bis zu klaren Entscheidungsprioritäten**: Erkennen Sie sofort, welche Gewerkepakete oder Materialverschnittfaktoren Ihre Marge aufzehren, bevor Sie einen Festpreisvertrag unterschreiben.
-- **Gemacht für die Hochsaison im Bau**: Verbringen Sie Ihre Abende mit Erholung oder der Akquise neuer Kunden, statt mit defekten Tabellen zu kämpfen. Nachdem Sie einen einzelnen Auftrag in der Browser-App getestet haben, nutzen Sie die Excel-Datei auf dem Desktop, um Ihre Satzbibliothek für unbegrenzt viele Ausschreibungen zu speichern, zu duplizieren und wiederzuverwenden.
-
-> [📥 Die wiederverwendbare Excel-Arbeitsmappe für die Baukalkulation in Großbritannien holen — Daten einfügen für automatisierte Auftragskostenrechnung in 1 Minute](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+> **Nutzen Sie bereits unsere kostenlose Monats-CVR- & Rückstellungsvorlage?** Ein monatlicher CVR-Bericht kann Ihre Zielmarge nur schützen, wenn Ihre **ursprüngliche Ausschreibungsbasis** von Anfang an korrekt kalkuliert wurde. Diese Kalkulationsarbeitsmappe baut diese massiv sichere Basis in Minuten auf – damit Sie nie bereits im Minus in ein Bauprojekt starten.
 
 ---
 
-## Vergleich der Baukalkulationstabellen: Manuelle Excel-Angebote vs. automatisierte BOQ-Kalkulationsengine
+## Was dieses Tool verfolgt: Schmerzpunkte der Baukalkulation & automatisierte Tabellenlösungen
 
-| Aufgabe bei Angebotserstellung und Auftragskostenrechnung | Standardmäßige leere Excel-Tabellen und manuelle Angebote | Automatisierte Excel-Vorlage für die Kostenrechnung im britischen Wohnungsbau |
+Die meisten Bauangebote verlieren Geld, weil Standard-Tabellen physische Maße mit groben Schätzungen vermischen. Diese **Excel-Vorlage für Leistungsverzeichnis (BOQ) und Arbeitsprogramm (Schedule of Works)** verfolgt jeden Kostentreiber automatisch, damit Einsteiger und ausgelastete Bauunternehmer Aufträge präzise kalkulieren können – und dem Kunden beim ersten Versuch ein schlagkräftiges, selbstbewusstes Angebot übergeben.
+
+| Schmerzpunkt der Baukalkulation (häufige Suchanfrage) | Automatisierte Lösung in der Kostenkalkulationstabelle | Sofortiger kommerzieller Gewinn für Sie |
 | :--- | :--- | :--- |
-| **Aktualisierung von Nachunternehmersätzen für eine Ausschreibung** | Erfordert das händische Eintippen neuer Arbeits- und Materialpreise in Dutzende Zeilen sowie die erneute Prüfung jeder `SUM`-Formel. | Wechseln Sie das Bauunternehmer-Dropdown in `01_Setup`, um alle Zeilen für Tiefbau, Mauerwerk, Zimmerarbeiten und M&E in unter 1 Sekunde neu zu bepreisen. |
-| **Berechnung von Verschnitt und Bruch beim Materialzuschnitt** | Wendet einen einzigen groben Prozentsatz am Ende des Angebots an, wodurch Positionen mit hohem Verschnitt wie Vormauerziegel, Feinsteinzeugfliesen und C24-Holzbalken unterfinanziert bleiben. | Wendet positionsspezifische Verschnittfaktoren auf die Rohmaße an, bevor diese mit den Einheitspreisen der Lieferanten multipliziert werden. |
-| **Absicherung von Gerüstbau, Muldenmiete und Gemeinkosten** | Führt Gerüstbau, Mulden und Bauaufsicht als separate Zeilen am Ende auf und lädt Eigentümer dazu ein, diese bei Preisverhandlungen zu streichen. | Rechnet Baustellengemeinkosten und Overhead mathematisch in die abrechenbaren Einheitspreise der Gewerke ein, sodass jeder gebaute Quadratmeter Ihre laufenden Baustellenkosten deckt. |
-| **Hinzufügen neuer Positionen zum Arbeitsplan** | Das Einfügen von Zeilen mitten im Blatt beschädigt häufig Zellbezüge oder lässt neue Positionen außerhalb des endgültigen Summenbereichs. | Verwendet moderne dynamische Array-Formeln von Microsoft 365 / Excel 2021+, die sich automatisch erweitern, sobald Sie neue Zeilen einfügen. |
-| **Erstellung einer eigentümergerechten Angebotsaufstellung** | Kostet Stunden des Löschens interner Margenspalten über „Speichern unter“ und riskiert, dass Ihre Kostenbasis versehentlich an den Kunden gelangt. | Erzeugt automatisch einen separaten, kundensicheren Angebotsreiter, während Ihre Gewerkesätze und Gewinnziele streng vertraulich bleiben. |
+| **Aufschlag vs. Gewinnmargen-Rechner für Bauunternehmer** | Trennt direkte Gewerbekosten, Baustellengemeinkosten, Betriebs-Overhead und Risikorücklage von Ihrem Gewinnziel | Kennen Sie Ihre exakte Break-even-Untergrenze in Pfund (£), damit ein kalkulierter Aufschlag nie zu einem Liquiditätsverlust auf der Baustelle wird |
+| **Nachunternehmer-Angebotsvergleich & Ratenwechsel** | Wechselt aktive Gewerke-Preisprofile über Arbeit, Material, Nachunternehmer und Geräte auf exakt denselben Maßen | Vergleichen Sie zwei Maurer- oder Erdarbeiten-Angebote in 1 Sekunde – ohne eine einzige Zeile neu zu tippen |
+| **Verschnittrechner für Mauerwerk, Holz & Dachziegel** | Berechnet zusätzliche Einkaufsmengen auf Positionsebene für Schnittverluste und Bruch (z. B. 10 % bei Verblendsteinen, 7 % bei Holz) | Zahlen Sie nicht mehr £3.000–£6.000 aus eigener Tasche für zusätzliche Steine, Ziegel und Holzschnittrückstände |
+| **Rückdeckung von Baustellengemeinkosten & Overhead** | Erfasst Containermiete, Gerüste, mobile Toiletten, Heras-Zäune und Baustellenleitung und verteilt sie über abrechenbare Positionen | Stoppen Sie Eigenheimbesitzer darin, Ihre Gerüst- oder Container-Positionen bei Preisverhandlungen durchzustreichen |
+| **Kunden-Angebotsgenerator vs. versteckte Gewerbekosten** | Erstellt einen sauberen, eigenheimtauglichen Angebotsplan, der Ihre internen Tagessätze, Zuschläge und Gewinnprozente verbirgt | Wirken Sie wie ein etablierter Auftragnehmer, während Ihre internen Kostensumme auf £0,01 übereinstimmt |
+| **Fehlerfreie BOQ-Abstimmung & Warnungen bei fehlenden Preisen** | Markiert automatisch nicht kalkulierte Aufmaßcodes, Null-Raten oder Bilanzabweichungen in `08_Checks` | Versenden Sie Festpreisangebote mit grünen Audit-Checks, statt zu beten, dass Sie keine `SUM`-Formel zerstört haben |
+
+---
+
+## Tabellen-Vorschau
+
+Möchten Sie Layout, Ratenbibliothek, internen Gewinnwasserfall und die kundensichere Angebots-Tabelle vor dem Download prüfen? Sehen Sie sich die Arbeitsmappe in Google Sheets an:
+
+**[Live-Tabellen-Vorschau auf Google Sheets ansehen](https://docs.google.com/spreadsheets/d/1ZHLhSVekkB-s3p9X6T03heVHA71k5-Sp/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Hinweis zur Kompatibilität:** Die Google-Sheets-Vorschau kann gelegentlich `#NAME?`-Fehler oder Formelwarnungen zeigen, da dynamische Arrays zwischen Google Sheets und Microsoft Excel unterschiedlich funktionieren. Dies sind reine Vorschau-Artefakte und treten in der heruntergeladenen `.xlsx`-Datei nicht auf. Öffnen Sie die vollständige Arbeitsmappe in Microsoft 365, Excel 2021/2024 oder modernem WPS für die volle automatisierte Funktionalität.
+
+---
+
+## Schnellstart-Tutorial: Bauauftrag kalkulieren & Kundenangebot in 4 einfachen Schritten erstellen
+
+Sie brauchen keine Sachverständigenausbildung oder fortgeschrittene Excel-Kenntnisse, um ein belastbares Bauangebot zu erstellen. Jede Nachschlageregel, jeder Verschnittmultiplikator und jedes dynamische Spill-Array ist bereits vorbefüllt und aktualisiert sich selbst:
+
+1. **Wählen Sie Ihre Gewerkeraten & Zielgewinnmarge (`01_Setup`)**: Wählen Sie Ihr aktives Gewerke-Preisprofil aus dem Dropdown-Menü. Geben Sie Ihre Ziel-**Gemeinkosten & Gewinn (OHP %)**, **Rücklage %**, **Baustellengemeinkosten-Modus** und **UK-Umsatzsteuersatz** ein.
+2. **Kopieren und fügen Sie Ihre Baumengen ein (`04_Project_Estimate`)**: Fügen Sie Ihre Positions-Codes (`Takeoff_Item_Code`) und Zeichnungsmaße (`Measured_Quantity`) direkt in die Tabelle ein. Die Engine ordnet automatisch jede Zeile ihrer Arbeits-, Material-, Geräte- und positionsgenauen Verschnittrate zu.
+3. **Fügen Sie Baustellengemeinkosten & Kunden-Zuschlagssummen hinzu (`05_Adjustments`)**: Geben Sie auftragsspezifische Baustelleneinrichtungskosten (Gerüstwochen, Abfuhr-Container, temporäre Sozialräume) und Eigenheim-Zuschläge (Küchenschränke, Sanitärkeramik, Falttüren) ein.
+4. **Prüfen Sie Ihre Gewinngrenze & exportieren Sie das Kundenangebot (`06` bis `08`)**: Bestätigen Sie Ihre Break-even-Untergrenze und den Nettobargewinn in `06_Internal_Estimate`, prüfen Sie alle grünen Audit-Lichter in `08_Checks` und drucken Sie den kundensicheren Plan aus `07_Customer_Estimate` direkt als PDF.
+
+---
+
+## Kostenlose Web-Demo vs. vollständige wiederverwendbare lokale Excel-Arbeitsmappe
+
+Die Browser-Demo ist für eine schnelle 60-Sekunden-Probefahrt gebaut. Wenn Sie aktive Wohnbauaufträge kalkulieren – und Ihre eigenen Gewerkeraten speichern, Nachunternehmer vergleichen und saubere Kundenangebote ohne monatliche Softwaregebühren exportieren möchten – steigen Sie auf die vollständige lokale Arbeitsmappe um:
+
+| Fähigkeit | Kostenloser Online-Web-Rechner | Vollständige lokale Excel-Arbeitsmappe (**Einmalkauf · 30-Tage-Garantie**) |
+| :--- | :--- | :--- |
+| **Am besten für** | Schneller Einzelprojekt-Logikcheck im Browser | Unbegrenzte aktive Anbau-, Dachausbau- & Sanierungsangebote |
+| **Eigene Gewerke- & Nachunternehmer-Ratenbibliothek** | Feste Beispielraten | Unbegrenzt regionale Nachunternehmer-Ratenkarten speichern, bearbeiten und wechseln |
+| **Materialverschnitt & Overrides pro Position** | Einfache Demo | Volle 3-stufige Verschnitt-Engine (Manueller Override → Positionsmaster → Globaler Standard) |
+| **Desensibilisiertes Eigenheim-PDF-Angebot (`07_Customer_Estimate`)** | Nur Zusammenfassung | Kundensicherer Plan mit Gemeinkosten & OHP automatisch auf £0,01 verrechnet |
+| **6-Punkt-Fehlervermeidungs-Audit (`08_Checks`)** | Nicht enthalten | Erkennt automatisch fehlende Raten, unregistrierte Codes & Bilanzlücken |
+| **Kommerzielle Vertraulichkeit & laufende Kosten** | Browser-Sitzung | **100 % offline lokale Datei** — einmal zahlen, für immer wiederverwenden, keine SaaS-Gebühren |
+
+> **Eine übersehene Maurer-Verschnittzulage oder eine verhandelte Container-Position kostet £2.000–£5.000+.** Diese Plug-and-Play-Arbeitsmappe bezahlt sich bereits mit Ihrem allerersten Angebot selbst.
+>
+> **[📥 Laden Sie die vollständige Excel-Arbeitsmappe für die Baukalkulation im britischen Wohnungsbau herunter (Einmalkauf · 30-Tage-Geld-zurück-Garantie ohne Wenn und Aber)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)**
+
+---
+
+## Vergleich der Baukalkulationstabellen: Manuelle DIY-Angebote vs. automatisierte BOQ-Engine
+
+| Bauangebot & Auftragskosten-Aufgabe | Standard-Leere-Excel-Tabellen & manuelle Angebote | Automatisierte Excel-Vorlage für britische Wohnbaukosten |
+| :--- | :--- | :--- |
+| **Nachunternehmer-Raten innerhalb eines Angebots aktualisieren** | Neue Arbeits- und Materialpreise von Hand in Dutzende Zeilen tippen und beten, dass keine `SUM`-Formel bricht | Wechseln Sie den Auftragnehmer-Dropdown in `01_Setup`, um alle Erdarbeiten-, Mauerwerk-, Zimmerei- & HKLS-Zeilen in unter 1 Sekunde neu zu bepreisen |
+| **Material-Schnitt- & Bruchverschnitt berechnen** | Eine einzige grobe Prozentzahl unten anwenden und hochabfallende Positionen wie Verblendsteine, Porzellanfliesen und C24-Balken unterfinanzieren | Wendet positionsspezifische Verschnittmultiplikatoren auf Rohmaße an, bevor Lieferanten-Stückpreise multipliziert werden |
+| **Gerüste, Container & Prelims schützen** | Gerüste, Container und Baustellenleitung als separate Positionen unten auflisten – Kunden einladen, sie wegzuverhandeln | Zieht Baustellengemeinkosten und Overhead mathematisch in abrechenbare Gewerke-Stückpreise hinein, damit jeder gebaute m² Ihre Baustellenkosten deckt |
+| **Neue Arbeitsprogramm-Positionen hinzufügen** | Zeilen mitten im Blatt einfügen bricht oft Zellbezüge oder lässt neue Positionen außerhalb des Endsummenbereichs | Moderne Microsoft 365 / Excel 2021+ dynamische Array-Formeln erweitern sich automatisch, sobald Sie neue Zeilen einfügen |
+| **Eigenheimtauglichen Angebotsplan erstellen** | Stunden damit verbringen, interne Margenspalten über „Speichern unter" zu löschen, mit Risiko versehentlicher Offenlegung Ihrer Kostenbasis | Erstellt automatisch einen separaten, kundensicheren Angebots-Tab und hält Ihre Gewerkeraten und Gewinne strikt privat |
 
 ---
 
 ## Für wen das gedacht ist: Vorlagen für die Baukalkulation nach Rolle und Gewerk
 
-Dieses Tool ist für Menschen gedacht, die sofort verlässliche Bauzahlen benötigen, ohne wochenlang komplexe Unternehmens-Kalkulationssoftware zu erlernen:
+Diese Arbeitsmappe ist für praktische Profis gebaut, die **Großunternehmen-Kalkulationsgenauigkeit ohne monatelanges Lernen von Unternehmenssoftware** wollen:
 
-- **Kleine und lokale Bauunternehmer (`Builders Quote Template UK` & `Job Costing Spreadsheet`)**: Praktisch arbeitende Bauunternehmer, die Wohnbauaufträge zwischen 50.000 £ und 500.000 £ kalkulieren und eine schnelle, wiederholbare **Bauangebotsvorlage** brauchen, um den Nettogewinn vor der Unterzeichnung von JCT-Eigentümerverträgen festzuschreiben.
-- **Auftragnehmer für Hausanbauten und Dachausbauten (`House Extension Cost Calculator` & `Renovation Pricing Sheet`)**: Handwerksbetriebe, die eingeschossige rückwärtige Anbauten, zweigeschossige Umbauten, Drempel-Dachausbauten und Garagenumwandlungen anbieten und sofortige **Aufschlüsselungen der Arbeits- und Materialkosten** wünschen.
-- **Erstmalige Kalkulatoren und Handwerks-Nachunternehmer auf dem Weg zum Generalunternehmer (`Beginner Construction Estimating Spreadsheet`)**: Maurer, Zimmerleute und Bauunternehmer, die ihre ersten schlüsselfertigen Gesamtprojekte kalkulieren und eine strukturierte **Checkliste für den Arbeitsplan** benötigen, damit keine versteckten Baustellenkosten vergessen werden.
-- **Freiberufliche Kalkulatoren und junge Baukostenplaner (`BOQ Excel Template` & `Tender Schedule Workbook`)**: Kalkulationsfachleute, die mehrere regionale Preiskarten von Nachunternehmern verwalten und eine saubere, wartungsfreie **Arbeitsmappe zur Bepreisung von Leistungsverzeichnissen** wünschen.
-- **Selbstbauherren, Immobilien-Flipper und Eigenheimbesitzer (`House Building Cost Calculator` & `Refurbishment Budget Tracker`)**: Projektinhaber, die eine von Grund auf aufgebaute **Baukosten-Tabelle** wünschen, um Bauunternehmerangebote auf Plausibilität zu prüfen und fehlende Eventualpositionen zu erkennen, bevor die Arbeiten auf der Baustelle beginnen.
+- **Kleine & heimische Bauunternehmer (`Builders Quote Template UK` & `Job Costing Spreadsheet`)**: Praktisch arbeitende Bauunternehmer, die Wohnbauaufträge von £50.000–£500.000 kalkulieren und eine schnelle, wiederholbare **Bauangebotsvorlage** brauchen, um den Nettogewinn vor der Unterschrift unter JCT-Eigenheimverträgen zu sichern.
+- **Anbau- & Dachausbau-Auftragnehmer (`House Extension Cost Calculator` & `Renovation Pricing Sheet`)**: Gewerke-Auftragnehmer, die eingeschossige rückwärtige Anbauten, zweigeschossige Ummantelungsanbauten, Dachausbauten mit Gauben und Garagenumbauten kalkulieren und sofortige **Arbeits- und Materialkostenaufschlüsselungen** wollen.
+- **Erstmalige Kalkulatoren & Nachunternehmer auf dem Weg zur Generalunternehmerschaft (`Beginner Construction Estimating Spreadsheet`)**: Maurer, Zimmerer und Handwerker, die ihre ersten Turnkey-Projekte kalkulieren und eine strukturierte **Arbeitsprogramm-Checkliste** brauchen, damit keine versteckten Baustellenkosten vergessen werden.
+- **Freiberufliche Kalkulatoren & Junior-Bausachverständige (`BOQ Excel Template` & `Tender Schedule Workbook`)**: Kalkulationsprofis, die mehrere regionale Nachunternehmer-Ratenkarten verwalten und eine saubere, wartungsfreie **Leistungsverzeichnis-Kalkulationsarbeitsmappe** wollen.
+- **Selbstbauer, Immobilien-Flipper & Eigenheimbesitzer (`House Building Cost Calculator` & `Refurbishment Budget Tracker`)**: Projekteigentümer, die eine Bottom-up-**Baubudget-Tabelle** wollen, um Bauunternehmerangebote zu prüfen und fehlende Zuschlagssummen zu erkennen, bevor die Arbeiten auf der Baustelle beginnen.
 
-*Hinweis zum Anwendungsbereich*: Speziell entwickelt für den britischen Wohnungsbau, Anbauten, Sanierungen und Neubauten. Nicht vorgesehen für millionenschwere Tiefbau- und Fernstraßenverträge, Mehrbenutzer-Cloud-Buchhaltungs-ERPs oder Polygon-Mengenermittlung aus 3D-BIM-Modellen.
+*Geltungsbereich*: Speziell gebaut für den britischen Wohnungs- und Privatkundenbau, Anbauten, Sanierungen und Neubauten. Nicht gedacht für zivile Großprojekte mit Millionenbudgets, Multi-User-Cloud-ERPs oder 3D-BIM-Polygon-Aufmaße.
 
 ---
 
-## Praxisnahe Bauszenarien: Wie Einsteiger und ausgelastete Auftragnehmer Aufträge ohne Kalkulationserfahrung bepreisen
-
-Suchmaschinen und Branchenforen sind voll von Bauunternehmern, die fragen, wie sie Wohnbauaufträge schnell und ohne Unterbewertung kalkulieren können. So löst diese Vorlage die drei häufigsten Kalkulationsszenarien mit einfachen Kopieren-und-Einfügen-Aktionen:
+## Praxisnahe Bauszenarien: Wie ausgelastete Auftragnehmer Aufträge ohne Kalkulationsabteilung bepreisen
 
 ### Szenario 1: Kalkulation eines rückwärtigen Hausanbaus oder Dachausbaus in unter 15 Minuten
-Statt am Sonntagabend auf einen leeren Bildschirm zu starren, fügen Sie Ihre gemessenen Quadratmeter für Fundamente, zweischaliges Mauerwerk, Flachdach mit Aufdachdämmung und Gipsplattenverkleidung in `04_Project_Estimate` ein. Die Arbeitsmappe zieht automatisch die passenden Sätze für Arbeit, Material und Geräte heran, ergänzt den Verschnitt auf Positionsebene und erstellt sowohl Ihr internes Kostenblatt als auch das PDF-Angebot für den Eigentümer.
+Statt Sonntagabend vor einem leeren Bildschirm zu starren, fügen Sie Ihre gemessenen Quadratmeter Fundamente, zweischaliges Mauerwerk, flaches Warmdach und Trockenbau in `04_Project_Estimate` ein. Die Arbeitsmappe zieht automatisch passende Arbeits-, Material- und Geräteraten, fügt positionsgenauen Verschnitt hinzu und gibt sowohl Ihr internes Kostenblatt als auch das saubere Eigenheim-PDF-Angebot aus.
 
 ### Szenario 2: Vergleich zweier Nachunternehmerangebote vor der Abgabe einer Ausschreibung
-Wenn Ihr übliches Tiefbau- oder Dachdeckerteam voll ausgelastet ist, müssen Sie häufig einen etwas teureren Nachunternehmer hinzuziehen. Statt die gesamte Kalkulation neu zu tippen, wechseln Sie das aktive Bauunternehmerprofil in `01_Setup`. Sie sehen sofort, wie die Sätze des neuen Teams Ihren Gesamtangebotspreis und Ihre Nettogewinnmarge verändern, sodass Sie Ihr Angebot vor dem Versand an den Kunden anpassen können.
+Wenn Ihre übliche Erdarbeiten- oder Dachdeckermannschaft ausgebucht ist, müssen Sie oft einen teureren Nachunternehmer hinzuziehen. Statt die gesamte Schätzung neu zu tippen, wechseln Sie das aktive Auftragnehmer-Profil in `01_Setup`. Sie sehen sofort, wie die Raten der neuen Mannschaft Ihren Gesamtangebotspreis und Ihre Nettogewinnmarge verschieben – sodass Sie Ihr Angebot vor dem Versand anpassen können.
 
 ### Szenario 3: Prüfung, ob sich ein Festpreisauftrag tatsächlich lohnt
-Bevor Sie Ihr Team in der Hochsaison auf eine 16-wöchige Sanierung festlegen, fügen Sie die Auftragsmengen in die Arbeitsmappe ein und prüfen `06_Internal_Estimate`. Das Blatt zeigt Ihre exakte Gewinnschwelle in Pfund (£), wie viel Bargeld an Nachunternehmer gegenüber Material geht und wie viel klarer Gewinn nach Deckung der Baustellengemeinkosten und der Risikorücklage verbleibt.
+Bevor Sie Ihre Mannschaft während der Hauptsaison 16 Wochen an eine Sanierung binden, fügen Sie die Mengen ein und prüfen `06_Internal_Estimate`. Sie sehen sofort Ihre exakte Break-even-Untergrenze in Pfund (£), Bargeldzuflüsse an Nachunternehmer vs. Material und klaren Nettogewinn nach Baustellengemeinkosten und Rücklage.
 
 ---
 
 ## Warum ich diese Baukosten-Engine entwickelt habe
 
-Die meisten Wohnbaukalkulationen zwischen 100.000 £ und 500.000 £ verlieren Geld, bevor der erste Bagger auf der Baustelle eintrifft. Das liegt daran, dass kleine Bauunternehmer zwischen überladener Unternehmenssoftware, deren Erlernen Monate dauert, und fragilen selbstgebauten Tabellen wählen müssen, in denen Maße, Verschnitt und Gewerkepreise in dieselbe Zelle getippt werden.
+Die meisten heimischen Baukalkulationen zwischen £100.000 und £500.000 verlieren Geld, bevor der erste Bagger auf die Baustelle kommt. Das liegt daran, dass kleine Bauunternehmer zwischen aufgeblähter Unternehmenssoftware, die Monate zum Lernen braucht, und zerbrechlichen DIY-Tabellen wählen müssen, bei denen Maße, Verschnitt und Gewerkepreise in dieselbe Zelle getippt werden.
 
-Bei einem kürzlich abgeschlossenen zweigeschossigen Anbau im Wert von 260.000 £ schlug ein Bauunternehmer pauschal 15 % auf einen All-in-Quadratmeterpreis für Mauerwerk auf. Der schmale rückwärtige Zugang erforderte jedoch die Miete eines Kleindumpers, und die gewählten Vormauerziegel wiesen eine Verschnittquote von 10 % statt der üblichen 5 % auf. Weil der Bauunternehmer einen einzigen kombinierten Satz verwendete, wurden 4.200 £ zusätzlicher Ziegelverschnitt und 3.800 £ zusätzliche Gerätemiete nie für den Auftrag abgerechnet. Das Angebot gewann den Auftrag, doch nach 5 Monaten auf der Baustelle blieben dem Bauunternehmer statt der geplanten 16 % nur 3,4 % Nettorendite — und damit war sein operativer Cashflow ausgelöscht.
+Bei einem kürzlichen £260.000 zweigeschossigen Anbau legte ein Bauunternehmer einen pauschalen 15%-Aufschlag auf eine All-in-Quadratmeter-Mauerwerksrate. Allerdings erforderte der schmale rückwärtige Zugang die Anmietung eines Mini-Dumpers, und die gewählten Verblendsteine hatten eine 10%-Schnittverschnittrate statt der üblichen 5%. Weil der Bauunternehmer eine einzige kombinierte Rate verwendete, wurden £4.200 zusätzlicher Ziegelverschnitt und £3.800 zusätzliche Gerätemiete nie dem Auftrag in Rechnung gestellt. Das Angebot gewann die Arbeit, aber nach 5 Monaten auf der Baustelle ging der Bauunternehmer mit einer Nettorendite von 3,4% statt der geplanten 16% heraus und vernichtete seinen operativen Cashflow.
 
-Ich habe diese **Excel-Arbeitsmappe für die Baukalkulation im britischen Wohnungsbau** entwickelt, damit jeder Bauunternehmer oder Einsteiger diesen Fehler in 60 Sekunden verhindern kann. Indem physische Baumäße von den Gewerkepreislisten getrennt bleiben, der Verschnitt je Material berechnet wird und Baustellengemeinkosten automatisch in die Kundeneinheitspreise einfließen, übernimmt die Tabelle die kaufmännische Schwerstarbeit für Sie.
+Ich habe diese **Excel-Arbeitsmappe für die Baukalkulation im britischen Wohnungsbau** gebaut, damit jeder Bauunternehmer oder Einsteiger diesen Fehler in 60 Sekunden verhindern kann. Indem physische Baumäße von Gewerkepreislisten getrennt gehalten werden, Verschnitt pro Material berechnet wird und Baustellengemeinkosten automatisch in Kunden-Stückpreise eingefaltet werden, übernimmt die Tabelle die kommerzielle Schwerstarbeit für Sie.
 
 ---
 
-## Die Geschäftslogik und Methodik: Wie diese Tabelle Ihre Gewinnmargen schützt (in verständlichem Deutsch)
+## Die Geschäftslogik & Methodik: Wie diese Tabelle Ihre Gewinnmarge schützt (in verständlichem Deutsch)
 
-Sie benötigen keinen Buchhaltungsabschluss, um ein profitables Bauunternehmen zu führen, denn die kaufmännischen Regeln sind bereits in den Zellen verankert. Hinter dem einfachen Kopieren-und-Einfügen-Ablauf schützt die Tabelle Ihr Bankguthaben, indem sie drei versteckte finanzielle blinde Flecken behebt, die die meisten lokalen Bauunternehmer überraschen:
+Sie brauchen keinen BWL-Abschluss, um ein profitables Bauunternehmen zu führen, denn die kommerziellen Leitplanken sind bereits in die Zellen verdrahtet:
 
 ### 1. Trennung von Baumäßen und Gewerkepreisen (Behebung der Falle Aufschlag vs. Marge)
-- **Der objektive Fakt**: Ein Aufschlag von 20 % auf 100.000 £ Baukosten ergibt nur eine Gewinnmarge von 16,67 % (20.000 £ Gewinn geteilt durch einen Preis von 120.000 £). Noch schlimmer: Wenn Sie einen einzigen kombinierten Preis pro Quadratmeter in eine Tabelle eintippen, wissen Sie nicht, wie viel dieses Geldes durch Material, Arbeit, Gerätemiete oder Nachunternehmerhonorare aufgezehrt wird, sobald die Lieferantenpreise steigen.
-- **Wie das Tool Sie schützt**: Die Arbeitsmappe teilt jede Bauaufgabe in vier klar getrennte Kategorien: **Arbeit, Material, Nachunternehmer und Gerätemiete**. Ihre physischen Maße bleiben fest in einer Spalte, während die Preise automatisch aus einer Nachschlagetabelle gezogen werden. Wenn Holz- oder Ziegelpreise steigen, aktualisieren Sie die Preistabelle einmal, und jedes Angebot wird sofort aktualisiert, ohne dass Sie eine einzige Formel anfassen müssen.
+- **Die objektive Tatsache**: Ein 20%-Aufschlag auf £100.000 Kosten ergibt nur eine 16,67% Gewinnmarge (£20.000 Gewinn geteilt durch £120.000 Umsatz). Schlimmer noch: Wenn Sie einen gemischten Preis pro m² in eine Zelle tippen, verlieren Sie die Sichtbarkeit über Material, Arbeit, Gerätevermietung und Nachunternehmerschwankungen, wenn Lieferantenpreise explodieren.
+- **Wie das Tool Sie schützt**: Die Arbeitsmappe teilt jede Aufgabe in vier Töpfe: **Arbeit, Material, Nachunternehmer und Gerätemiete**. Physische Maße bleiben fix, während Raten dynamisch aus Ihrer Bibliothek gezogen werden – aktualisieren Sie Holz- oder Ziegelpreise einmal, und jedes Angebot rechnet sofort neu.
 
 ### 2. Automatische Materialverschnittfaktoren pro Position (Stopp schleichender Geldverluste)
-- **Der objektive Fakt**: Wenn eine Architekturzeichnung 100 Quadratmeter Mauerwerk oder Dacheindeckung vorsieht, können Sie nicht 100 Quadratmeter Material kaufen. Zuschnitte um Fenster, zerbrochene Ziegel auf Paletten und Holzreste bedeuten, dass Sie tatsächlich 105 bis 115 Quadratmeter kaufen müssen. Bei einem Projekt im Wert von 200.000 £ zwingt das Vergessen des Zuschnittverschnitts den Bauunternehmer dazu, 3.000 £ bis 6.000 £ für zusätzliches Material aus seinem eigenen Nettoverdienst zu zahlen.
-- **Wie das Tool Sie schützt**: Jeder Positionscode in der Vorlage bringt seinen eigenen integrierten Verschnittprozentsatz mit. Wenn Sie 100 Quadratmeter Zeichnungsmaß einfügen, bepreist die Tabelle automatisch das volle auf der Baustelle benötigte Einkaufsvolumen, sodass der Kunde den tatsächlichen Materialverbrauch bezahlt.
+- **Die objektive Tatsache**: Wenn eine Zeichnung 100 m² Mauerwerk oder Dacheindeckung zeigt, bedeuten Schnitte um Öffnungen und Palettenbruch, dass Sie tatsächlich 105 bis 115 m² kaufen müssen. Bei einem £200.000-Auftrag drängt vergessen kalkulierter Schnittverschnitt lautlos £3.000–£6.000 direkt aus Ihrem Mitnahmegewinn.
+- **Wie das Tool Sie schützt**: Jeder Positionscode trägt seinen eigenen Verschnittprozentsatz (mit manueller Override-Unterstützung). Fügen Sie 100 m² Zeichnungsaufmaß ein, und die Arbeitsmappe bepreist automatisch das auf der Baustelle tatsächlich erforderliche Einkaufsvolumen.
 
 ### 3. Proportionale Absorption von Overhead und Baustellengemeinkosten (Verhinderung von Preisverhandlungen durch Kunden)
-- **Der objektive Fakt**: Eigentümer möchten für sichtbare Ergebnisse wie Wände, Dächer und Küchen zahlen; sie zahlen nur ungern für Mulden, Gerüste, mobile Toiletten, Baustellenversicherung und Ihre Zeit für die Bauleitung. Wenn Sie 12.000 £ Baustellengemeinkosten und 25.000 £ Gewinn des Bauunternehmers als separate Zeilen am Ende eines Angebots aufführen, versuchen Kunden regelmäßig, diese Zeilen herunterzuhandeln, oder bieten an, „ihre eigenen Mulden zu bestellen“, um Ihren Preis zu drücken.
-- **Wie das Tool Sie schützt**: Der Reiter für das Kundenangebot (`07_Customer_Estimate`) verteilt Ihre Baustellengemeinkosten, die Risikorücklage und das Gewinnziel automatisch gleichmäßig auf die sichtbaren Bauaufgaben (Tiefbau, Mauerwerk, Dachdecken, Verputzen). Der Eigentümer sieht eine saubere, positionsweise gegliederte Preisliste, die sich bis auf den letzten Penny (0,01 £) zu Ihrer exakten Zielsumme addiert, während Ihre Overhead-Deckung und Ihre Gewinnmargen vollständig unsichtbar und vor Verhandlungen geschützt bleiben.
+- **Die objektive Tatsache**: Eigenheimbesitzer zahlen gerne für Wände, Dächer und Küchen – sie hassen die Zahlung für Container, Gerüste, mobile Toiletten und Baustellenleitung. £12.000 Prelims und £25.000 Unternehmergewinn als offene Positionen unten aufzulisten, lädt Kunden ein, Rabatte zu fordern oder „ihre eigenen Container zu bestellen".
+- **Wie das Tool Sie schützt**: `07_Customer_Estimate` zieht Ihre Baustellengemeinkosten, Rücklage und Zielgewinn proportional über sichtbare Arbeitsabschnitte hinein. Der Kunde sieht ein sauberes, positioniertes Angebot, das Ihrer internen Summe bis auf £0,01 entspricht, während Ihre operative Marge vollständig geschützt bleibt.
 
 ---
 
-## Über den Entwickler und weitere sofort einsatzbereite Geschäftsvorlagen
+## Fragen, Feedback & Produktupdates
 
-Ich entwerfe praxisnahe, sofort einsatzbereite Werkzeuge für unternehmerische Entscheidungen und automatisierte Excel-Vorlagen für Betreiber, die klare kaufmännische Antworten wünschen, ohne komplexe Softwareeinrichtung oder manuelle Formelpflege. Jede Vorlage folgt einem einzigen Ziel: **Rohzahlen einfügen und in 1 Minute entscheidungsreife finanzielle Klarheit erhalten.**
+Diese Kalkulationsarbeitsmappe wird aktiv rund um britische Wohnbauangebote, geleistete Arbeiten, Gewerbekosten und kundengerichtete Schätzungen gepflegt.
 
-- [📥 **Die Excel-Vorlage für Baukalkulation und Auftragskostenrechnung im britischen Wohnungsbau herunterladen (inklusive 30-Tage-Geld-zurück-Garantie)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
-- [🌐 **Zuerst den kostenlosen browserbasierten Rechner für Baukosten in Großbritannien testen**](https://hyvoid.github.io/uk-residential-costing-software/)
-- [🛠️ **Alle sofort einsatzbereiten Excel-Kalkulationsengines, Cashflow-Dashboards und Kalkulations-Toolkits bei Theseus Workshop durchsuchen (theseusworkshop.com)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+- **Fragen & Workflow-Passung:** [Fragen Sie zu Maßen, Arbeitsprogramm, Arbeits-/Materialraten, Nachunternehmern, Prelims oder Bauunternehmerangeboten](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideen & Verbesserungen:** [Schlagen Sie fehlende Wohnbau-Arbeitsabschnitte, Kostenregeln oder Angebots-Outputs vor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Technisches Problem melden:** [Öffnen Sie das britische Wohnbaukosten-Issue-Formular](https://github.com/HyVoid/UK-residential-construction-estimating/issues/new?template=bug-report.yml)
+- **Produktupdates:** [Folgen Sie Wartungs- und Verbesserungshinweisen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Wenn Sie ein Kalkulationsproblem melden, erwähnen Sie bitte Arbeitsabschnitt, Einheit, Rateneingabe und erwartetes vs. tatsächliches Ergebnis mit anonymisierten Zahlen (posten Sie niemals echte Kundenangebote oder Adressen).*
 
 ---
 
+## Über Theseus Workshop — Plug-and-Play lokale Excel-Entscheidungstoolkits
+
+**Theseus Workshop** baut leichte, erschwingliche, lokal gespeicherte Excel-Entscheidungstoolkits für Bauunternehmer, Auftragnehmer und Geschäftsleiter, die **Management-Level-Kommerzklarheit in Minuten** wollen – ohne aufgeblähte Unternehmenssoftware oder wiederkehrende monatliche Abonnements.
+
+- [📥 **Holen Sie sich die vollständige Excel-Arbeitsmappe für die Baukalkulation im britischen Wohnungsbau (Einmalkauf · 30-Tage-Garantie)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+- [🎁 **Kombinieren Sie sie mit unserer kostenlosen (0 £+ PWYW) Monats-Bau-CVR- & Accruals-Excel-Vorlage**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)
+- [🌐 **Testen Sie zuerst den kostenlosen browserbasierten Baukostenrechner für Großbritannien**](https://hyvoid.github.io/UK-residential-construction-estimating/)
+- [🛠️ **Alle Plug-and-Play Bau- & Geschäftsentscheidungstoolkits bei Theseus Workshop durchsuchen**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+
+---
 
 ## Technische Details
 
 <details>
-<summary>Für technische Prüfer, Excel-Praktiker und Mitarbeiter</summary>
+<summary>Für technische Prüfer, Excel-Praktiker und Mitwirkende (Architektur, Fallen, Rechenbeispiel, Formeln & Validierungsregeln)</summary>
 
 ### Arbeitsmappenarchitektur
 
-Das System arbeitet über vier deutliche funktionale Schichten auf acht Arbeitsblättern. Daten fließen streng in eine Richtung (Konfiguration $\rightarrow$ Stammdaten $\rightarrow$ Berechnung $\rightarrow$ Ausgabe), wodurch Zirkelbezüge eliminiert und die Datenintegrität geschützt wird:
+Das System arbeitet über vier unterschiedliche funktionale Ebenen auf acht Arbeitsblättern. Daten fließen streng in eine Richtung ($\text{Konfiguration} \rightarrow \text{Stammdaten} \rightarrow \text{Berechnung} \rightarrow \text{Ausgabe}$), Zirkelbezüge werden eliminiert und die Datenintegrität gesichert:
 
-```
-[01_Setup] (Global Parameters & Contractor Switcher)
+```text
+[01_Setup] (Globale Parameter & Auftragnehmer-Switcher)
    │
-   ├── Controls currency, contractor selection, waste defaults, prelims mode, and margin targets
+   ├── Steuert Währung, Auftragnehmerauswahl, Verschnittstandards, Prelims-Modus und Margin-Ziele
    ▼
 [02_Item_Master] ─────────────▶ [03_Rate_Library]
-(WBS Taxonomy & Descriptions)    (Subcontractor Rate Matrix: Labour / Material / Plant)
+(WBS-Taxonomie & Beschreibungen)  (Nachunternehmer-Ratenmatrix: Arbeit / Material / Geräte)
    │                               │
    └──────────────┬────────────────┘
                   ▼
        [04_Project_Estimate] ◀────── [05_Adjustments]
-       (Dynamic Calculation Engine)   (Prelims, Provisional Sums, Site Allowances)
+       (Dynamische Berechnungs-Engine) (Prelims, Zuschlagssummen, Baustellenzuschläge)
                   │
          ┌────────┴────────────────────────┐
          ▼                                 ▼
 [06_Internal_Estimate]           [07_Customer_Estimate]
-(Detailed Commercial Bottom-Line) (Clean Desensitized Client Tender)
+(Detaillierte kommerzielle Endlinie) (Sauber desensibilisiertes Kundenangebot)
          │                                 │
          └────────────────┬────────────────┘
                           ▼
                      [08_Checks]
-         (Data Integrity, Code Mapping, Margin Audit)
+         (Datenintegrität, Code-Mapping, Margin-Audit)
 ```
 
-| Schicht | Arbeitsblattname | Operative Verantwortung | Eingabe-/Formeltyp |
+| Ebene | Arbeitsblatt | Operative Verantwortung | Eingabe-/Formeltyp |
 | :--- | :--- | :--- | :--- |
-| **01. Steuerung** | `01_Setup` | Enthält alle globalen Konfigurationsvariablen, Unternehmensmetadaten, Zielmargen und Auslöser für die Bauunternehmer-Dropdown-Liste. | Benutzereingaben & dynamische Listen |
-| **02. Stammdaten** | `02_Item_Master` | Etabliert den Standard-WBS, Gewerkcodes (`GW`, `MAS`, `CAR` usw.), Maßeinheiten und den Standard-Materialverschnitt. | Stammtaxonomie (statisch / anfügbar) |
-| **02. Stammdaten** | `03_Rate_Library` | Pflegt Multi-Bauunternehmer-Kostenvektoren über Arbeitskräfte, Material, Subunternehmer und Geräte. | Relationale Preistabellen |
-| **03. Berechnung** | `04_Project_Estimate` | Primärer Arbeitsbereich. Übernimmt Aufmaßmengen, bewertet effektiven Verschnitt, vergleicht Bauunternehmerpreise und aggregiert direkte Kostenzeilen. | Dynamische Überlauf-Arrays mit einem Einstiegspunkt |
-| **03. Berechnung** | `05_Adjustments` | Isoliert Baustellengemeinkosten, Gerüst-/Containerstandzeiten und vorläufige Kundenzuschüsse. | Strukturierte Postenpläne |
-| **04. Berichtswesen** | `06_Internal_Estimate` | Erstellt die vollständige kommerzielle Wasserfallkette: Direktkosten + Baustellengemeinkosten = Primärkosten $\rightarrow$ Gemeinkosten & Gewinn $\rightarrow$ Eventualitäten $\rightarrow$ Break-even. | Dynamische Abschnittsaggregation |
-| **04. Berichtswesen** | `07_Customer_Estimate` | Synthetisiert einen prüffähigen, desensibilisierten Kundenangebotsplan und arbeitet Gemeinkosten in die Einzelpreise ein. | Desensibilisierte Überlauf-Arrays |
-| **04. Überwachung** | `08_Checks` | Führt kontinuierlich 6-Punkt-Datenintegritätsprüfungen, Erkennung nicht zugeordneter Codes, Fehlpreis-Alerts und Summenabstimmung durch. | Automatisierte boolesche & Abweichungsaudits |
+| **01. Steuerung** | `01_Setup` | Hält alle globalen Konfigurationsvariablen, Firmenmetadaten, Zielmargen und Auftragnehmer-Dropdown-Auslöser. | Nutzereingaben & dynamische Listen |
+| **02. Stammdaten** | `02_Item_Master` | Etabliert die Standard-WBS, Gewerke-Codes (`GW`, `MAS`, `CAR` usw.), Maßeinheiten und Standard-Materialverschnitt. | Master-Taxonomie (statisch / anfügen) |
+| **02. Stammdaten** | `03_Rate_Library` | Pflegt Multi-Auftragnehmer-Kostenvektoren über Arbeit, Material, Nachunternehmer und Geräte. | Relationale Preistabellen |
+| **03. Berechnung** | `04_Project_Estimate` | Primärer Arbeitsbereich. Nimmt Aufmaße auf, bewertet effektiven Verschnitt, ordnet Auftragnehmer-Raten zu und aggregiert direkte Kostenzeilen. | Einpunkt-dynamische Spill-Arrays |
+| **03. Berechnung** | `05_Adjustments` | Isoliert Baustellengemeinkosten, Gerüst-/Containerdauern und kundenspezifische Zuschläge. | Strukturierte Positionspläne |
+| **04. Berichterstattung** | `06_Internal_Estimate` | Baut den vollständigen kommerziellen Wasserfall: $\text{Direkte Kosten} + \text{Prelims} = \text{Einstandskosten} \rightarrow \text{OHP} \rightarrow \text{Rücklage} \rightarrow \text{Break-even}$. | Dynamische Abschnittsaggregation |
+| **04. Berichterstattung** | `07_Customer_Estimate` | Synthetisiert einen prüfbaren, desensibilisierten Kundenangebotsplan, der Overheads in Positionsraten einmischt. | Desensibilisierte Spill-Arrays |
+| **04. Governance** | `08_Checks` | Fährt kontinuierliche 6-Punkt-Datenintegrität, Erkennung ungemappter Codes, Warnungen bei fehlenden Raten und Bilanzabstimmung. | Automatisierte Boolean- & Varianz-Audits |
 
 ---
 
 ### Drei Fallen, in die selbst erfahrene Kalkulatoren tappen
 
-#### Falle 1: Kompression gemischter Subunternehmerpreise
-1. **Getroffene Entscheidung**: Ein Kalkulator wendet einen aggregierten historischen Preis von 85,00 £/m² auf ein 140-m²-Paket aus Betonblock- und Ziegelmauerwerk an, in der Annahme, Arbeitskräfte und Materialien würden sich auf Basis eines früheren Auftrags ausgleichen.
-2. **Der unbemerkte Fehler**: Das Projekt verwendet spezielle handgeformte Sichtziegel aus dem Nassgussverfahren (1.150 £/1.000 Ziegel) anstelle von Standard-Ingenieurziegeln (450 £/1.000 Ziegel), während die Baustelle am Ende einer unbefestigten schmalen Gasse liegt, die Handtransport mit einer Karre erfordert.
-3. **Auswirkung des Fehlers**: Die tatsächlichen Materialkosten springen auf 62,00 £/m² und die Arbeitskosten steigen auf 48,00 £/m², was direkte Gesamtkosten von 110,00 £/m² ergibt.
-4. **Warum die Begründung fehlerhaft ist**: Aggregierte Preise verdecken Verschiebungen in den Ressourcenverhältnissen. Mauerwerk ist selten 50/50 aufgeteilt; Materialinflation und Baustellenlogistik entkoppeln Arbeitskräfte und Beschaffungsgeschwindigkeit.
-5. **Korrigierter Ansatz**: Direktkosten in vier deutliche Vektoren aufschlüsseln (Arbeitskräfte, Material, Subunternehmer, Geräte), die direkt mit der Preisbibliothek des jeweiligen Bauunternehmers verknüpft sind.
-6. **Korrigiertes Ergebnis**: Die tatsächlichen Kosten werden mit 110,00 £/m² direkten Kosten markiert, wodurch die Zeile mit 15.400 £ statt 11.900 £ bepreist wird und 3.500 £ Nettoliquidität geschützt werden.
+#### Falle 1: Komprimierung durch gemischte Nachunternehmerraten
+1. **Getroffene Entscheidung**: Ein Kalkulator wendet eine aggregierte historische Rate von £85,00/$\text{m}^2$ auf ein $140\,\text{m}^2$ Porenbeton- und Verblendsteinpaket an, in der Annahme, Arbeit und Material würden sich basierend auf einem früheren Auftrag ausgleichen.
+2. **Die unbemerkte Schwachstelle**: Das Projekt verwendet spezialisierte handgefertigte wasserstranggepresste Verblendsteine (£1.150/1.000 Steine) statt Standard-Klinker (£450/1.000 Steine), während die Baustelle über eine unbefestigte schmale Gasse nur mit manuellem Tragen erreichbar ist.
+3. **Fehlerauswirkung**: Die tatsächlichen Materialkosten springen auf £62,00/$\text{m}^2$ und Arbeit steigt auf £48,00/$\text{m}^2$, zusammen £110,00/$\text{m}^2 direkte Kosten.
+4. **Warum die Überlegung fehlerhaft ist**: Aggregierte Raten verschleiern Verschiebungen im Ressourcenverhältnis. Mauerwerk ist selten eine 50/50-Aufteilung; Materialinflation und Baustellenlogistik entkoppeln Arbeit und Beschaffungstempo.
+5. **Korrigierter Ansatz**: Direkte Kosten in vier getrennte Vektoren entbündeln (Arbeit, Material, Nachunternehmer, Geräte), direkt mit der Ratenbibliothek des spezifischen Auftragnehmers verknüpft.
+6. **Korrigiertes Ergebnis**: Die wahren Kosten werden bei £110,00/$\text{m}^2 direkten Kosten markiert, die Position bei £15.400 statt £11.900 bepreist, und £3.500 Nettobargeld geschützt.
 
 <details>
-<summary>Logik der Multi-Vektor-Preisabgleichung ansehen</summary>
+<summary>Multi-Vektor-Ratenzuordnungslogik ansehen</summary>
 
 ```excel
 =LET(
@@ -215,16 +256,16 @@ Das System arbeitet über vier deutliche funktionale Schichten auf acht Arbeitsb
 
 ---
 
-#### Falle 2: Nicht aufgezinster Verschnitt auf Nettomengen
-1. **Getroffene Entscheidung**: Für eine Bodenplatte im Erdgeschoss und eine Hohlwand misst der Kalkulator 100 m² Bodenfliesen und 80 m² Sichtziegelmauerwerk von der CAD-Zeichnung und wendet einen üblichen pauschalen Budgetzuschlag von 5 % auf die Angebotszusammenfassung an.
-2. **Der unbemerkte Fehler**: Diagonale Fliesenmuster in einem L-förmigen Raum erzeugen 12 % Verschnitt; Sichtziegel um versetzte Öffnungen ergeben 8 % Verschnitt.
-3. **Auswirkung des Fehlers**: Der Bauunternehmer bestellt 7 m² Fliesen und 6,4 m² Mauerwerk zu wenig, was eine Nachbeschaffung zu Notfallpreisen für Kleinserien erzwingt und die Fliesenleger drei Tage lang stoppt.
-4. **Warum die Begründung fehlerhaft ist**: Verschnitt ist physische Geometrie, kein finanzieller Eventualzuschlag. Ein Finanzzuschlag kann keine fehlenden Paletten chargengleicher Fliesen ersetzen.
-5. **Korrigierter Ansatz**: Das Netto-Beschaffungsvolumen vor der Einzelpreisbildung mit einer gestuften Hierarchie berechnen: Manuelle Überschreibung % $>$ Stammposten-Basislinie % $>$ Globale Vorgabe %.
-6. **Korrigiertes Ergebnis**: Die Beschaffungsmengen skalieren korrekt auf 112 m² für Fliesen und 86,4 m² für Ziegel, wodurch Notfallfracht und Betriebsstillstand entfallen.
+#### Falle 2: Unverbundener Verschnitt auf Nettomengen
+1. **Getroffene Entscheidung**: Für ein Erdgeschoss-Podest und zweischaliges Mauerwerk misst der Kalkulator $100\,\text{m}^2$ Bodenfliesen und $80\,\text{m}^2$ Verblendsteine aus der CAD-Zeichnung und wendet eine Standard-Budget-Rücklage von 5 % in der Angebotszusammenfassung an.
+2. **Die unbemerkte Schwachstelle**: Diagonale Fliesenmuster in einem L-förmigen Raum erzeugen 12 % Schnittverlust; Verblendsteine um versetzte Öffnungen ergeben 8 % Verschnitt.
+3. **Fehlerauswirkung**: Der Auftragnehmer bestellt $7\,\text{m}^2$ Fliesen und $6,4\,\text{m}^2$ Mauerwerk zu wenig und erzwingt Notfallnachkäufe zu Aufpreis-Kurzchargenpreisen und hält Fliesenleger drei Tage lang an.
+4. **Warum die Überlegung fehlerhaft ist**: Verschnitt ist physische Geometrie, keine kommerzielle finanzielle Rücklage. Finanzielle Rücklage kann fehlende Paletten chargenpassender Fliesen nicht ersetzen.
+5. **Korrigierter Ansatz**: Nettobeschaffungsvolumen vor der Stückpreisberechnung über eine gestufte Hierarchie berechnen: $\text{Manueller Override \%} > \text{Master-Positionsbasis \%} > \text{Globaler Standard \%}$.
+6. **Korrigiertes Ergebnis**: Beschaffungsvolumen skalieren präzise auf $112\,\text{m}^2$ Fliesen und $86,4\,\text{m}^2$ Steine, ohne Notfallfrachten und Baustillstand.
 
 <details>
-<summary>Logik zur Bestimmung des effektiven Verschnitts ansehen</summary>
+<summary>Logik zur effektiven Verschnittbestimmung ansehen</summary>
 
 ```excel
 =LET(
@@ -245,16 +286,16 @@ Das System arbeitet über vier deutliche funktionale Schichten auf acht Arbeitsb
 
 ---
 
-#### Falle 3: Transparente Baustellengemeinkosten, die Kunden wegverhandeln
-1. **Getroffene Entscheidung**: Der Bauunternehmer weist Gerüst (6.500 £), mobile Toiletten/Baustellen-Sozialeinrichtungen (1.800 £) und Baustellenüberwachung (9.000 £) als explizite Einzelposten auf dem Kundenangebot aus.
-2. **Der unbemerkte Fehler**: Der Kunde argumentiert: *„Ich werde keine 1.800 £ für eine mobile Toilette bezahlen, und Ihr Gerüstangebot ist teurer als das meines Freundes; nehmen Sie diese Zeilen heraus, oder ich finde einen anderen Bauunternehmer.“*
-3. **Auswirkung des Fehlers**: Um den Auftrag zu sichern, streicht der Bauunternehmer 8.300 £ an Baustellengemeinkosten aus dem Vertrag, in der Absicht, sie „in den allgemeinen Gewinn aufzunehmen“.
-4. **Warum die Begründung fehlerhaft ist**: Baustellengemeinkosten sind starre direkte Betriebsausgaben, kein beliebiger Aufschlag. Das Streichen der Zeile senkt weder die Kosten für Sozialeinrichtungen noch für Gerüstmiete.
-5. **Korrigierter Ansatz**: Absolute interne Transparenz der Baustellengemeinkosten in `05_Adjustments` und `06_Internal_Estimate` beibehalten, sie aber dynamisch über eine proportionale Aufschlagsverteilung über die physischen Arbeitsabschnitte in den Kundenplan einarbeiten.
-6. **Korrigiertes Ergebnis**: Der Kunde erhält einen sauberen Arbeitsplan, in dem alle Baustellengemeinkosten und Gemeinkosten mathematisch in die Gewerk-Einheitspreise eingearbeitet sind, wodurch die Logistik nicht verhandelbar wird.
+#### Falle 3: Transparente vorläufige Positionen von Kunden wegnegotiiert
+1. **Getroffene Entscheidung**: Der Auftragnehmer führt Gerüste (£6.500), temporäre Toiletten/Baustellenwohlfahrt (£1.800) und Baustellenleitung (£9.000) als explizite Positionen im Kundenangebot auf.
+2. **Die unbemerkte Schwachstelle**: Der Kunde argumentiert: *"Ich will nicht £1.800 für einen Portaloo zahlen und Ihr Gerüstangebot ist höher als das meines Freundes; streichen Sie diese Positionen, sonst suche ich einen anderen Bauunternehmer."*
+3. **Fehlerauswirkung**: Um den Vertrag zu sichern, streicht der Auftragnehmer £8.300 Prelims aus dem Vertrag in der Absicht, sie „in die allgemeinen Gewinne zu absorbieren".
+4. **Warum die Überlegung fehlerhaft ist**: Baustellengemeinkosten sind starre direkte Betriebsausgaben, keine diskretionären Aufschläge. Das Streichen der Position reduziert weder Baustellenwohlfahrt noch Gerüstmiete.
+5. **Korrigierter Ansatz**: Absolute interne Sichtbarkeit der Prelims in `05_Adjustments` und `06_Internal_Estimate` beibehalten, aber sie dynamisch in den kundengerichteten Plan über prozentuale Aufschlagsverteilung über physische Arbeitsabschnitte absorbieren.
+6. **Korrigiertes Ergebnis**: Der Kunde erhält einen sauberen Arbeitsplan mit allen Prelims und Overheads mathematisch in Gewerke-Stückpreise eingebettet, was die Logistik nicht verhandelbar macht.
 
 <details>
-<summary>Logik der proportionalen Aufschlagsabsorption ansehen</summary>
+<summary>Logik zur proportionalen Aufschlagsabsorption ansehen</summary>
 
 ```excel
 =LET(
@@ -272,66 +313,66 @@ Das System arbeitet über vier deutliche funktionale Schichten auf acht Arbeitsb
 
 ---
 
-### Beispielszenario: Anbau & Dachgeschossausbau in Hertfordshire
+### Beispielszenario: Anbau & Dachausbau in Hertfordshire
 
-#### 1. Rohe Eingaben (`01_Setup` & `04_Project_Estimate`)
-- **Projekt**: 45 m² umlaufender Anbau im Erdgeschoss + Dachgeschossausbau mit hinterer Gaube.
-- **Ausgewählter Bauunternehmer**: `Apex_Builders_Herts`
-- **Globale Parameter**: Standardverschnitt = 5,0 %, Baustellengemeinkosten-Modus = Fest (`05_Adjustments`), OHP = 15,0 %, Eventualitäten = 5,0 %, Mehrwertsteuer = 20,0 %.
-- **Wichtigste gemessene Aufmaße**:
-  - `GW-001` (Aushub der Streifenfundamente): $24.0\,\text{m}^3$
-  - `GW-002` (Transportbeton C20/25 vergossen): $16.5\,\text{m}^3$ (Standardverschnitt 5,0 %)
-  - `MAS-001` (Sichtziegelmauerwerk 102,5 mm): $68.0\,\text{m}^2$ (Manuelle Verschnittüberschreibung: 8,0 %)
-  - `STL-001` (Breitflanschträger aus Baustahl, gefertigt & gehoben): $1.85\,\text{t}$
-  - `ROO-001` (Verfalzte Betondachsteine): $52.0\,\text{m}^2$ (Standardverschnitt 8,0 %)
+#### 1. Roheingaben (`01_Setup` & `04_Project_Estimate`)
+- **Projekt**: $45\,\text{m}^2$ Erdgeschoss-Ummantelungsanbau + rückwärtiger Dachausbau mit Gaube.
+- **Gewählter Auftragnehmer**: `Apex_Builders_Herts`
+- **Globale Parameter**: Standard-Verschnitt = $5.0\%$, Prelims-Modus = Fix (`05_Adjustments`), OHP = $15.0\%$, Rücklage = $5.0\%$, VAT = $20.0\%$.
+- **Wichtige gemessene Aufmaße**:
+  - `GW-001` (Streiffundament-Aushub): $24.0\,\text{m}^3$
+  - `GW-002` (Transportbeton C20/25 gegossen): $16.5\,\text{m}^3$ (Standardverschnitt $5.0\%$)
+  - `MAS-001` (Verblendmauerwerk 102,5mm Schale): $68.0\,\text{m}^2$ (Manueller Override-Verschnitt: $8.0\%$)
+  - `STL-001` (Universal-Stahlträger, gefertigt & gehoben): $1.85\,\text{t}$
+  - `ROO-001` (Beton-Dachziegel mit Verriegelung): $52.0\,\text{m}^2$ (Standardverschnitt $8.0\%$)
 - **Eingegebene Anpassungen (`05_Adjustments`)**:
-  - Unabhängiges Gerüst (10-Wochen-Miete): 4.800,00 £
-  - Baustellenentsorgung (4 Container à 8 Yards): 1.440,00 £
-  - Temporäre Baustellen-Sozialeinrichtungen & sichere Lagerung: 1.250,00 £
-  - Vorbehaltsposten (Zuschuss für Küchenmöbel & -geräte): 20.000,00 £
+  - Unabhängiges Gerüst (10-Wochen-Miete): £4.800,00
+  - Baustellenabfallbeseitigung (4x 8-Yard-Container): £1.440,00
+  - Temporäre Baustellenwohlfahrt & sicherer Lagerung: £1.250,00
+  - Zuschlagssumme (Küchenschränke & Geräte-Zuschlag): £20.000,00
 
-#### 2. Zwischenberechnungen der Maschine (`04_Project_Estimate`)
-- `MAS-001` berechnete Nettomenge: $68.0 \times (1 + 0.08) = 73.44\,\text{m}^2$
-- `MAS-001` Preise des Bauunternehmers: Arbeitskräfte 42,00 £, Material 48,50 £, Subunternehmer 0,00 £, Geräte 4,50 £ $\rightarrow$ Gemischter Preis = 95,00 £/m²
-- `MAS-001` direkte Zeilenkosten: $73.44\,\text{m}^2 \times £95.00 = £6,976.80$
-- Aggregierte direkte Projektkosten ($\sum \text{Direct Cost}$ über alle Gewerke): **112.450,00 £**
+#### 2. Zwischenberechnungen der Engine (`04_Project_Estimate`)
+- `MAS-001` Nettoberechnete Menge: $68.0 \times (1 + 0.08) = 73.44\,\text{m}^2$
+- `MAS-001` Auftragnehmer-Raten: Arbeit £42,00, Material £48,50, Nachunternehmer £0,00, Geräte £4,50 $\rightarrow$ Verbundrate = £95,00/$\text{m}^2$
+- `MAS-001` Direkte Positionskosten: $73.44\,\text{m}^2 \times £95.00 = £6,976.80$
+- Aggregierte direkte Projektkosten ($\sum \text{Direkte Kosten}$ über alle Gewerke): **£112.450,00**
 
-#### 3. Kommerzielle Wasserfallkette (`06_Internal_Estimate`)
+#### 3. Kommerzieller Wasserfall (`06_Internal_Estimate`)
 $$\begin{aligned}
-\text{Total Direct Cost} &= £112,450.00 \\
-\text{Total Preliminaries} &= £7,490.00 \\
+\text{Direkte Gesamtkosten} &= £112.450,00 \\
+\text{Gesamte Prelims} &= £7.490,00 \\
 \hline
-\mathbf{\text{Prime Cost}} &= £119,940.00 \\
-\text{Overhead \& Profit (15.0\% on Prime)} &= £17,991.00 \\
-\text{Contingency (5.0\% on Prime)} &= £5,997.00 \\
-\text{Provisional Sums} &= £20,000.00 \\
+\mathbf{\text{Einstandskosten}} &= £119.940,00 \\
+\text{Gemeinkosten \& Gewinn (15,0\% auf Einstand)} &= £17.991,00 \\
+\text{Rücklage (5,0\% auf Einstand)} &= £5.997,00 \\
+\text{Zuschlagssummen} &= £20.000,00 \\
 \hline
-\mathbf{\text{Gross Internal Contract Sum (Net of VAT)}} &= \mathbf{£163,928.00} \\
-\text{Breakeven Floor (Direct + Prelims)} &= £119,940.00 \\
-\text{Project Target Gross Margin} &= \frac{£163,928 - £119,940}{£163,928} = \mathbf{26.83\%} \quad (\text{includes Provisional Sums})
+\mathbf{\text{Brutto-Interner Vertragssumme (netto ohne VAT)}} &= \mathbf{£163.928,00} \\
+\text{Break-even-Untergrenze (Direkt + Prelims)} &= £119.940,00 \\
+\text{Projektziel-Bruttomarge} &= \frac{£163.928 - £119.940}{£163.928} = \mathbf{26,83\%} \quad (\text{inkl. Zuschlagssummen})
 \end{aligned}$$
 
 #### 4. Analytische Interpretation & Empfehlung
-- **Aufschlagsmultiplikator**: Proportionaler Absorptionsfaktor, angewendet auf Kundenposten:
-  $$\text{Markup Factor} = \frac{£163,928 - £20,000}{£112,450} = 1.27993$$
-- **Übersetzung für den Kunden**: Der Kunde sieht `MAS-001` bepreist mit $£95.00 \times 1.27993 = \mathbf{£121.59/\text{m}^2}$, was eine Zeilensumme von 8.929,57 £ ergibt.
-- **Entscheidungsergebnis**: Der Bauunternehmer bietet mit **163.928,00 £ + Mehrwertsteuer (196.713,60 £ brutto)** an. Kein einzelner Baustellengemeinkostenposten wird der zeilenweisen Kundenprüfung ausgesetzt, und das kommerzielle Polster des Unternehmens von 23.988 £ (OHP + Eventualitäten) bleibt geschützt.
+- **Aufschlagsmultiplikator**: Proportionaler Absorptionsfaktor angewendet auf Kundenpositionen:
+  $$\text{Aufschlagsfaktor} = \frac{£163.928 - £20.000}{£112.450} = 1,27993$$
+- **Kundengerichtete Übersetzung**: Der Kunde sieht `MAS-001` bepreist bei $£95.00 \times 1,27993 = \mathbf{£121,59/\text{m}^2}$, was eine Positionssumme von £8.929,57 ergibt.
+- **Entscheidungsergebnis**: Der Bauunternehmer bietet bei **£163.928,00 + VAT (£196.713,60 brutto)**. Keine einzelne vorläufige Position ist der positionsgenauen Kundenprüfung ausgesetzt, und das kommerzielle Polster des Unternehmens von £23.988 (OHP + Rücklage) bleibt geschützt.
 
 ---
 
 ### Formelreferenz
 
 <details>
-<summary>01_Setup: Dynamische Bauunternehmer-Indexierung</summary>
+<summary>01_Setup: Dynamische Auftragnehmer-Indizierung</summary>
 
 ```excel
 =SORT(UNIQUE(FILTER('03_Rate_Library'!A4:A500, '03_Rate_Library'!A4:A500<>"")))
 ```
-*Zweck*: Extrahiert einen sortierten, eindeutigen Vektor aktiver Bauunternehmer aus der Preismatrix, um die Datenvalidierung der Zelle `$C$5` dynamisch zu befüllen.
+*Zweck*: Extrahiert einen sortierten, eindeutigen Vektor aktiver Auftragnehmer aus der Ratenmatrix, um die Datenvalidierung der Zelle `$C$5` dynamisch zu befüllen.
 </details>
 
 <details>
-<summary>04_Project_Estimate: Vollvektor-Multiplikation der direkten Kosten</summary>
+<summary>04_Project_Estimate: Vollvektor-Multiplikation direkter Kosten</summary>
 
 ```excel
 =LET(
@@ -353,11 +394,11 @@ $$\begin{aligned}
     )
 )
 ```
-*Zweck*: Führt einen horizontalen 5-Spalten-Überlauf (Q bis U) aus, der Nettomengen gleichzeitig mit vier Kostenvektoren und gemischten Preisen multipliziert.
+*Zweck*: Führt horizontalen 5-Spalten-Spill (Q bis U) aus und multipliziert Nettomengen gleichzeitig mit vierfachen Kostenvektoren und Verbundraten.
 </details>
 
 <details>
-<summary>06_Internal_Estimate: Dynamische Aggregation der Arbeitsabschnitte</summary>
+<summary>06_Internal_Estimate: Dynamische Arbeitsabschnittsaggregation</summary>
 
 ```excel
 =LET(
@@ -370,11 +411,11 @@ $$\begin{aligned}
     HSTACK(active_sections, labour_col, mat_col, subc_col, plant_col, total_col)
 )
 ```
-*Zweck*: Gruppiert alle direkten Projektausgaben dynamisch nach ihren jeweiligen Baugewerken, ohne voreingestellte Zeilen zu benötigen.
+*Zweck*: Gruppiert alle direkten Projektkosten dynamisch nach den jeweiligen Bauwerken, ohne voreingestellte Zeilen zu benötigen.
 </details>
 
 <details>
-<summary>08_Checks: Mathematische Summenabstimmung</summary>
+<summary>08_Checks: Mathematische Bilanzabstimmung</summary>
 
 ```excel
 =LET(
@@ -387,61 +428,69 @@ $$\begin{aligned}
     )
 )
 ```
-*Zweck*: Führt eine strikte Summenabstimmungsprüfung zwischen Kundenangeboten und internen Untergrenzkosten durch.
+*Zweck*: Führt eine strikte Saldenprüfung zwischen kundengerichteten Angeboten und internen Endlinienkosten durch.
 </details>
 
 ---
 
 ### Validierungsregeln
 
-| Arbeitsblatt | Zelle / Bereich | Regelziel | Validierungsregel | Fehlerverhalten |
+| Arbeitsblatt | Zelle/Bereich | Regelziel | Validierungsregel | Fehlerverhalten |
 | :--- | :--- | :--- | :--- | :--- |
-| `01_Setup` | `$C$5` | Aktiver Bauunternehmer | Dropdown-Liste gebunden an `='01_Setup'!$F$4#` | Weist nicht registrierte Bauunternehmernamen ab. |
-| `01_Setup` | `$C$6:$C$11` | Finanzprozentsätze | Zahlenvalidierung: $\ge 0.0\%$ und $\le 100.0\%$ | Verhindert negative oder mathematisch katastrophale Steuer-/Aufschlagseingaben. |
-| `02_Item_Master` | `A4:A500` | Stammpostencode | Eindeutige Textzeichenfolge; Duplikate werden in `08_Checks` geprüft | Markiert eine Warnung im Überwachungs-Dashboard, wenn der Stammschlüssel dupliziert ist. |
-| `04_Project_Estimate` | `A4:A500` | Aufmaß-Postencode | Muss in `02_Item_Master!A4:A500` existieren | Zeigt `"⚠️ Unregistered Code"` in der Beschreibung an und löst ein Auditversagen in `08_Checks` aus. |
-| `04_Project_Estimate` | `B4:B500` | Gemessene Menge | Numerischer Wert $\ge 0$ | Formel unterdrückt Berechnungen, wenn die Menge fehlt oder nicht numerisch ist. |
-| `04_Project_Estimate` | `N4:N500` | Preisüberschreibung | Numerischer Wert $> 0$ | Erfordert obligatorischen Erklärungstext in Spalte O (`Override_Reason`). |
-| `08_Checks` | `$C$9` | Modellgleichgewichtsprüfung | $| \text{Customer Net} - \text{Internal Gross} | \le 0.01$ | Zeigt eine prominente rote Warnflagge: `"❌ FAIL: Imbalance detected"`. |
+| `01_Setup` | `$C$5` | Aktiver Auftragnehmer | Dropdown-Liste gebunden an `='01_Setup'!$F$4#` | Lehnt unregistrierte Auftragnehmernamen ab. |
+| `01_Setup` | `$C$6:$C$11` | Finanzielle Prozente | Zahlenvalidierung: $\ge 0.0\%$ und $\le 100.0\%$ | Verhindert negative oder mathematisch katastrophale Steuer-/Aufschlagseingaben. |
+| `02_Item_Master` | `A4:A500` | Master-Positionscode | Eindeutige Textzeichenfolge; Duplikate in `08_Checks` auditiert | Markiert Warnung im Governance-Board, wenn der Masterschlüssel dupliziert ist. |
+| `04_Project_Estimate` | `A4:A500` | Aufmaß-Positionscode | Muss in `02_Item_Master!A4:A500` existieren | Zeigt `"⚠️ Unregistered Code"` in der Beschreibung und löst Audit-Fehler in `08_Checks` aus. |
+| `04_Project_Estimate` | `B4:B500` | Gemessene Menge | Zahlenwert $\ge 0$ | Formel unterdrückt Berechnungen, wenn Menge fehlt oder nicht numerisch ist. |
+| `04_Project_Estimate` | `N4:N500` | Raten-Override | Zahlenwert $> 0$ | Erfordert Pflichterklärtext in Spalte O (`Override_Reason`). |
+| `08_Checks` | `$C$9` | Modellbilanz-Check | $|\text{Kunde Netto} - \text{Intern Brutto}| \le 0.01$ | Zeigt prominente rote Markierung: `"❌ FAIL: Imbalance detected"`. |
 
 </details>
 
 ---
 
+## Begleitende Bau- & Immobilien-Toolkits aus dieser Serie
 
-## Weitere Tools aus dieser Reihe
+Bauen Sie ein vollständiges, Offline-Kommerz-Toolkit rund um Ihre Wohnbauprojekte auf:
 
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Warum ist Bargeld immer knapp? — Prognostizieren Sie die künftige Liquidität unter sich ändernden operativen und finanziellen Annahmen.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Welche Handelsströme sind nach Währungseffekten tatsächlich profitabel? — Messen Sie die Profitabilität des multiwährungbasierten Handels über grenzüberschreitende Geschäfte hinweg.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Welche Finanzierungsstruktur ist unter verschiedenen Kreditnehmer- und Sicherheiten-Szenarien tragfähig? — Vergleichen Sie Finanzierungsszenarien anhand risikoadjustierter Finanzierungsannahmen.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Wo werden private und betriebliche Mittel vermischt oder falsch zugeordnet? — Trennen Sie private und betriebliche Cashflows in unabhängig verfolgte Budgetstränge.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Schafft diese Immobilienakquisition nach Renovierung und Betriebsannahmen noch Eigenkapitalwert? — Bewerten Sie die Renditen von Mehrfamilienhausakquisitionen unter Renovierungsfinanzierungs- und Betriebsszenarien.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Was ist eine Immobilie unter verschiedenen Bewertungsmethoden wert? — Berechnen Sie den Immobilienwert über mehrere Bewertungsmethoden hinweg mit Steuer- und Investitionsausgabenmodellierung.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Werden Gemeinkosten fair auf die Gesellschaften verteilt, oder sind einige Vermögenswerte überlastet, während andere ihrer tatsächlichen Kostenbelastung entgehen? — Verteilen Sie Lieferantenrechnungen auf mehrere Rechtsträger und Betriebsanlagen mithilfe konfigurierbarer Verteilungsmethoden.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Was steht jedem Teilnehmer tatsächlich zu, basierend auf seinem Einstiegszeitpunkt und dem aktuellen Poolwert? — Verfolgen Sie das Eigentum an Investmentpools kontinuierlich mithilfe NAV-basierter Anteilsbuchhaltung.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Welche operativen Verpflichtungen werden in den nächsten zwölf Wochen ein Liquiditätsproblem verursachen? — Verbinden Sie Shopify-Verkäufe, Banktransaktionen, Werbeausgaben und Lagereinkäufe in einem einheitlichen Cashflow-Entscheidungsrahmen.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Haben sich genügend aussagekräftige Informationen geändert, um eine Preisanpassung zu rechtfertigen? — Steuern Sie Preisempfehlungen über konfigurierbare Leitplanken, die unnötige Umsatzvolatilität verhindern.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Was hat sich in diesem Zeitraum im Geschäft tatsächlich verändert, und welche Produkte oder Keywords haben die Veränderung bewirkt? — Verwandeln Sie Exporte aus Amazon Seller Central SQP und Sellerboard in standardisierte geschäftliche Managementberichte.
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Welche Produkte sind nach Zuordnung aller Herstellungskosten tatsächlich profitabel, und welche zerstören die Marge? — Ordnen Sie Fabrikarbeit, Betriebsmittel, Gemeinkosten und Materialkosten jedem SKU zu, um die tatsächliche Stückkostenwirtschaftlichkeit der Herstellung zu ermitteln.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Welche Bestellungen sind nach allen versteckten Kosten tatsächlich profitabel, und wo versickert Geld über Kanäle und Währungen hinweg? — Rekonstruieren Sie die tatsächliche Profitabilität auf Bestellebene, indem Sie Verkaufsauszahlungen, Versandkosten, Zahlungsgebühren und Marktplatzprovisionen über Multi-Channel-E-Commerce-Aktivitäten hinweg abstimmen.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Welche Auftragnehmerprojekte und Kunden sind nach allen Auftragskosten tatsächlich profitabel? — Verbinden Sie Lead-Kalkulation, Auftragsausführung und tatsächliche Kostenverfolgung in einem einheitlichen Rentabilitätsrahmen für Auftragnehmer.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Ist das Café nach allen Zutaten-, Personal- und Betriebskosten wirklich profitabel? — Verbinden Sie Rezeptkalkulation, Umsatz, Lagerverbrauch und Betriebsausgaben in einem einheitlichen Rentabilitäts- und Cashflow-Rahmen.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Welche Frachtbuchungen sind nach allen Kosten, Gebühren und Währungsumrechnungen tatsächlich profitabel? — Messen Sie die Profitabilität auf Buchungsebene, indem Sie Umsatz, COGS, Bankgebühren und Containerkosten über Transaktionen in gemischten Währungen hinweg abstimmen.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Welche Container und Kunden sind über Zoll- und Flottenbetrieb hinweg tatsächlich profitabel? — Fassen Sie Zollabfertigungs- und Flottenausführungsdaten in einer einzigen, containerbezogenen Rentabilitätsansicht zusammen.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Was steht heute nach Jahren von Überweisungen und aufgelaufenen Zinsen tatsächlich noch offen? — Gleichen Sie langfristige Mitteltransfers und Zinsauflauf zu einem aktuellen offenen Saldo ab.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Wie werden unsere Finanzabschlüsse unter verschiedenen Betriebs- und Finanzierungsszenarien aussehen? — Prognostizieren Sie integrierte Finanzabschlüsse, indem Sie Umsatz, Ausgaben, Working Capital und Schulden in einem einheitlichen Modell verknüpfen.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Wie viel der ausgewiesenen Marge jedes Gebäudes stammt tatsächlich von diesem Gebäude und wie viel aus der Art der Gemeinkostenverteilung? — Verteilen Sie Gemeinkosten auf Betriebseinheiten, während die Ursprungstransaktionen erhalten bleiben und die Ergebnisse auf Einheitenebene mit den Unternehmenssummen abgestimmt werden.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Bei welchem maximalen Grundstückskaufpreis wird dieses Entwicklungsprojekt zu einer bankfähigen Investition? — Bewerten Sie wohnwirtschaftliche Entwicklungsmöglichkeiten durch Prüfung von Grundstücksvergleichswerten, Schätzung der Baukosten und Berechnung von Gewinn-zu-Kosten-Schwellenwerten.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Welche Großhandelspreise und Kundensegmente sichern tatsächlich die Marge, wenn Fracht, Zölle, Zahlungsbedingungen und FX vollständig eingerechnet sind? — Berechnen Sie SKU-bezogene Landed Costs, Cost-to-Serve und Pocket-Margin-Preiswasserfälle, um die grenzüberschreitende Großhandelsprofitabilität zu simulieren.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Was sollten wir für einen kundenspezifischen Etikettenauftrag in jeder Mengenstufe verlangen, um wettbewerbsfähig und profitabel zu bleiben? — Berechnen Sie parametrische Etikettenpreise, indem Sie Quadratzollkosten des Trägermaterials, Einrichtungskosten und Mengenrabattstaffeln gegen Wettbewerbsbenchmarks modellieren.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Wie hoch ist die tatsächliche Nettomarge je SKU, wenn reale Landed Costs und Einzelhandelsabzüge berücksichtigt werden? — Gleichen Sie die in der Bestellung geschätzten Landed Costs mit tatsächlichen Fracht-, Zoll-, FX- und Transportkosten ab und prüfen Sie gleichzeitig die Abzüge der Einzelhändler, um die Nettomarge auf SKU-Ebene offenzulegen.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Können wir die Personal-, Marketing- und Anbieterverpflichtungen dieser Woche eingehen, ohne dass uns vor dem Rechnungsabschluss das Geld ausgeht? — Verfolgen Sie wöchentliches Cash-Burn-Tempo, MRR-/ARR-Wasserfallabweichungen, Retentionskennzahlen und Personalkosten gegenüber dem Budget bis zum Monatsabschluss.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Wird unser Wachstumsplan das Geld aufbrauchen, bevor die Kohortenmonetarisierung aufholt? — Prognostizieren Sie mehrjährigen Cash-Burn, Runway, Unit Economics und Verwässerung durch Finanzierungsrunden auf Basis von Bottom-up-Kohorten- und Personalannahmen.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Ist jeder Shopify-Store tatsächlich profitabel, wenn echte SKU-Kosten, Gemeinkosten und Bankgebühren abgestimmt sind? — Gleichen Sie Verkaufsexporte mehrerer Shopify-Stores mit SKU-bezogenen COGS, zugeordneten OPEX in mehreren Währungen und Kontoauszügen ab, um eine verlässliche monatliche GuV zu erstellen.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Welche Reisebuchungen erzeugen nach Lieferantenkosten und B2B-Zahlungseingängen tatsächlich Nettogewinn und positiven Cashflow? — Berechnen Sie Auftragskosten je Reisebuchung, Bruttomargen, AR/AP-Ausgleich und operativen Cashflow über mehrere Währungen hinweg.
+- **[Kostenlose (0 £+ PWYW) Bau-Monats-CVR- & Accruals-Excel-Vorlage](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** — *Kostenlose Begleitvorlage!* Verfolgen Sie echten Prognosegewinn, Baustellenrückstellungen, Nachtragsrisiken und EAC-Margendrift jeden Monat, sobald die Bauarbeiten beginnen.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Welche Auftragnehmer-Projekte und Kunden sind nach allen Auftragkosten tatsächlich profitabel? Verbindet Lead-Kalkulation, Auftragsausführung und tatsächliche Kostenverfolgung.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Bei welchem maximalen Grunderwerbspreis bleibt ein Wohnbauprojekt bankfähig? Prüft Vergleichswerte, Baukosten und Profit-on-Cost-Schwellenwerte.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Bewerten Sie Mehrfamilien-Sanierungsrenditen unter Finanzierungs- und Betriebsszenarien.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Berechnen Sie Immobilienwerte über mehrere Bewertungsmethoden mit Steuer- und CapEx-Modellierung.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Warum ist Bargeld immer knapp? Prognostizieren Sie wöchentliche/monatliche Liquidität über Aufträge und Lieferanten-Zahlungsfristen.
+
+<details>
+<summary>Weitere 20+ Geschäfts-, E-Commerce- & Finanz-Excel-Entscheidungstoolkits von Theseus Workshop entdecken</summary>
+
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Messen Sie die Rentabilität von Multi-Währungshandel über grenzüberschreitende Operationen.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Vergleichen Sie Kredit-Szenarien mit risikoadjustierten Kreditnehmer- und Sicherheiten-Annahmen.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Trennen Sie private und geschäftliche Cashflows in unabhängig verfolgte Budget-Tracks.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Verteilen Sie gemeinsame Lieferantenrechnungen über mehrere Rechtsträger und Betriebsvermögen.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Verfolgen Sie Anlagepool-Eigentum kontinuierlich mit NAV-basierter Stückrechnung.
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Verbinden Sie Shopify-Verkäufe, Banktransaktionen, Werbeausgaben und Lagerbeschaffung in ein 12-Wochen-Cashflow-Framework.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Steuern Sie Preisempfehlungen durch konfigurierbare Leitplanken.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transformieren Sie Amazon Seller Central SQP- und Sellerboard-Exporte in standardisierte Management-Reviews.
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Allokieren Sie Fabrikarbeit, Utilities, Overhead und Materialkosten auf jede SKU.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Stimmen Sie Verkaufsauszahlungen, Versand, Zahlungsgebühren und Provisionen auf echte Order-Level-Rentabilität ab.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Verbinden Sie Rezeptkosten, Verkauf, Lagerverbrauch und OPEX für Café-Rentabilität.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Messen Sie Buchungslevel-Frachtrentabilität über Multi-Währungstransaktionen.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Konsolidieren Sie Zollabfertigung und Flottenausführung in Container-Level-Rentabilität.
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Stimmen Sie langfristige Mitteltransfers und Zinsansammlungen auf den aktuellen ausstehenden Saldo ab.
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Prognostizieren Sie integrierte Finanzberichte, die Umsatz, Aufwendungen, Working Capital und Schulden verknüpfen.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allokieren Sie gemeinsame Unternehmenskosten über betriebene Gebäude bei erhaltenen Audit-Trails.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Berechnen Sie SKU-Level-Landed Costs, Cost-to-Serve und Pocket-Margin-Wasserfälle.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Berechnen Sie parametrische Etikettenpreise über Mengenstaffeln und Substratkosten.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Stimmen Sie PO-Landed Costs gegen tatsächliche Fracht, Zölle, FX und Einzelhandelsabzüge ab.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Verfolgen Sie wöchentliches Cash-Burn-Tempo, MRR/ARR-Wasserfall-Abweichungen und Lohn & Gehalt vs. Budget.
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Prognostizieren Sie mehrjährigen Cash-Burn, Runway, Einheitsökonomik und Fundraising-Verwässerung.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Stimmen Sie Multi-Store-Shopify-Verkäufe gegen SKU-COGS, OPEX und Bankauszüge ab.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Berechnen Sie Buchungslevel-Tour-Auftragkosten, Bruttomargen und Multi-Währungs-Cashflow.
+
+</details>
 
 ---
 
 ## Lizenz
 
-Dieses Projekt ist unter der **Apache License 2.0** lizenziert. Siehe die Datei [LICENSE](LICENSE) für Details.
+Dieses Projekt ist unter der **Apache License 2.0** lizenziert. Details finden Sie in der [LICENSE](LICENSE)-Datei.

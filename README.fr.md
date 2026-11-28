@@ -1,201 +1,242 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Modèle Excel d'estimation de construction résidentielle au Royaume-Uni, tableur de chiffrage pour constructeurs et calculateur gratuit de devis pour extension de maison
-<img width="1116" height="790" alt="image" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
-
+# Modèle Excel d'estimation de construction résidentielle au Royaume-Uni, tableur de chiffrage pour constructeurs & calculateur gratuit de devis pour extension de maison
+<img width="1116" height="790" alt="UK Residential Construction Estimating Excel Template Dashboard" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%7C%20Plug--and--Play%20Excel-emerald.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%7C%20Local%20Excel-emerald.svg)](#)
+[![Pricing](https://img.shields.io/badge/Pricing-One--Time%20Purchase%20%C2%B7%20No%20SaaS-2251FF.svg)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
 [![Audience](https://img.shields.io/badge/Built%20For-UK%20Builders%2C%20Trades%20%26%20First--Time%20Estimators-orange.svg)](#)
 
-**Un modèle Excel d'estimation de construction résidentielle au Royaume-Uni prêt à l'emploi, un tableur de chiffrage de chantier pour constructeurs et un calculateur de devis de bâtiment en ligne gratuit. Conçu pour les constructeurs de maisons individuelles, les entreprises artisanales, les promoteurs immobiliers et les débutants qui doivent transformer les cotes d'un plan d'architecte en décomptes précis de main-d'œuvre et de matériaux, en comparaisons de prix de sous-traitants et en devis présentables au client en 1 minute. Aucune configuration de formule requise.**
+**Arrêtez de perdre plus de 4 000 £ sur les extensions de maison et l'aménagement de combles à cause des chutes oubliées, des bennes/échafaudages non refacturés et des bricolages de tableur du dimanche soir.** Ce **modèle Excel d'estimation de construction résidentielle au Royaume-Uni** plug-and-play et ce **calculateur en ligne gratuit de devis de construction** transforment des mesures architecturales brutes en décomposition précise de la main-d'œuvre, des matériaux et de la sous-traitance — plus un devis de construction propre, prêt pour le client — en quelques minutes. Aucune configuration de formule requise.
 
-> **Accès instantané depuis le navigateur • Aucune formule à tirer • Règles de correspondance automatique préconfigurées**  
-> **Calculateur web :** outil en ligne gratuit pour tester rapidement un chantier unique.  
-> **Classeur Excel :** modèle hors ligne complet pour un nombre illimité de devis, garanti satisfait ou remboursé pendant 30 jours.  
+> ### Choisissez comment vous souhaitez démarrer
 >
-> [🌐 Lancer le calculateur en ligne gratuit d'estimation de construction et de coût d'extension au Royaume-Uni (démonstration immédiate dans le navigateur)](https://hyvoid.github.io/uk-residential-costing-software/)
->
-> [📥 Télécharger le modèle Excel prêt à l'emploi d'estimation et de chiffrage de chantier pour constructeurs britanniques (classeur à formules automatiques + garantie de 30 jours)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+> - **Option 1 — Téléchargez le classeur Excel local complet et réutilisable (achat unique · garantie de remboursement de 30 jours) :** [Obtenez le modèle Excel complet en 8 onglets d'estimation et de calcul de coûts des chantiers pour constructeurs britanniques sur Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README) — prérempli avec des formules auto-mises à jour, réutilisable sur des soumissions illimitées, 100 % hors ligne pour la confidentialité commerciale, sans abonnement SaaS mensuel.
+> - **Option 2 — Essayez d'abord le calculateur gratuit dans le navigateur (sans inscription, test instantané) :** [Lancez le calculateur en ligne gratuit d'estimation de construction et de coût d'extension au Royaume-Uni](https://hyvoid.github.io/UK-residential-construction-estimating/) pour réaliser une estimation rapide d'un chantier directement dans votre navigateur.
+> - **Nouveau sur Theseus Workshop ? Testez d'abord notre qualité Excel hors ligne pour 0 £ :** Récupérez notre modèle compagnon **[Gratuit (0 £+, payez ce que vous voulez) — Modèle Excel mensuel de CVR construction et d'à-pour-valoir](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** pour voir comment nos classeurs plug-and-play fonctionnent sur votre bureau avant de moderniser votre flux d'estimation.
 
 ---
 
-## Ce que ce modèle vous aide à suivre : les points de douleur du chiffrage de construction et les solutions automatisées du tableur
+## Le flux de travail complet du profit de construction : Chiffrer correctement avant de construire → Protéger votre marge sur le chantier
 
-La plupart des devis de bâtiment perdent de l'argent parce que les tableurs standards mélangent des mesures physiques avec des estimations approximatives. Ce **modèle Excel de bordereau des quantités (BOQ) et de calendrier d'exécution des travaux** suit automatiquement chaque facteur de coût, afin que les débutants comme les constructeurs débordés puissent chiffrer un chantier avec précision dès le premier essai.
+La plupart des entrepreneurs du bâtiment résidentiel souffrent d'une double fuite de profit : ils **sous-évaluent les chantiers avant la signature** parce que les chutes et les installations de chantier sont oubliées, puis **ils perdent de vue le profit réel pendant la construction** parce que les factures des fournisseurs traînent derrière l'avancement du chantier.
 
-| Point de douleur du chiffrage de construction (requête de recherche fréquente) | Solution automatisée dans le tableur de chiffrage pour constructeurs |
-| :--- | :--- |
-| **Calculateur de marge forfaitaire contre marge bénéficiaire réelle** | Sépare les coûts directs de métier, les installations de chantier, les frais généraux de l'entreprise et la provision pour aléas de votre objectif de bénéfice, afin qu'une marge annoncée ne se transforme jamais en perte de trésorerie sur le chantier. |
-| **Comparaison des devis de sous-traitants et permutation des tarifs** | Compare comment le changement d'équipes de métier (par exemple, maçons locaux contre sous-traitants régionaux de terrassement) modifie le coût total du chantier et le bénéfice net sur exactement les mêmes mesures de plan. |
-| **Décomposition main-d'œuvre, matériaux, location de matériel et sous-traitance** | Suit les répartitions exactes à la livre et au penny entre main-d'œuvre, matériaux de construction, sous-traitants spécialisés et location de matériel et d'outillage pour chaque phase de la construction résidentielle. |
-| **Calculateur de pertes de briques, de bois et de tuiles de toiture** | Calcule les quantités d'achat supplémentaires au niveau de chaque poste pour les chutes de découpe et la casse sur chantier (par exemple 10 % sur les briques de parement ou 7 % sur le bois de structure) avant de chiffrer votre liste de matériaux. |
-| **Récupération des frais d'installation de chantier et des frais généraux** | Capture la location de bennes, l'échafaudage, les toilettes mobiles, les clôtures Heras et les coûts de gestion de chantier, puis les répartit sur les postes de travaux afin que les clients ne puissent pas marchander votre budget de fonctionnement. |
-| **Générateur de devis client contre coûts réels de métier** | Produit un échéancier de devis clair et prêt à présenter au propriétaire, qui masque vos tarifs journaliers de sous-traitance, vos allocations matériaux et vos pourcentages de marge, tout en faisant correspondre votre total interne à 0,01 £ près. |
-| **Rapprochement infaillible du BOQ et alertes de prix manquants** | Signale automatiquement les codes de métré non chiffrés, les tarifs de métier à zéro ou les écarts de total, afin que vous n'envoyiez jamais un appel d'offres sous-évalué. |
+Ces deux classeurs Excel légers de Theseus Workshop s'assemblent en un flux commercial propre, de bout en bout — sans payer 150 £/mois pour un logiciel ERP de construction gonflé :
 
----
+| Étape du projet | Boîte à outils | Ce qu'elle protège | Accès |
+| :--- | :--- | :--- | :--- |
+| **Étape 1 : Chiffrage & devis avant contrat** *(Ce classeur)* | **Moteur Excel d'estimation & de devis pour la construction résidentielle au Royaume-Uni** | Verrouille les chutes au niveau de chaque poste, les comparaisons de tarifs de sous-traitants, l'absorption des installations de chantier, le seuil de rentabilité et un devis PDF adapté aux propriétaires **avant de remporter le chantier**. | **[Achat unique · Garantie 30 jours](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)** |
+| **Étape 2 : Contrôle mensuel des coûts sur site** *(Compagnon gratuit)* | **Suivi mensuel de CVR construction & d'à-pour-valoir de chantier** | Prend votre marge de référence gagnée à l'Étape 1 et rapproche chaque mois les coûts comptabilisés, les à-pour-valoir non facturés, le risque d'avenants et l'Estimate at Completion (EAC) **chaque mois sur le chantier**. | **[Gratuit (0 £+, payez ce que vous voulez)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** |
 
-## Tutoriel de démarrage rapide : comment chiffrer un chantier de bâtiment et générer un devis client en 1 minute
-
-Vous n'avez besoin ni d'une formation d'économiste de la construction ni de compétences Excel pour mener une analyse professionnelle des coûts de construction. Suivez ces 4 étapes pour chiffrer une extension de maison, un aménagement de combles ou une rénovation complète :
-
-1. **Sélectionnez vos tarifs de métier et votre marge bénéficiaire cible (`01_Setup`)** : ouvrez l'onglet de configuration et choisissez votre profil tarifaire de métier actif dans le menu déroulant. Saisissez votre **pourcentage de frais généraux et de bénéfice (OHP %)**, votre **pourcentage d'aléas**, votre **mode de récupération des frais d'installation de chantier** et votre **taux de TVA britannique**.
-2. **Copiez et collez vos quantités de construction (`04_Project_Estimate`)** : collez directement dans la feuille vos codes de poste (`Takeoff_Item_Code`) et vos mesures de plan (`Measured_Quantity`). Le moteur de calcul préconfiguré associe automatiquement chaque poste à ses tarifs de main-d'œuvre, de matériaux, de matériel et de pertes.
-3. **Ajoutez les frais d'installation de chantier et les sommes provisionnelles client (`05_Adjustments`)** : saisissez les coûts d'aménagement de chantier propres au projet (semaines d'échafaudage, bennes d'évacuation de terre, installations sanitaires temporaires) et les allocations du propriétaire (meubles de cuisine, appareils sanitaires de salle de bain, portes à galandage).
-4. **Consultez votre récapitulatif de bénéfice en 1 minute et exportez le devis client (`06` à `08`)** : vérifiez votre véritable seuil de rentabilité et votre bénéfice net de trésorerie dans `06_Internal_Estimate`, confirmez les voyants d'audit verts dans `08_Checks`, puis imprimez directement en PDF le devis prêt pour le propriétaire depuis `07_Customer_Estimate`.
-
-### Pourquoi les constructeurs débordés passent de la démo web au modèle Excel réutilisable
-
-La comptabilité des coûts de construction est complexe en coulisses, mais **ce classeur Excel contient déjà toutes les règles de recherche, tous les multiplicateurs de pertes et toutes les formules dynamiques à débordement, préconfigurés et verrouillés en place**. 
-
-Vous n'avez jamais à écrire une formule, à réparer un `VLOOKUP` cassé, ni même à double-cliquer sur le coin d'une cellule pour tirer des formules vers le bas d'une colonne. Téléchargez le fichier sur votre ordinateur, **copiez et collez vos propres mesures de chantier**, et obtenez une décomposition commerciale complète en un clic :
-- **1 minute pour une analyse de coûts professionnelle** : passez des chiffres bruts d'un plan d'architecte à un appel d'offres entièrement audité, sans recruter un métreur indépendant.
-- **1 minute pour identifier les priorités de décision** : repérez immédiatement les lots de métier ou les facteurs de perte de matériaux qui rongent votre marge avant de signer un contrat à prix forfaitaire.
-- **Conçu pour la haute saison de construction** : consacrez vos soirées à vous reposer ou à gagner de nouveaux clients plutôt qu'à vous battre avec des tableurs défaillants. Après avoir testé un seul chantier dans l'application web, utilisez le fichier Excel de bureau pour enregistrer, dupliquer et réutiliser votre bibliothèque de tarifs sur un nombre illimité d'appels d'offres.
-
-> [📥 Procurez-vous le classeur Excel réutilisable d'estimation de construction au Royaume-Uni — collez vos données pour un chiffrage automatisé en 1 minute](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+> **Vous utilisez déjà notre modèle gratuit mensuel de CVR & à-pour-valoir ?** Un rapport CVR mensuel ne peut protéger votre marge cible que si votre **référence de soumission d'origine** a été correctement chiffrée dès le départ. Ce classeur d'estimation construit cette base de référence en quelques minutes — pour ne jamais démarrer un chantier déjà dans le rouge.
 
 ---
 
-## Comparaison des tableurs de chiffrage de construction : devis Excel manuels contre moteur de chiffrage BOQ automatisé
+## Ce que cet outil vous aide à suivre : Points de douleur de l'estimation de construction & solutions de tableur automatisées
 
-| Tâche de devis et de chiffrage de chantier | Tableurs Excel vierges standards et devis manuels | Modèle Excel de chiffrage résidentiel au Royaume-Uni automatisé |
+La plupart des devis de construction perdent de l'argent parce que les tableurs standard mélangent les mesures physiques et des estimations approximatives. Ce **modèle Excel de bordereau des quantités (BOQ) et de programme de travaux (Schedule of Works)** suit automatiquement chaque facteur de coût afin que les débutants et les constructeurs occupés puissent chiffrer les chantiers avec précision — et remettre au client une soumission nette et assurée dès la première tentative.
+
+| Point de douleur de l'estimation (requête de recherche fréquente) | Solution automatisée dans le tableur de chiffrage | Gain commercial immédiat pour vous |
 | :--- | :--- | :--- |
-| **Mise à jour des tarifs de sous-traitants sur un appel d'offres** | Nécessite de saisir à la main les nouveaux prix de main-d'œuvre et de matériaux dans des dizaines de lignes et de revérifier chaque formule `SUM`. | Changez le sous-traitant dans la liste déroulante de `01_Setup` pour rechiffrer en moins d'une seconde toutes les lignes de terrassement, de maçonnerie, de menuiserie et de lots techniques (M&E). |
-| **Calcul des pertes de découpe et de casse des matériaux** | Applique un seul pourcentage approximatif en bas du devis, ce qui sous-finance les postes à forte perte comme les briques de parement, les carreaux en porcelaine et les solives en bois C24. | Applique des multiplicateurs de pertes propres à chaque poste sur les mesures brutes avant de multiplier par les prix unitaires des fournisseurs. |
-| **Protection de l'échafaudage, de la location de bennes et des frais d'installation** | Liste l'échafaudage, les bennes et la supervision de chantier sur des lignes séparées en bas du devis, ce qui invite les propriétaires à les rayer lors des négociations de prix. | Absorbe mathématiquement les frais d'installation de chantier et les frais généraux dans les prix unitaires facturables de chaque métier, afin que chaque mètre carré construit couvre vos coûts de fonctionnement de chantier. |
-| **Ajout de nouveaux postes au calendrier d'exécution des travaux** | L'insertion de lignes au milieu de la feuille casse souvent les références de cellules ou laisse les nouveaux postes en dehors de la plage du total final. | Utilise les formules matricielles dynamiques modernes de Microsoft 365 / Excel 2021+, qui s'étendent automatiquement dès que vous collez de nouvelles lignes. |
-| **Création d'un échéancier de devis prêt pour le propriétaire** | Exige des heures de suppression manuelle des colonnes de marge interne via « Enregistrer sous », avec un risque de fuite accidentelle de votre base de coûts vers le client. | Génère automatiquement un onglet de devis distinct et sécurisé pour le client, tout en gardant vos tarifs de métier et vos objectifs de bénéfice strictement privés. |
+| **Calculateur de majoration (markup) vs. marge bénéficiaire pour constructeurs** | Sépare les coûts de corps d'état directs, les installations de chantier, les frais généraux d'exploitation et la provision pour aléas de votre objectif de profit | Connaissez votre seuil de rentabilité exact en livres (£) pour qu'une majoration chiffrée ne se transforme jamais en perte de trésorerie sur le chantier |
+| **Comparaison de devis de sous-traitants & substitution de tarifs** | Bascule les profils de tarification actifs des corps d'état entre main-d'œuvre, matériaux, sous-traitance et matériel sur exactement les mêmes mesures | Comparez deux devis de maçonnerie ou de terrassement en 1 seconde — sans retaper une seule ligne |
+| **Calculateur de chutes de maçonnerie, bois & tuiles de toiture** | Calcule les quantités d'achat supplémentaires au niveau du poste pour les chutes de coupe et la casse (p. ex. 10 % sur les briques de parement, 7 % sur le bois) | Arrêtez de payer 3 000 £–6 000 £ de votre poche pour des briques, tuiles et chutes de bois supplémentaires |
+| **Recouvrement des installations de chantier & frais généraux** | Capture la location de bennes, les échafaudages, les sanitaires mobiles, les clôtures Heras et la conduite de chantier, puis les répartit sur les postes facturables | Empêchez les propriétaires de rayer vos lignes d'échafaudage ou de bennes lors des négociations de prix |
+| **Générateur de devis client vs. coûts de corps d'état cachés** | Produit un planning de devis propre et adapté au propriétaire qui masque vos taux journaliers internes, vos allocations et vos pourcentages de profit | Ressemblez à un entrepreneur établi tout en faisant correspondre votre total de coûts interne à 0,01 £ près |
+| **Rapprochement BOQ sans erreur & alertes de prix manquants** | Signale automatiquement les codes de métré non chiffrés, les tarifs à zéro ou les déséquilibres de balance dans `08_Checks` | Envoyez des soumissions à prix fixe avec des contrôles d'audit verts au lieu de prier pour ne pas avoir cassé une formule `SUM` |
 
 ---
 
-## À qui s'adresse ce modèle : des modèles de chiffrage de construction par rôle et par métier
+## Aperçu du tableur
 
-Cet outil est conçu pour celles et ceux qui ont besoin de chiffres de bâtiment fiables immédiatement, sans passer des semaines à apprendre un logiciel d'estimation d'entreprise complexe :
+Vous souhaitez examiner la mise en page, la bibliothèque de tarifs, la cascade de profit interne et l'onglet de devis sécurisé pour le client avant de télécharger ? Prévisualisez le classeur dans Google Sheets :
 
-- **Petits constructeurs et constructeurs de maisons individuelles (`Builders Quote Template UK` et `Job Costing Spreadsheet`)** : des constructeurs de terrain qui chiffrent des chantiers résidentiels de 50 k£ à 500 k£ et ont besoin d'un **modèle de devis de bâtiment** rapide et reproductible pour sécuriser leur bénéfice net avant de signer des contrats JCT avec les propriétaires.
-- **Entrepreneurs spécialisés en extensions et en aménagement de combles (`House Extension Cost Calculator` et `Renovation Pricing Sheet`)** : des entreprises artisanales qui établissent des devis pour des extensions arrière de plain-pied, des extensions sur deux niveaux enveloppant la maison, des aménagements de combles avec lucarne et des conversions de garage, et qui veulent des **décomptes instantanés des coûts de main-d'œuvre et de matériaux**.
-- **Estimateurs débutants et sous-traitants de métier évoluant vers l'entreprise générale (`Beginner Construction Estimating Spreadsheet`)** : des maçons, charpentiers et constructeurs qui chiffrent leurs premiers projets clés en main et ont besoin d'une **liste de contrôle structurée du calendrier d'exécution des travaux** pour qu'aucun coût de chantier caché ne soit oublié.
-- **Métreurs indépendants et économistes de la construction juniors (`BOQ Excel Template` et `Tender Schedule Workbook`)** : des professionnels de l'estimation qui gèrent plusieurs grilles tarifaires de sous-traitants régionaux et veulent un **classeur de chiffrage de bordereau des quantités** propre et sans maintenance.
-- **Auto-constructeurs, marchands de biens et propriétaires (`House Building Cost Calculator` et `Refurbishment Budget Tracker`)** : des maîtres d'ouvrage qui veulent un **tableur de budget de construction** ascendant pour vérifier la cohérence des devis de constructeurs et repérer les sommes provisionnelles manquantes avant le démarrage des travaux.
+**[Voir l'aperçu du tableur en direct sur Google Sheets](https://docs.google.com/spreadsheets/d/1ZHLhSVekkB-s3p9X6T03heVHA71k5-Sp/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-*Note de périmètre* : conçu spécialement pour la construction résidentielle britannique, les extensions, les rénovations et les maisons neuves. Non destiné aux contrats d'infrastructure routière de plusieurs millions de livres, aux ERP comptables multi-utilisateurs dans le cloud, ni au métré de polygones de modèles BIM 3D.
+> **Note de compatibilité :** L'aperçu Google Sheets peut afficher occasionnellement des erreurs `#NAME?` ou des avertissements de formule en raison des différences de tableaux dynamiques entre Google Sheets et Microsoft Excel. Ce sont des artefacts propres à l'aperçu et ils n'apparaissent pas dans le fichier `.xlsx` téléchargé. Ouvrez le classeur complet dans Microsoft 365, Excel 2021/2024 ou un WPS moderne pour la fonctionnalité automatisée complète.
 
 ---
 
-## Scénarios de chantier réels : comment les débutants et les entrepreneurs débordés chiffrent leurs chantiers sans expérience de l'estimation
+## Tutoriel de démarrage rapide : Chiffrer un chantier & générer un devis client en 4 étapes simples
 
-Les moteurs de recherche et les forums professionnels sont pleins de constructeurs qui demandent comment chiffrer rapidement des chantiers résidentiels sans sous-évaluer. Voici comment ce modèle résout les trois scénarios d'estimation les plus courants grâce à de simples copier-coller :
+Vous n'avez pas besoin d'une formation de métreur ni de compétences Excel avancées pour produire une soumission de construction défendable. Chaque règle de correspondance, chaque multiplicateur de chute et chaque tableau dynamique à propagation est déjà préconstruit et se met à jour automatiquement :
 
-### Scénario 1 : chiffrer une extension arrière ou un aménagement de combles en moins de 15 minutes
-Au lieu de fixer un écran vide le dimanche soir, collez vos mètres carrés mesurés de fondations, de murs à cavité, de toiture-terrasse chaude et de plaques de plâtre dans `04_Project_Estimate`. Le classeur récupère automatiquement les tarifs correspondants de main-d'œuvre, de matériaux et de matériel, ajoute les pertes de découpe au niveau de chaque poste et produit à la fois votre feuille de coûts interne et le devis PDF destiné au propriétaire.
-
-### Scénario 2 : comparer deux devis de sous-traitants avant de remettre une offre
-Lorsque votre équipe habituelle de terrassement ou de couverture est entièrement réservée, vous devez souvent faire appel à un sous-traitant légèrement plus cher. Plutôt que de ressaisir toute l'estimation, changez le profil de sous-traitant actif dans `01_Setup`. Vous voyez immédiatement comment les tarifs de la nouvelle équipe modifient votre prix d'offre total et votre marge bénéficiaire nette, ce qui vous permet d'ajuster votre devis avant de l'envoyer au client.
-
-### Scénario 3 : vérifier si un chantier à prix forfaitaire vaut réellement la peine d'être accepté
-Avant d'engager votre équipe sur une rénovation de 16 semaines en pleine saison, collez les quantités du chantier dans le classeur et consultez `06_Internal_Estimate`. La feuille affiche votre seuil de rentabilité exact en livres (£), la part de trésorerie qui va aux sous-traitants par rapport aux matériaux, et le bénéfice net restant après couverture des frais d'installation de chantier et des aléas.
+1. **Sélectionnez vos tarifs de corps d'état & marge bénéficiaire cible (`01_Setup`)** : Choisissez votre profil de tarification de corps d'état actif dans le menu déroulant. Saisissez vos **Frais généraux & profit (OHP %)** cibles, **Provision pour aléas %**, le **mode de récupération des installations de chantier** et le **taux de TVA britannique**.
+2. **Copiez et collez vos quantités de construction (`04_Project_Estimate`)** : Collez vos codes de postes (`Takeoff_Item_Code`) et mesures de plans (`Measured_Quantity`) directement dans la feuille. Le moteur fait automatiquement correspondre chaque ligne à ses tarifs de main-d'œuvre, matériaux, matériel et chutes au niveau du poste.
+3. **Ajoutez les installations de chantier & sommes provisionnées du client (`05_Adjustments`)** : Saisissez les coûts d'installation spécifiques au chantier (semaines d'échafaudage, bennes d'évacuation, sanitaires temporaires) et les allocations du propriétaire (meubles de cuisine, sanitaires, portes pliantes).
+4. **Vérifiez votre plancher de profit & exportez le devis client (`06` à `08`)** : Confirmez votre seuil de rentabilité et le profit net en espèces dans `06_Internal_Estimate`, vérifiez tous les voyants d'audit verts dans `08_Checks`, et imprimez le planning sécurisé pour le client depuis `07_Customer_Estimate` directement en PDF.
 
 ---
 
-## Pourquoi j'ai créé ce moteur de chiffrage de construction
+## Démo web gratuite vs. classeur Excel local complet et réutilisable
 
-La plupart des estimations de bâtiment résidentiel comprises entre 100 000 £ et 500 000 £ perdent de l'argent avant même l'arrivée de la première pelleteuse sur le chantier. Cela s'explique par le fait que les petits constructeurs sont contraints de choisir entre des logiciels d'entreprise surdimensionnés qui demandent des mois d'apprentissage et des tableurs bricolés et fragiles, où les mesures, les pertes et les prix de métier sont saisis dans la même cellule.
+La démo navigateur est conçue pour un essai rapide de 60 secondes. Lorsque vous chiffrez de vrais chantiers résidentiels — et que vous souhaitez enregistrer vos propres tarifs de corps d'état, comparer des sous-traitants et exporter des devis clients propres sans frais mensuels de logiciel — passez au classeur local complet :
 
-Sur une extension récente à deux niveaux de 260 000 £, un constructeur a appliqué une marge forfaitaire de 15 % à un tarif tout compris au mètre carré de maçonnerie. Or, l'accès arrière étroit imposait la location d'un petit dumper, et les briques de parement choisies présentaient un taux de perte à la découpe de 10 % au lieu des 5 % standard. Comme le constructeur utilisait un seul tarif combiné, 4 200 £ de pertes de briques supplémentaires et 3 800 £ de location de matériel supplémentaire n'ont jamais été facturés au chantier. Le devis a remporté le marché, mais après 5 mois sur site, le constructeur n'a dégagé qu'un rendement net de 3,4 % au lieu des 16 % prévus, ce qui a anéanti sa trésorerie d'exploitation.
+| Capacité | Calculateur web en ligne gratuit | Classeur Excel local complet (**Achat unique · Garantie 30 jours**) |
+| :--- | :--- | :--- |
+| **Idéal pour** | Contrôle logique rapide d'un chantier unique dans le navigateur | Soumissions illimitées d'extensions, d'aménagements de combles & de rénovations |
+| **Bibliothèque de tarifs de corps d'état & sous-traitants personnalisée** | Tarifs d'exemple fixes | Enregistrez, modifiez et basculez des grilles de tarifs régionales de sous-traitants illimitées |
+| **Chutes de matériaux & dérogations poste par poste** | Démo basique | Moteur de chutes à 3 niveaux complet (Dérogation manuelle → Référentiel de postes → Valeur par défaut globale) |
+| **Devis PDF désensibilisé pour le propriétaire (`07_Customer_Estimate`)** | Résumé uniquement | Planning sécurisé pour le client avec installations & OHP automatiquement absorbés à 0,01 £ près |
+| **Audit anti-erreur à 6 points (`08_Checks`)** | Non inclus | Détecte automatiquement les tarifs manquants, les codes non enregistrés & les écarts de balance |
+| **Confidentialité commerciale & coût récurrent** | Session navigateur | **Fichier local 100 % hors ligne** — payez une fois, réutilisez pour toujours, zéro frais SaaS |
 
-J'ai créé ce **classeur d'estimation de construction résidentielle au Royaume-Uni** pour que tout constructeur ou débutant puisse éviter cette erreur en 60 secondes. En séparant les mesures physiques de bâtiment des listes de prix de métier, en calculant les pertes par matériau et en intégrant automatiquement les frais d'installation de chantier dans les prix unitaires client, le tableur assume pour vous le gros du travail commercial.
-
----
-
-## La logique commerciale et la méthodologie : comment ce tableur protège vos marges bénéficiaires (en langage clair)
-
-Vous n'avez pas besoin d'un diplôme de comptabilité pour diriger une entreprise de bâtiment rentable, car les règles commerciales sont déjà intégrées dans les cellules. Derrière le simple flux de travail par copier-coller, le tableur protège votre solde bancaire en corrigeant trois angles morts financiers invisibles qui piègent la plupart des constructeurs de maisons individuelles :
-
-### 1. Séparer les mesures de bâtiment des prix de métier (corriger le piège marge forfaitaire contre marge bénéficiaire)
-- **Le fait objectif** : ajouter une marge forfaitaire de 20 % à 100 000 £ de coûts de construction ne vous donne qu'une marge bénéficiaire de 16,67 % (20 000 £ de bénéfice divisés par un prix de 120 000 £). Pire encore, si vous saisissez un seul prix combiné au mètre carré dans un tableur, vous n'avez aucune idée de la part de cet argent absorbée par les matériaux, la main-d'œuvre, la location d'outillage ou les honoraires de sous-traitants lorsque les prix des fournisseurs augmentent.
-- **Comment l'outil vous protège** : le classeur répartit chaque tâche de construction en quatre catégories claires : **main-d'œuvre, matériaux, sous-traitants et location de matériel**. Vos mesures physiques restent fixes dans une colonne, tandis que les prix sont récupérés automatiquement depuis une table de correspondance. Quand les prix du bois ou des briques bondissent, vous mettez à jour une seule fois la table des tarifs et chaque devis se met à jour instantanément, sans toucher à une seule formule.
-
-### 2. Des multiplicateurs automatiques de pertes de matériaux poste par poste (stopper les fuites de trésorerie silencieuses)
-- **Le fait objectif** : si un plan d'architecte indique 100 mètres carrés de maçonnerie ou de couverture, vous ne pouvez pas acheter 100 mètres carrés de matériaux. Les découpes autour des fenêtres, les briques cassées dans les palettes et les chutes de bois signifient que vous devez en réalité acheter 105 à 115 mètres carrés. Sur un projet de 200 000 £, oublier de facturer les pertes de découpe oblige le constructeur à payer de 3 000 £ à 6 000 £ de matériaux supplémentaires sur son propre bénéfice.
-- **Comment l'outil vous protège** : chaque code de poste du modèle possède son propre pourcentage de pertes intégré. Lorsque vous collez 100 mètres carrés de mesure de plan, le tableur chiffre automatiquement le volume d'achat complet nécessaire sur le chantier, afin que le client paie l'utilisation réelle des matériaux.
-
-### 3. Absorption proportionnelle des frais généraux et des frais d'installation (empêcher le marchandage des prix par le client)
-- **Le fait objectif** : les propriétaires veulent payer pour des résultats visibles comme les murs, la toiture et les cuisines ; ils détestent payer pour les bennes, l'échafaudage, les toilettes mobiles, l'assurance de chantier et votre temps de gestion des travaux. Si vous listez 12 000 £ de frais d'installation de chantier et 25 000 £ de bénéfice du constructeur sur des lignes séparées en bas d'un devis, les clients tentent systématiquement de marchander ces lignes ou proposent de « commander leurs propres bennes » pour réduire votre prix.
-- **Comment l'outil vous protège** : l'onglet de devis client (`07_Customer_Estimate`) répartit automatiquement vos frais d'installation de chantier, votre provision pour aléas et votre objectif de bénéfice de manière uniforme sur les tâches de construction visibles (terrassement, maçonnerie, couverture, plâtrerie). Le propriétaire voit une liste de prix détaillée et claire qui totalise exactement votre objectif au dernier centime près (0,01 £), tandis que la récupération de vos frais généraux et vos marges bénéficiaires restent totalement invisibles et protégées de la négociation.
+> **Une allocation de chutes de maçonnerie oubliée ou une ligne de bennes négociée coûte 2 000 £–5 000 £+.** Ce classeur plug-and-play se rembourse dès votre tout premier devis.
+>
+> **[📥 Téléchargez le classeur Excel complet d'estimation de construction résidentielle au Royaume-Uni (achat unique · garantie de remboursement de 30 jours sans condition)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
-## À propos du développeur et d'autres modèles de gestion prêts à l'emploi
+## Comparaison des tableurs d'estimation de construction : Devis DIY manuels vs. moteur BOQ automatisé
 
-Je conçois des outils d'aide à la décision pratiques et prêts à l'emploi ainsi que des modèles Excel automatisés pour les dirigeants qui veulent des réponses commerciales claires sans configuration logicielle complexe ni maintenance manuelle de formules. Chaque modèle repose sur un objectif unique : **collez vos chiffres bruts et obtenez en 1 minute une visibilité financière prête pour la décision.**
-
-- [📥 **Télécharger le modèle Excel d'estimation de construction résidentielle au Royaume-Uni et de chiffrage de chantier (garantie satisfait ou remboursé de 30 jours incluse)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
-- [🌐 **Essayez d'abord le calculateur gratuit de coûts de construction au Royaume-Uni dans le navigateur**](https://hyvoid.github.io/uk-residential-costing-software/)
-- [🛠️ **Parcourir tous les moteurs de chiffrage Excel, tableaux de bord de trésorerie et kits d'estimation prêts à l'emploi sur Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+| Tâche de devis & de calcul de coûts de chantier | Tableurs Excel vierges standards & devis manuels | Modèle Excel automatisé de coûts résidentiels britanniques |
+| :--- | :--- | :--- |
+| **Mise à jour des tarifs de sous-traitants dans une soumission** | Taper les nouveaux prix de main-d'œuvre et de matériaux dans des dizaines de lignes à la main en priant pour qu'aucune formule `SUM` ne casse | Basculez le menu déroulant de l'entrepreneur dans `01_Setup` pour rechiffrer toutes les lignes de terrassement, maçonnerie, menuiserie & CVC en moins d'1 seconde |
+| **Calcul des chutes de coupe & de casse des matériaux** | Appliquer un pourcentage global approximatif en bas, sous-finançant les postes à forte chute comme les briques de parement, les carreaux en porcelaine et les solives C24 | Applique des multiplicateurs de chute spécifiques aux postes sur les mesures brutes avant de multiplier par les prix unitaires fournisseurs |
+| **Protéger échafaudages, bennes & installations de chantier** | Lister échafaudages, bennes et conduite de chantier comme lignes séparées en bas — invitant les clients à les négocier à la baisse | Absorbe mathématiquement les installations de chantier et frais généraux dans les prix unitaires des corps d'état facturables pour que chaque m² construit couvre vos coûts de chantier |
+| **Ajouter de nouveaux postes au programme de travaux** | Insérer des lignes au milieu de la feuille casse souvent les références de cellules ou laisse les nouveaux postes hors de la plage du total final | Les formules de tableaux dynamiques Microsoft 365 / Excel 2021+ modernes s'étendent automatiquement dès que vous collez de nouvelles lignes |
+| **Créer un planning de devis adapté au propriétaire** | Des heures pour supprimer les colonnes de marge internes via « Enregistrer sous », au risque de divulguer accidentellement votre base de coûts | Génère automatiquement un onglet de devis séparé et sécurisé pour le client tout en gardant vos tarifs et profits strictement privés |
 
 ---
 
+## Pour qui c'est fait : Modèles d'estimation de construction par rôle & corps d'état
+
+Ce classeur est conçu pour des professionnels de terrain qui veulent **la précision d'estimation des grandes entreprises sans passer des mois à apprendre un logiciel d'entreprise** :
+
+- **Petits & entrepreneurs résidentiels (`Builders Quote Template UK` & `Job Costing Spreadsheet`)** : Constructeurs de terrain chiffrant des chantiers résidentiels de 50 000 £–500 000 £ qui ont besoin d'un **modèle de devis de construction** rapide et répétable pour verrouiller le profit net avant de signer des contrats de propriétaire JCT.
+- **Entrepreneurs d'extensions & d'aménagements de combles (`House Extension Cost Calculator` & `Renovation Pricing Sheet`)** : Entrepreneurs de corps d'état chiffrant des extensions arrière de plain-pied, des extensions enveloppantes à étage, des aménagements de combles avec lucarne et des conversions de garage qui veulent des **décompositions instantanées des coûts de main-d'œuvre et de matériaux**.
+- **Estimateurs débutants & sous-traitants passant à la maîtrise d'œuvre (`Beginner Construction Estimating Spreadsheet`)** : Maçons, menuisiers et artisans chiffrant leurs premiers projets clés en main qui ont besoin d'une **liste de contrôle de programme de travaux** structurée pour ne rien oublier des coûts de chantier cachés.
+- **Estimateurs indépendants & métreurs juniors (`BOQ Excel Template` & `Tender Schedule Workbook`)** : Professionnels de l'estimation gérant plusieurs grilles régionales de tarifs de sous-traitants qui veulent un **classeur de chiffrage de bordereau des quantités** propre et sans maintenance.
+- **Auto-constructeurs, investisseurs en rénovation & propriétaires (`House Building Cost Calculator` & `Refurbishment Budget Tracker`)** : Maîtres d'ouvrage qui veulent un **tableur de budget de construction** ascendant pour vérifier les devis de constructeurs et repérer les sommes provisionnées manquantes avant le démarrage des travaux.
+
+*Note de périmètre* : Conçu spécifiquement pour la construction résidentielle britannique, les extensions, rénovations et constructions neuves. Non prévu pour les marchés de travaux publics à plusieurs millions de livres, les ERP cloud multi-utilisateurs ou le métré 3D BIM polygonal.
+
+---
+
+## Scénarios réels de construction : Comment des entrepreneurs occupés chiffrent des chantiers sans service d'estimation
+
+### Scénario 1 : Chiffrer une extension arrière ou un aménagement de combles en moins de 15 minutes
+Au lieu de fixer un écran vide le dimanche soir, collez vos mètres carrés mesurés de fondations, de murs à double cloison, de toiture-plateau chaude et de cloisons sèches dans `04_Project_Estimate`. Le classeur extrait automatiquement les tarifs de main-d'œuvre, de matériaux et de matériel correspondants, ajoute les chutes au niveau de chaque poste et produit à la fois votre feuille de coûts interne et le devis PDF propre du propriétaire.
+
+### Scénario 2 : Comparer deux devis de sous-traitants avant de soumettre une offre
+Lorsque votre équipe habituelle de terrassement ou de couverture est déjà réservée, vous devez souvent faire appel à un sous-traitant plus cher. Plutôt que de retaper toute l'estimation, basculez le profil d'entrepreneur actif dans `01_Setup`. Vous voyez immédiatement comment les tarifs de la nouvelle équipe déplacent votre prix de soumission global et votre marge bénéficiaire nette — vous permettant d'ajuster votre devis avant de l'envoyer.
+
+### Scénario 3 : Vérifier si un chantier à prix fixe vaut vraiment la peine
+Avant d'immobiliser votre équipe 16 semaines sur une rénovation en haute saison, collez les quantités et vérifiez `06_Internal_Estimate`. Vous voyez immédiatement votre seuil de rentabilité exact en livres (£), les espèces allant aux sous-traitants vs. aux matériaux, et le profit net clair après installations de chantier et provisions.
+
+---
+
+## Pourquoi j'ai construit ce moteur de calcul des coûts de construction
+
+La plupart des estimations résidentielles entre 100 000 £ et 500 000 £ perdent de l'argent avant que la première pelleteuse n'arrive sur le chantier. Cela arrive parce que les petits constructeurs sont contraints de choisir entre des logiciels d'entreprise gonflés qui prennent des mois à apprendre et des tableurs DIY fragiles où les mesures, les chutes et les tarifs de corps d'état sont tapés dans la même cellule.
+
+Sur une récente extension à étage de 260 000 £, un constructeur a ajouté une majoration forfaitaire de 15 % à un tarif tout-compris de maçonnerie au mètre carré. Cependant, l'accès arrière étroit exigeait la location d'un mini-dumper, et les briques de parement choisies avaient un taux de chute de coupe de 10 % au lieu des 5 % standards. Parce que le constructeur a utilisé un tarif combiné unique, 4 200 £ de chutes de briques supplémentaires et 3 800 £ de location de matériel supplémentaire n'ont jamais été facturés au chantier. Le devis a remporté les travaux, mais après 5 mois sur le chantier, le constructeur est reparti avec une rentabilité nette de 3,4 % au lieu des 16 % prévus, anéantissant sa trésorerie d'exploitation.
+
+J'ai construit ce **classeur d'estimation de construction résidentielle britannique** pour que tout constructeur ou débutant puisse éviter cette erreur en 60 secondes. En gardant les mesures physiques de construction séparées des grilles de tarifs des corps d'état, en calculant les chutes par matériau et en intégrant automatiquement les installations de chantier dans les prix unitaires clients, le tableur fait le gros du travail commercial pour vous.
+
+---
+
+## La logique métier & la méthodologie : Comment ce tableur protège votre profit (en langage clair)
+
+Vous n'avez pas besoin d'un diplôme de comptabilité pour gérer une entreprise de construction rentable, car les garde-fous commerciaux sont déjà câblés dans les cellules :
+
+### 1. Séparer les mesures de construction des tarifs de corps d'état (Corriger le piège majoration vs. marge)
+- **Le fait objectif** : Ajouter une majoration de 20 % à 100 000 £ de coûts ne donne qu'une marge bénéficiaire de 16,67 % (20 000 £ de profit divisés par 120 000 £ de chiffre d'affaires). Pire, si vous tapez un prix mélangé unique par m² dans une cellule, vous perdez la visibilité sur les matériaux, la main-d'œuvre, la location de matériel et les variations de sous-traitance dès que les prix fournisseurs flambent.
+- **Comment l'outil vous protège** : Le classeur scinde chaque tâche en quatre compartiments : **Main-d'œuvre, Matériaux, Sous-traitance et Location de matériel**. Les mesures physiques restent fixes tandis que les tarifs sont tirés dynamiquement de votre bibliothèque — mettez à jour les prix du bois ou des briques une fois, et chaque devis recalcule instantanément.
+
+### 2. Multiplicateurs de chutes de matériaux automatiques poste par poste (Stopper les fuites de trésorerie silencieuses)
+- **Le fait objectif** : Si un plan montre 100 m² de maçonnerie ou de couverture, les coupes autour des ouvertures et la casse sur palettes signifient que vous devez en réalité acheter 105 à 115 m². Sur un chantier de 200 000 £, oublier de chiffrer les chutes de coupe vide silencieusement 3 000 £–6 000 £ directement de votre profit net.
+- **Comment l'outil vous protège** : Chaque code de poste porte son propre pourcentage de chute (avec prise en charge de dérogation manuelle). Collez 100 m² de métré de plan, et le classeur chiffre automatiquement le volume d'achat réellement requis sur le chantier.
+
+### 3. Absorption proportionnelle des frais généraux & installations de chantier (Prévenir le marchandage des prix clients)
+- **Le fait objectif** : Les propriétaires paient volontiers les murs, toitures et cuisines — ils détestent payer les bennes, échafaudages, sanitaires mobiles et la conduite de chantier. Lister 12 000 £ d'installations de chantier et 25 000 £ de profit du constructeur comme lignes visibles en bas invite les clients à exiger des remises ou à « commander leurs propres bennes ».
+- **Comment l'outil vous protège** : `07_Customer_Estimate` absorbe mathématiquement vos installations de chantier, provisions et profit cible proportionnellement sur les sections de travaux visibles. Le client voit un devis détaillé propre correspondant à votre somme interne à 0,01 £ près, tandis que votre marge d'exploitation reste totalement protégée.
+
+---
+
+## Questions, retours & mises à jour du produit
+
+Ce classeur de chiffrage est activement maintenu autour des devis de construction résidentielle britannique, des travaux mesurés, des coûts de corps d'état et des estimations orientées client.
+
+- **Questions & adéquation du flux de travail :** [Posez des questions sur les mesures, le programme de travaux, les tarifs main-d'œuvre/matériaux, les sous-traitants, les installations de chantier ou les devis de constructeurs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Idées & améliorations :** [Proposez des sections de travaux résidentiels manquantes, des règles de coûts ou des sorties de devis](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Signaler un problème technique :** [Ouvrez le formulaire de problème de chiffrage résidentiel britannique](https://github.com/HyVoid/UK-residential-construction-estimating/issues/new?template=bug-report.yml)
+- **Mises à jour du produit :** [Suivez les notes de maintenance et d'amélioration](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Lors du signalement d'un problème de chiffrage, veuillez mentionner la section de travaux, l'unité, la saisie du tarif et le résultat attendu vs. obtenu avec des chiffres anonymisés (ne publiez jamais de devis clients réels ni d'adresses).*
+
+---
+
+## À propos de Theseus Workshop — Boîtes à outils de décision Excel locales plug-and-play
+
+**Theseus Workshop** construit des boîtes à outils de décision Excel légères, abordables et stockées localement pour les constructeurs, entrepreneurs et dirigeants qui veulent **une clarté commerciale de niveau direction en quelques minutes** — sans logiciel d'entreprise gonflé ni abonnements mensuels récurrents.
+
+- [📥 **Obtenez le classeur Excel complet d'estimation de construction résidentielle britannique (achat unique · garantie 30 jours)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+- [🎁 **Associez-le à notre modèle Excel gratuit (0 £+ PWYW) mensuel de CVR construction & à-pour-valoir**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)
+- [🌐 **Essayez d'abord le calculateur britannique de coûts de construction gratuit dans le navigateur**](https://hyvoid.github.io/UK-residential-construction-estimating/)
+- [🛠️ **Parcourez toutes les boîtes à outils plug-and-play de décision construction & business sur Theseus Workshop**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+
+---
 
 ## Détails techniques
 
 <details>
-<summary>Pour les réviseurs techniques, les praticiens d'Excel et les collaborateurs</summary>
+<summary>Pour les examinateurs techniques, praticiens Excel et contributeurs (Architecture, pièges, exemple chiffré, formules & règles de validation)</summary>
 
 ### Architecture du classeur
 
-Le système fonctionne à travers quatre couches fonctionnelles distinctes réparties sur huit feuilles de calcul. Les données s'écoulent strictement dans un seul sens (Configuration $\rightarrow$ Données de base $\rightarrow$ Calcul $\rightarrow$ Sortie), éliminant les références circulaires et garantissant l'intégrité des données :
+Le système fonctionne sur quatre couches fonctionnelles distinctes réparties sur huit feuilles de calcul. Les données circulent strictement dans un sens ($\text{Configuration} \rightarrow \text{Données de référence} \rightarrow \text{Calcul} \rightarrow \text{Sortie}$), éliminant les références circulaires et préservant l'intégrité des données :
 
-```
-[01_Setup] (Global Parameters & Contractor Switcher)
+```text
+[01_Setup] (Paramètres globaux & sélecteur d'entrepreneur)
    │
-   ├── Controls currency, contractor selection, waste defaults, prelims mode, and margin targets
+   ├── Contrôle la devise, la sélection d'entrepreneur, les chutes par défaut, le mode d'installations et les cibles de marge
    ▼
 [02_Item_Master] ─────────────▶ [03_Rate_Library]
-(WBS Taxonomy & Descriptions)    (Subcontractor Rate Matrix: Labour / Material / Plant)
+(Taxonomie WBS & descriptions)    (Matrice de tarifs de sous-traitants : Main-d'œuvre / Matériaux / Matériel)
    │                               │
    └──────────────┬────────────────┘
                   ▼
        [04_Project_Estimate] ◀────── [05_Adjustments]
-       (Dynamic Calculation Engine)   (Prelims, Provisional Sums, Site Allowances)
+       (Moteur de calcul dynamique)   (Installations, sommes provisionnées, allocations de chantier)
                   │
          ┌────────┴────────────────────────┐
          ▼                                 ▼
 [06_Internal_Estimate]           [07_Customer_Estimate]
-(Detailed Commercial Bottom-Line) (Clean Desensitized Client Tender)
+(Ligne de fond commerciale détaillée) (Soumission client propre et désensibilisée)
          │                                 │
          └────────────────┬────────────────┘
                           ▼
                      [08_Checks]
-         (Data Integrity, Code Mapping, Margin Audit)
+         (Intégrité des données, mapping des codes, audit de marge)
 ```
 
-| Couche | Nom de la feuille de calcul | Responsabilité opérationnelle | Type d'entrée / de formule |
+| Couche | Feuille | Responsabilité opérationnelle | Type d'entrée / formule |
 | :--- | :--- | :--- | :--- |
-| **01. Contrôle** | `01_Setup` | Contient toutes les variables de configuration globales, les métadonnées de l'entreprise, les marges cibles et les déclencheurs de la liste déroulante des entreprises. | Saisies utilisateur et listes dynamiques |
-| **02. Données de base** | `02_Item_Master` | Définit le WBS standard, les codes de corps d'état (`GW`, `MAS`, `CAR`, etc.), les unités de mesure et la perte de matériaux par défaut. | Taxonomie de base (statique / ajout) |
-| **02. Données de base** | `03_Rate_Library` | Maintient des vecteurs de coûts multi-entreprises pour la main-d'œuvre, les matériaux, la sous-traitance et les engins. | Tables de tarification relationnelles |
-| **03. Calcul** | `04_Project_Estimate` | Espace de travail principal. Intègre les quantités de métré, évalue la perte effective, rapproche les taux des entreprises et agrège les lignes de coûts directs. | Matricules dynamiques à point d'entrée unique |
-| **03. Calcul** | `05_Adjustments` | Isole les frais généraux de chantier, les durées d'échafaudage et de bennes, et les allowances provisionnelles client. | Bordereaux d'articles structurés |
-| **04. Reporting** | `06_Internal_Estimate` | Construit la cascade commerciale complète : coûts directs + frais de chantier = coût principal $\rightarrow$ frais généraux et bénéfices $\rightarrow$ aléas $\rightarrow$ seuil de rentabilité. | Agrégation dynamique par section |
-| **04. Reporting** | `07_Customer_Estimate` | Synthétise un bordereau de devis client auditable et désensibilisé, en mélangeant les frais généraux dans les taux unitaires. | Matricules dynamiques désensibilisés |
-| **04. Gouvernance** | `08_Checks` | Exécute en continu 6 contrôles d'intégrité des données, la détection des codes non mappés, les alertes de taux manquants et le rapprochement de la balance. | Audits booléens automatisés et analyse d'écarts |
+| **01. Contrôle** | `01_Setup` | Contient toutes les variables de configuration globales, métadonnées d'entreprise, marges cibles et déclencheurs de menu déroulant d'entrepreneur. | Saisies utilisateur & listes dynamiques |
+| **02. Données de référence** | `02_Item_Master` | Établit la WBS standard, les codes de corps d'état (`GW`, `MAS`, `CAR`, etc.), les unités de mesure et les chutes de matériaux par défaut. | Taxonomie de référence (statique / ajout) |
+| **02. Données de référence** | `03_Rate_Library` | Maintient des vecteurs de coûts multi-entrepreneurs pour la main-d'œuvre, les matériaux, la sous-traitance et le matériel. | Tables de tarification relationnelles |
+| **03. Calcul** | `04_Project_Estimate` | Espace de travail principal. Ingeste les quantités de métré, évalue les chutes effectives, associe les tarifs d'entrepreneur et agrège les lignes de coûts directs. | Tableaux dynamiques à propagation à point unique |
+| **03. Calcul** | `05_Adjustments` | Isole les installations de chantier, les durées d'échafaudage/benne et les allocations provisionnées du client. | Plannings de postes structurés |
+| **04. Reporting** | `06_Internal_Estimate` | Construit la cascade commerciale complète : $\text{Coûts directs} + \text{Installations} = \text{Coût de revient} \rightarrow \text{OHP} \rightarrow \text{Provision} \rightarrow \text{Seuil de rentabilité}$. | Agrégation dynamique de sections |
+| **04. Reporting** | `07_Customer_Estimate` | Synthétise un planning de devis client auditable et désensibilisé, intégrant les frais généraux dans les tarifs des postes. | Tableaux dynamiques désensibilisés |
+| **04. Gouvernance** | `08_Checks` | Exécute en continu l'intégrité des données à 6 points, la détection de codes non mappés, les alertes de tarifs manquants et le rapprochement de balance. | Audits booléens & d'écarts automatisés |
 
 ---
 
-### Trois pièges qui piègent même les estimateurs expérimentés
+### Trois pièges qui prennent même les estimateurs expérimentés
 
-#### Piège 1 : compression des taux de sous-traitant fusionnés
-1. **Décision prise** : un estimateur applique un taux historique agrégé de 85,00 £/m² à un lot de 140 m² de bloc-maçonnerie et de maçonnerie de briques, en supposant que la main-d'œuvre et les matériaux s'équilibreront sur la base d'un chantier précédent.
-2. **Le défaut non remarqué** : le projet utilise des briques de parement water-struck traditionnelles (1 150 £/1 000 briques) au lieu de briques d'ingénierie standard (450 £/1 000 briques), et le chantier est desservi par un chemin étroit non goudronné imposant un transport manuel à la brouette.
-3. **Impact du défaut** : le coût réel des matériaux grimpe à 62,00 £/m² et la main-d'œuvre à 48,00 £/m², soit un coût direct total de 110,00 £/m².
-4. **Pourquoi le raisonnement est faux** : les taux agrégés masquent les variations de répartition des ressources. La maçonnerie est rarement répartie à 50/50 ; l'inflation des matériaux et la logistique de chantier découplent la main-d'œuvre et la vitesse d'approvisionnement.
-5. **Approche corrigée** : décomposer les coûts directs en quatre vecteurs distincts (main-d'œuvre, matériaux, sous-traitance, engins) reliés directement à la bibliothèque de taux de l'entreprise concernée.
-6. **Résultat corrigé** : le coût réel est signalé à 110,00 £/m² de coût direct, ce qui tarifie la ligne à 15 400 £ au lieu de 11 900 £, protégeant 3 500 £ de trésorerie nette.
+#### Piège 1 : Compression par tarif de sous-traitance mélangé
+1. **Décision prise** : Un estimateur applique un tarif historique agrégé de £85,00/$\text{m}^2$ à un forfait de $140\,\text{m}^2$ de bloc béton et maçonnerie, en supposant que la main-d'œuvre et les matériaux s'équilibreront sur la base d'un chantier précédent.
+2. **Le défaut non remarqué** : Le projet utilise des briques de parement artisanales moulées à la strangle (£1.150/1.000 briques) plutôt que des briques ingénieur standard (£450/1.000 briques), tandis que le chantier est accessible par une ruelle étroite non pavée nécessitant un portage manuel.
+3. **Impact du défaut** : Le coût réel des matériaux bondit à £62,00/$\text{m}^2$ et la main-d'œuvre grimpe à £48,00/$\text{m}^2$, totalisant £110,00/$\text{m}^2 de coûts directs.
+4. **Pourquoi le raisonnement est défectueux** : Les tarifs agrégés masquent les décalages dans les ratios de ressources. La maçonnerie est rarement un partage 50/50 ; l'inflation des matériaux et la logistique de chantier découplent la main-d'œuvre et la vitesse d'approvisionnement.
+5. **Approche corrigée** : Décomposer les coûts directs en quatre vecteurs distincts (Main-d'œuvre, Matériaux, Sous-traitance, Matériel) directement liés à la bibliothèque de tarifs de l'entrepreneur spécifique.
+6. **Résultat corrigé** : Le coût réel est signalé à £110,00/$\text{m}^2 de coûts directs, le poste est chiffré à £15.400 au lieu de £11.900, protégeant £3.500 de trésorerie nette.
 
 <details>
-<summary>Voir la logique de correspondance des taux multi-vecteurs</summary>
+<summary>Voir la logique de correspondance des tarifs multi-vecteurs</summary>
 
 ```excel
 =LET(
@@ -215,16 +256,16 @@ Le système fonctionne à travers quatre couches fonctionnelles distinctes répa
 
 ---
 
-#### Piège 2 : pertes non composées sur les quantités nettes
-1. **Décision prise** : pour une dalle de rez-de-chaussée et un mur à cavité, l'estimateur relève 100 m² de carrelage de sol et 80 m² de maçonnerie de briques de parement sur le plan CAD, en appliquant un aléa budgétaire global standard de 5 % au niveau du récapitulatif de l'appel d'offres.
-2. **Le défaut non remarqué** : les poses de carrelage en diagonale dans une pièce en L génèrent 12 % de chutes ; les briques de parement autour de baies décalées produisent 8 % de perte.
-3. **Impact du défaut** : l'entreprise sous-commande 7 m² de carrelage et 6,4 m² de maçonnerie, ce qui l'oblige à un réapprovisionnement d'urgence à des prix de petites séries majorés et immobilise les carreleurs pendant trois jours.
-4. **Pourquoi le raisonnement est faux** : la perte est une réalité géométrique, pas un aléa financier. Un aléa financier ne peut pas remplacer des palettes manquantes de carrelage d'un même lot.
-5. **Approche corrigée** : calculer le volume net d'approvisionnement avant la tarification unitaire à l'aide d'une hiérarchie à niveaux : Correction manuelle % $>$ Référence de l'article maître % $>$ Valeur par défaut globale %.
-6. **Résultat corrigé** : les volumes d'approvisionnement sont correctement dimensionnés à 112 m² pour le carrelage et 86,4 m² pour les briques, supprimant le fret d'urgence et les interruptions de chantier.
+#### Piège 2 : Chutes non composées sur les quantités nettes
+1. **Décision prise** : Pour un dallage en rez-de-chaussée et un mur à double cloison, l'estimateur mesure $100\,\text{m}^2$ de carrelage au sol et $80\,\text{m}^2$ de maçonnerie de parement sur le plan CAD, en appliquant une provision budgétaire globale standard de 5 % au récapitulatif de la soumission.
+2. **Le défaut non remarqué** : Les motifs de carrelage en diagonale dans une pièce en L génèrent 12 % de chutes de coupe ; les briques de parement autour d'ouvertures décalées produisent 8 % de chutes.
+3. **Impact du défaut** : L'entrepreneur sous-commande de $7\,\text{m}^2$ de carrelage et $6,4\,\text{m}^2$ de maçonnerie, forçant un réapprovisionnement d'urgence à des prix premium de lots courts et immobilisant les carreleurs pendant trois jours.
+4. **Pourquoi le raisonnement est défectueux** : La chute est une géométrie physique, pas une provision financière commerciale. Une provision financière ne peut pas réapprovisionner des palettes manquantes de carrelage assorti.
+5. **Approche corrigée** : Calculer le volume net d'approvisionnement avant le chiffrage unitaire à l'aide d'une hiérarchie à niveaux : $\text{Dérogation manuelle \%} > \text{Référentiel de postes \%} > \text{Valeur par défaut globale \%}$.
+6. **Résultat corrigé** : Les volumes d'approvisionnement s'ajustent précisément à $112\,\text{m}^2$ de carrelage et $86,4\,\text{m}^2$ de briques, éliminant les transports d'urgence et l'arrêt du chantier.
 
 <details>
-<summary>Voir la logique de détermination de la perte effective</summary>
+<summary>Voir la logique de détermination des chutes effectives</summary>
 
 ```excel
 =LET(
@@ -245,16 +286,16 @@ Le système fonctionne à travers quatre couches fonctionnelles distinctes répa
 
 ---
 
-#### Piège 3 : postes de frais de chantier transparents négociés à la baisse par les clients
-1. **Décision prise** : l'entreprise inscrit l'échafaudage (6 500 £), les sanitaires mobiles et le bien-être de chantier (1 800 £) ainsi que la conduite des travaux par un superviseur de chantier (9 000 £) comme postes explicites sur le devis client.
-2. **Le défaut non remarqué** : le client argue : *« Je ne veux pas payer 1 800 £ pour un sanitaire portable et votre devis d'échafaudage est plus cher que ce que mon ami a payé ; retirez ces lignes ou je trouverai un autre constructeur. »*
-3. **Impact du défaut** : pour décrocher le contrat, l'entreprise retire 8 300 £ de frais de chantier du contrat, comptant les « absorber dans les bénéfices généraux ».
-4. **Pourquoi le raisonnement est faux** : les frais de chantier sont des dépenses d'exploitation directes et rigides, et non une marge discrétionnaire. Supprimer la ligne ne réduit ni le bien-être de chantier ni les coûts de location d'échafaudage.
-5. **Approche corrigée** : maintenir une visibilité interne absolue sur les frais de chantier dans `05_Adjustments` et `06_Internal_Estimate`, mais les absorber dynamiquement dans le bordereau client via une répartition proportionnelle de la marge sur les sections de travaux physiques.
-6. **Résultat corrigé** : le client reçoit un bordereau de travaux propre où tous les frais de chantier et frais généraux sont mathématiquement intégrés dans les taux unitaires par corps d'état, rendant la logistique non négociable.
+#### Piège 3 : Postes préliminaires transparents négociés à la baisse par les clients
+1. **Décision prise** : L'entrepreneur inclut les échafaudages (£6.500), les sanitaires/bien-être de chantier temporaires (£1.800) et la conduite de chantier (£9.000) comme lignes explicites du devis client.
+2. **Le défaut non remarqué** : Le client argue : *« Je ne veux pas payer £1.800 pour un toilette chimique et votre devis d'échafaudage est plus cher que celui de mon ami ; retirez ces lignes ou je trouve un autre constructeur. »*
+3. **Impact du défaut** : Pour sécuriser le contrat, l'entrepreneur retire £8.300 d'installations de chantier du contrat, avec l'intention de « les absorber dans les profits généraux ».
+4. **Pourquoi le raisonnement est défectueux** : Les installations de chantier sont des dépenses d'exploitation directes rigides, pas des majorations discrétionnaires. Retirer la ligne ne réduit ni le bien-être du chantier ni la location d'échafaudage.
+5. **Approche corrigée** : Maintenir une visibilité interne absolue des installations dans `05_Adjustments` et `06_Internal_Estimate`, mais les absorber dynamiquement dans le planning client via une distribution proportionnelle de majoration sur les sections de travaux physiques.
+6. **Résultat corrigé** : Le client reçoit un planning de travaux propre avec toutes les installations et frais généraux mathématiquement intégrés dans les prix unitaires des corps d'état, rendant la logistique non négociable.
 
 <details>
-<summary>Voir la logique d'absorption proportionnelle de la marge</summary>
+<summary>Voir la logique d'absorption proportionnelle de majoration</summary>
 
 ```excel
 =LET(
@@ -272,66 +313,66 @@ Le système fonctionne à travers quatre couches fonctionnelles distinctes répa
 
 ---
 
-### Scénario d'exemple : extension et conversion de combles dans le Hertfordshire
+### Scénario d'exemple : Extension & aménagement de combles dans le Hertfordshire
 
-#### 1. Données d'entrée brutes (`01_Setup` et `04_Project_Estimate`)
-- **Projet** : extension enveloppante de 45 m² au rez-de-chaussée + conversion de combles avec lucarne arrière.
-- **Entreprise sélectionnée** : `Apex_Builders_Herts`
-- **Paramètres globaux** : perte par défaut = 5,0 %, mode frais de chantier = Fixe (`05_Adjustments`), OHP = 15,0 %, aléas = 5,0 %, TVA = 20,0 %.
-- **Principaux métrés mesurés** :
-  - `GW-001` (excavation de fondations en bande) : $24.0\,\text{m}^3$
-  - `GW-002` (béton prêt à l'emploi C20/25 coulé) : $16.5\,\text{m}^3$ (perte standard 5,0 %)
-  - `MAS-001` (maçonnerie de briques de parement de 102,5 mm) : $68.0\,\text{m}^2$ (perte corrigée manuellement : 8,0 %)
-  - `STL-001` (poutres universelles en acier de structure fabricate et hissées) : $1.85\,\text{t}$
-  - `ROO-001` (tuiles béton interlocking) : $52.0\,\text{m}^2$ (perte standard 8,0 %)
+#### 1. Données brutes (`01_Setup` & `04_Project_Estimate`)
+- **Projet** : Extension enveloppante en rez-de-chaussée de $45\,\text{m}^2$ + aménagement de combles avec lucarne arrière.
+- **Entrepreneur sélectionné** : `Apex_Builders_Herts`
+- **Paramètres globaux** : Chute par défaut = $5.0\%$, mode installations = Fixe (`05_Adjustments`), OHP = $15.0\%$, Provision = $5.0\%$, TVA = $20.0\%$.
+- **Métrés clés mesurés** :
+  - `GW-001` (Excavation de fondations filantes) : $24.0\,\text{m}^3$
+  - `GW-002` (Béton prêt à l'emploi C20/25 coulé) : $16.5\,\text{m}^3$ (chute standard $5.0\%$)
+  - `MAS-001` (Maçonnerie de parement peau 102,5 mm) : $68.0\,\text{m}^2$ (dérogation manuelle de chute : $8.0\%$)
+  - `STL-001` (Poutrelles acier universelles fabriquées & levées) : $1.85\,\text{t}$
+  - `ROO-001` (Tuiles de toiture béton à emboîtement) : $52.0\,\text{m}^2$ (chute standard $8.0\%$)
 - **Ajustements saisis (`05_Adjustments`)** :
-  - Échafaudage indépendant (location 10 semaines) : 4 800,00 £
-  - Évacuation des déchets de chantier (4 bennes de 8 yards) : 1 440,00 £
-  - Bien-être de chantier temporaire et stockage sécurisé : 1 250,00 £
-  - Somme provisionnelle (allocation pour les meubles de cuisine et les appareils) : 20 000,00 £
+  - Échafaudage indépendant (location 10 semaines) : £4.800,00
+  - Évacuation des déchets de chantier (4x bennes de 8 yards) : £1.440,00
+  - Bien-être temporaire & stockage sécurisé du chantier : £1.250,00
+  - Somme provisionnée (allocation meubles de cuisine & électroménager) : £20.000,00
 
 #### 2. Calculs intermédiaires du moteur (`04_Project_Estimate`)
-- `MAS-001` quantité nette calculée : $68.0 \times (1 + 0.08) = 73.44\,\text{m}^2$
-- `MAS-001` taux de l'entreprise : main-d'œuvre 42,00 £, matériaux 48,50 £, sous-traitance 0,00 £, engins 4,50 £ $\rightarrow$ taux composite = 95,00 £/m²
-- `MAS-001` coût direct de la ligne : $73.44\,\text{m}^2 \times £95.00 = £6,976.80$
-- Coûts directs agrégés du projet ($\sum \text{coût direct}$ pour tous les corps d'état) : **112 450,00 £**
+- `MAS-001` Quantité nette calculée : $68.0 \times (1 + 0.08) = 73.44\,\text{m}^2$
+- `MAS-001` Tarifs d'entrepreneur : Main-d'œuvre £42,00, Matériaux £48,50, Sous-traitance £0,00, Matériel £4,50 $\rightarrow$ Tarif composite = £95,00/$\text{m}^2$
+- `MAS-001` Coût direct de la ligne : $73.44\,\text{m}^2 \times £95.00 = £6,976.80$
+- Coûts directs agrégés du projet ($\sum \text{Coûts directs}$ sur tous les corps d'état) : **£112.450,00**
 
 #### 3. Cascade commerciale (`06_Internal_Estimate`)
 $$\begin{aligned}
-\text{Coût direct total} &= £112,450.00 \\
-\text{Frais de chantier total} &= £7,490.00 \\
+\text{Coûts directs totaux} &= £112.450,00 \\
+\text{Installations totales} &= £7.490,00 \\
 \hline
-\mathbf{\text{Coût principal}} &= £119,940.00 \\
-\text{Frais généraux \& bénéfices (15.0\% sur le coût principal)} &= £17,991.00 \\
-\text{Aléas (5.0\% sur le coût principal)} &= £5,997.00 \\
-\text{Sommes provisionnelles} &= £20,000.00 \\
+\mathbf{\text{Coût de revient}} &= £119.940,00 \\
+\text{Frais généraux \& profit (15,0\% du coût de revient)} &= £17.991,00 \\
+\text{Provision (5,0\% du coût de revient)} &= £5.997,00 \\
+\text{Sommes provisionnées} &= £20.000,00 \\
 \hline
-\mathbf{\text{Montant total du contrat interne brut (HT)}} &= \mathbf{£163,928.00} \\
-\text{Plancher de rentabilité (direct + frais de chantier)} &= £119,940.00 \\
-\text{Marge brute cible du projet} &= \frac{£163,928 - £119,940}{£163,928} = \mathbf{26.83\%} \quad (\text{comprend les sommes provisionnelles})
+\mathbf{\text{Montant brut interne du contrat (hors TVA)}} &= \mathbf{£163.928,00} \\
+\text{Seuil de rentabilité (Direct + Installations)} &= £119.940,00 \\
+\text{Marge brute cible du projet} &= \frac{£163.928 - £119.940}{£163.928} = \mathbf{26,83\%} \quad (\text{inclut les sommes provisionnées})
 \end{aligned}$$
 
-#### 4. Interprétation analytique et recommandation
-- **Multiplicateur de marge** : facteur d'absorption proportionnel appliqué aux postes client :
-  $$\text{Markup Factor} = \frac{£163,928 - £20,000}{£112,450} = 1.27993$$
-- **Traduction destinée au client** : le client voit `MAS-001` tarifé à $£95.00 \times 1.27993 = \mathbf{£121.59/\text{m}^2}$, soit un total de ligne de 8 929,57 £.
-- **Résultat de la décision** : l'entreprise soumissionne à **163 928,00 £ + TVA (196 713,60 £ TTC)**. Aucun poste de frais de chantier individuel n'est exposé au contrôle client ligne par ligne, et le coussin commercial de 23 988 £ de l'entreprise (OHP + aléas) reste protégé.
+#### 4. Interprétation analytique & recommandation
+- **Multiplicateur de majoration** : Facteur d'absorption proportionnel appliqué aux postes clients :
+  $$\text{Facteur de majoration} = \frac{£163.928 - £20.000}{£112.450} = 1,27993$$
+- **Traduction côté client** : Le client voit `MAS-001` chiffré à $£95.00 \times 1,27993 = \mathbf{£121,59/\text{m}^2}$, donnant un montant de ligne de £8.929,57.
+- **Résultat de la décision** : Le constructeur soumet à **£163.928,00 + TVA (£196.713,60 brut)**. Aucun poste préliminaire individuel n'est exposé à l'examen ligne par ligne du client, et le coussin commercial de £23.988 de l'entreprise (OHP + Provision) reste protégé.
 
 ---
 
 ### Référence des formules
 
 <details>
-<summary>01_Setup : indexation dynamique des entreprises</summary>
+<summary>01_Setup : Indexation dynamique des entrepreneurs</summary>
 
 ```excel
 =SORT(UNIQUE(FILTER('03_Rate_Library'!A4:A500, '03_Rate_Library'!A4:A500<>"")))
 ```
-*Objet* : extrait un vecteur trié et unique des entreprises actives à partir de la matrice de taux pour alimenter dynamiquement la validation de données de la cellule `$C$5`.
+*Objectif* : Extrait un vecteur trié et unique des entrepreneurs actifs de la matrice de tarifs pour alimenter dynamiquement la validation de données de la cellule `$C$5`.
 </details>
 
 <details>
-<summary>04_Project_Estimate : multiplication du vecteur complet des coûts directs</summary>
+<summary>04_Project_Estimate : Multiplication pleine-vecteur des coûts directs</summary>
 
 ```excel
 =LET(
@@ -353,11 +394,11 @@ $$\begin{aligned}
     )
 )
 ```
-*Objet* : exécute un débordement horizontal de 5 colonnes (Q à U) multipliant les quantités nettes par les vecteurs de coûts en quatre composantes et par les taux composites, simultanément.
+*Objectif* : Exécute une propagation horizontale sur 5 colonnes (Q à U) multipliant les quantités nettes par les vecteurs de coûts quadruples et les tarifs composites simultanément.
 </details>
 
 <details>
-<summary>06_Internal_Estimate : agrégation dynamique des sections de travaux</summary>
+<summary>06_Internal_Estimate : Agrégation dynamique des sections de travaux</summary>
 
 ```excel
 =LET(
@@ -370,11 +411,11 @@ $$\begin{aligned}
     HSTACK(active_sections, labour_col, mat_col, subc_col, plant_col, total_col)
 )
 ```
-*Objet* : regroupe dynamiquement toutes les dépenses directes du projet par corps d'état respectifs, sans nécessiter de lignes prédéfinies.
+*Objectif* : Regroupe dynamiquement toutes les dépenses directes du projet par corps d'état de construction, sans lignes préconfigurées.
 </details>
 
 <details>
-<summary>08_Checks : rapprochement mathématique de la balance</summary>
+<summary>08_Checks : Rapprochement mathématique de balance</summary>
 
 ```excel
 =LET(
@@ -387,61 +428,69 @@ $$\begin{aligned}
     )
 )
 ```
-*Objet* : effectue une vérification stricte de l'équilibre entre les appels d'offres destinés au client et les coûts internes de marge.
+*Objectif* : Effectue une vérification de balance stricte entre les soumissions côté client et les coûts de fond internes.
 </details>
 
 ---
 
 ### Règles de validation
 
-| Feuille de calcul | Cellule / Plage | Cible de la règle | Règle de validation | Comportement en cas d'erreur |
+| Feuille | Cellule / plage | Cible de la règle | Règle de validation | Comportement en cas d'erreur |
 | :--- | :--- | :--- | :--- | :--- |
-| `01_Setup` | `$C$5` | Entreprise active | Liste déroulante liée à `='01_Setup'!$F$4#` | Rejette les noms d'entreprise non enregistrés. |
-| `01_Setup` | `$C$6:$C$11` | Pourcentages financiers | Validation numérique : $\ge 0.0\%$ et $\le 100.0\%$ | Empêche les saisies de TVA ou de marge négatives ou mathématiquement catastrophiques. |
-| `02_Item_Master` | `A4:A500` | Code article maître | Chaîne de texte unique ; les doublons sont audités dans `08_Checks` | Signale un avertissement dans le tableau de bord de gouvernance si la clé maîtresse est dupliquée. |
+| `01_Setup` | `$C$5` | Entrepreneur actif | Liste déroulante liée à `='01_Setup'!$F$4#` | Rejette les noms d'entrepreneurs non enregistrés. |
+| `01_Setup` | `$C$6:$C$11` | Pourcentages financiers | Validation numérique : $\ge 0.0\%$ et $\le 100.0\%$ | Empêche des saisies de taxe/majoration négatives ou mathématiquement catastrophiques. |
+| `02_Item_Master` | `A4:A500` | Code de poste de référence | Chaîne de texte unique ; doublons audités dans `08_Checks` | Signale un avertissement dans le tableau de gouvernance si la clé de référence est dupliquée. |
 | `04_Project_Estimate` | `A4:A500` | Code de poste de métré | Doit exister dans `02_Item_Master!A4:A500` | Affiche `"⚠️ Unregistered Code"` dans la description et déclenche un échec d'audit dans `08_Checks`. |
 | `04_Project_Estimate` | `B4:B500` | Quantité mesurée | Valeur numérique $\ge 0$ | La formule supprime les calculs si la quantité est omise ou non numérique. |
-| `04_Project_Estimate` | `N4:N500` | Correction du taux | Valeur numérique $> 0$ | Exige un texte d'explication obligatoire dans la colonne O (`Override_Reason`). |
-| `08_Checks` | `$C$9` | Contrôle de l'équilibre du modèle | $| \text{net client} - \text{brut interne} | \le 0.01$ | Affiche un signal rouge appuyé : `"❌ FAIL: Imbalance detected"`. |
+| `04_Project_Estimate` | `N4:N500` | Dérogation de tarif | Valeur numérique $> 0$ | Exige un texte d'explication obligatoire en colonne O (`Override_Reason`). |
+| `08_Checks` | `$C$9` | Contrôle de balance du modèle | $|\text{Client net} - \text{Interne brut}| \le 0.01$ | Affiche un drapeau rouge proéminent : `"❌ FAIL: Imbalance detected"`. |
 
 </details>
 
 ---
 
+## Boîtes à outils compagnon de construction & d'immobilier de cette série
 
-## Autres outils de cette série
+Construisez une boîte à outils commerciale hors ligne complète autour de vos projets résidentiels :
 
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Pourquoi la trésorerie est-elle toujours tendue ? — Prévoir la liquidité future selon l'évolution des hypothèses opérationnelles et financières.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Quels flux commerciaux sont réellement rentables après prise en compte des effets de change ? — Mesurer la rentabilité du commerce multidevise sur les opérations transfrontalières.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Quelle structure de financement est soutenable selon différents scénarios d'emprunteur et de garantie ? — Comparer les scénarios de prêt à l'aide d'hypothèses de financement ajustées du risque.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Où les trésoreries personnelle et professionnelle se mélangent-elles ou sont-elles mal affectées ? — Séparer les flux de trésorerie personnels et professionnels en pistes budgétaires suivies indépendamment.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Cette acquisition immobilière crée-t-elle encore de la valeur nette après rénovation et selon les hypothèses d'exploitation ? — Évaluer le rendement d'une acquisition multirésidentielle selon le financement de la rénovation et les scénarios d'exploitation.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Quelle est la valeur d'un bien selon différentes méthodes d'évaluation ? — Calculer la valeur d'un bien selon plusieurs méthodes d'évaluation, avec modélisation fiscale et des dépenses d'investissement.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Les coûts partagés sont-ils répartis équitablement entre les entités, ou certains actifs sont-ils surchargés tandis que d'autres échappent à leur coût réel ? — Répartir les factures fournisseurs entre plusieurs entités juridiques et actifs d'exploitation selon des méthodologies d'allocation configurables.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Combien est réellement dû à chaque participant selon sa date d'entrée et la valeur actuelle du pool ? — Suivre en continu la propriété du pool d'investissement grâce à une comptabilité en parts fondée sur la valeur nette d'inventaire.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Quels engagements opérationnels créeront un problème de trésorerie dans les douze prochaines semaines ? — Relier les ventes Shopify, les opérations bancaires, les dépenses publicitaires et les achats de stocks dans un cadre unifié de décision de trésorerie.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Assez d'informations significatives ont-elles changé pour justifier un ajustement tarifaire ? — Encadrer les recommandations tarifaires par des garde-fous configurables qui évitent une volatilité inutile des revenus.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Qu'est-ce qui a réellement changé dans l'activité cette période, et quels produits ou mots-clés en sont à l'origine ? — Transformer les exports SQP de Seller Central et Sellerboard d'Amazon en revues d'activité standardisées pour la direction.
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Quels produits sont réellement rentables une fois tous les coûts de fabrication affectés, et lesquels détruisent la marge ? — Affecter les coûts de main-d'œuvre d'usine, d'énergie, de frais généraux et de matières à chaque référence (SKU) pour obtenir une économie unitaire de fabrication exacte.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Quelles commandes sont réellement rentables après tous les coûts cachés, et où l'argent fuit-il entre canaux et devises ? — Reconstituer la rentabilité réelle au niveau de la commande en rapprochant les versements de vente, les frais d'expédition, les frais de paiement et les commissions de place de marché sur des opérations e-commerce multicanales.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Quels projets de constructeur et quels clients sont réellement rentables après tous les coûts de chantier ? — Relier la prospection, l'estimation, l'exécution du chantier et le suivi des coûts réels dans un cadre unifié de rentabilité pour l'entrepreneur.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — La boutique est-elle réellement rentable après tous les coûts d'ingrédients, de personnel et d'exploitation ? — Relier le chiffrage des recettes, les ventes, la consommation des stocks et les charges d'exploitation dans un cadre unifié de rentabilité et de trésorerie.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Quelles réservations de fret sont réellement rentables après tous les coûts, frais et conversions de devises ? — Mesurer la rentabilité du fret au niveau de la réservation en rapprochant les revenus, le coût des marchandises vendues, les frais bancaires et les coûts de conteneurs sur des transactions en devises mixtes.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Quels conteneurs et quels clients sont réellement rentables à travers les opérations douanières et de flotte ? — Consolider les données de dédouanement et d'exécution de flotte dans une vue unique de rentabilité par conteneur.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Combien reste-t-il réellement dû aujourd'hui après des années de transferts et d'intérêts courus ? — Rapprocher les transferts de fonds de long terme et les intérêts courus pour établir un solde impayé actuel.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — À quoi ressembleront nos états financiers selon différents scénarios d'exploitation et de financement ? — Prévoir des états financiers intégrés en reliant revenus, charges, besoin en fonds de roulement et dette dans un modèle unifié.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Quelle part de la marge déclarée de chaque établissement provient réellement de cet établissement, et quelle part résulte de la méthode d'affectation des coûts du siège ? — Répartir les dépenses partagées entre unités d'exploitation tout en préservant les transactions d'origine et en rapprochant les résultats par unité des totaux de l'entreprise.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Jusqu'à quel prix maximal d'acquisition du terrain ce projet de promotion devient-il un investissement bancable ? — Évaluer des opportunités de promotion résidentielle en filtrant les comparables de terrains, en estimant les coûts de construction et en calculant les seuils de bénéfice sur coût.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Quels prix de gros et quels segments de clientèle préservent réellement la marge une fois le fret, les droits de douane, les conditions de paiement et le change entièrement intégrés ? — Calculer les coûts rendus, le coût de service et les cascades de prix à marge nette par référence (SKU) pour simuler la rentabilité du commerce de gros transfrontalier.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Combien devons-nous facturer une commande d'étiquettes personnalisées pour chaque palier de quantité afin de rester compétitifs et rentables ? — Calculer un prix paramétrique des étiquettes en modélisant les coûts de support au pouce carré, les frais de calage et les paliers de remise par quantité face aux références concurrentes.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Quelle est la marge nette réelle de chaque référence (SKU) une fois les coûts rendus réels et les déductions du distributeur pris en compte ? — Rapprocher les coûts rendus estimés au bon de commande des frais réels de fret, de douane, de change et de camionnage, tout en auditant les déductions des remises distributeurs pour révéler la marge nette par référence.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Pouvons-nous honorer les engagements de recrutement, de marketing et de fournisseurs de cette semaine sans manquer de trésorerie avant la clôture des comptes ? — Suivre le rythme hebdomadaire de consommation de trésorerie, la variance de la cascade MRR/ARR, les indicateurs de rétention et les coûts de paie par rapport au budget avant la clôture mensuelle.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Notre plan de croissance épuisera-t-il la trésorerie avant que la monétisation des cohortes ne prenne le relais ? — Prévoir la consommation de trésorerie pluriannuelle, l'autonomie financière, l'économie unitaire et la dilution liée à la levée de fonds à partir d'hypothèses ascendantes de cohortes et d'effectifs.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Chaque vitrine Shopify est-elle réellement rentable une fois rapprochés les coûts réels par référence (SKU), les dépenses partagées et les frais bancaires ? — Rapprocher les exports de ventes de plusieurs boutiques Shopify des coûts des marchandises vendus par référence, des charges d'exploitation multidevises affectées et des relevés bancaires pour produire un compte de résultat mensuel fiable.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Quelles réservations de voyage génèrent réellement un bénéfice net et une trésorerie positive après les coûts fournisseurs et les encaissements B2B ? — Calculer les coûts par réservation, les marges brutes, le règlement des créances et dettes et la trésorerie d'exploitation sur plusieurs devises.
+- **[Modèle Excel gratuit (0 £+ PWYW) mensuel de CVR construction & à-pour-valoir](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** — *Compagnon gratuit !* Suivez le vrai profit prévisionnel, les à-pour-valoir de chantier, le risque d'avenants et la dérive de marge EAC chaque mois dès le démarrage de la construction.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Quels projets d'entrepreneurs et clients sont réellement rentables après tous les coûts de chantier ? Relie l'estimation initiale, l'exécution et le suivi des coûts réels.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — À quel prix d'acquisition foncière maximum un projet de développement résidentiel reste-t-il finançable ? Écran des comparables, coûts de construction et seuils de profit-sur-coût.
+- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Évaluez les rendements de rénovation multifamiliale sous scénarios de financement et d'exploitation.
+- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Calculez la valeur immobilière selon plusieurs méthodes d'évaluation avec modélisation fiscale et CapEx.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Pourquoi la trésorerie est-elle toujours tendue ? Prévoyez la liquidité hebdomadaire/mensuelle entre chantiers et délais de paiement fournisseurs.
+
+<details>
+<summary>Explorer plus de 20 autres boîtes à outils de décision Excel business, e-commerce & finance de Theseus Workshop</summary>
+
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Mesurez la rentabilité des échanges multidevises à travers des opérations transfrontalières.
+- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Comparez des scénarios de prêt avec des hypothèses ajustées au risque d'emprunteur et de garantie.
+- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Séparez les flux de trésorerie personnels et professionnels en suivi budgétaire à deux voies indépendantes.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Répartissez les factures fournisseurs partagées entre plusieurs entités juridiques et actifs d'exploitation.
+- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — Suivez les participations d'un pool d'investissement en continu via une comptabilité unitaire NAV.
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Reliez ventes Shopify, transactions bancaires, dépenses publicitaires et achats de stock dans un cadre de flux de trésorerie à 12 semaines.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Gouvernez les recommandations de prix par des garde-fous configurables.
+- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transformez les exports Amazon Seller Central SQP et Sellerboard en revues de direction standardisées.
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Allouez la main-d'œuvre d'usine, les utilités, les frais généraux et les coûts matériaux à chaque SKU.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Rapprochez versements de ventes, expédition, frais de paiement et commissions pour une rentabilité réelle au niveau de la commande.
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Reliez le coût des recettes, les ventes, la consommation de stock et les OPEX pour la rentabilité du café.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Mesurez la rentabilité fret au niveau de la réservation à travers des transactions multidevises.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolidez le dédouanement et l'exécution de flotte en rentabilité au niveau du conteneur.
+- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — Rapprochez les transferts de fonds long terme et l'accumulation d'intérêts en un solde courant restant dû.
+- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — Prévoyez des états financiers intégrés reliant revenus, charges, fonds de roulement et dettes.
+- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — Allouez les charges partagées de l'entreprise aux bâtiments d'exploitation en préservant les pistes d'audit.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculez les coûts complets au niveau SKU, le coût de service et les cascades de marge poche.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Calculez une tarification d'étiquettes paramétrique sur des paliers de quantité et des coûts de substrat.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Rapprochez les coûts complets des PO contre fret réel, droits de douane, FX et déductions des distributeurs.
+- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Suivez le rythme de consommation de trésorerie hebdomadaire, les écarts en cascade MRR/ARR et la masse salariale vs. budget.
+- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Prévoyez la consommation de trésorerie pluriannuelle, la piste de financement, l'économie unitaire et la dilution des levées de fonds.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Rapprochez les ventes Shopify multi-boutiques contre les COGS SKU, OPEX et relevés bancaires.
+- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Calculez les coûts de circuits par réservation, marges brutes et flux de trésorerie multidevises.
+
+</details>
 
 ---
 
 ## Licence
 
-Ce projet est sous licence **Apache License 2.0**. Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
+Ce projet est sous licence **Apache License 2.0**. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
