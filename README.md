@@ -161,7 +161,7 @@ This costing workbook is actively maintained around UK residential building quot
 
 - **Questions & workflow fit:** [Ask about measurements, Schedule of Works, labour/material rates, subcontractors, preliminaries, or builder's quotes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest missing residential work sections, cost rules, or quote outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a technical problem:** [Open the UK residential costing issue form](https://github.com/HyVoid/uk-residential-costing-software/issues/new?template=bug-report.yml)
+- **Report a technical problem:** [Open the UK residential costing issue form](https://github.com/HyVoid/UK-residential-construction-estimating/issues/new?template=bug-report.yml)
 - **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *When reporting a costing issue, please mention the work section, unit, rate input, and expected vs. actual result using anonymized figures (never post live client quotes or addresses).*

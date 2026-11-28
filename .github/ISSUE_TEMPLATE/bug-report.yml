@@ -1,108 +1,38 @@
-name: "Workbook / Tool Issue"
-description: "Report a reproducible calculation, import, compatibility, browser-tool, or documentation problem."
-title: "[Bug]: "
+name: "🐛 Report a Costing or Formula Issue"
+description: "Flag a calculation issue, Excel compatibility error, or broken lookup in the UK Residential Estimating workbook."
+title: "[Bug] "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form for a technical problem that can be described or reproduced. For workflow questions or feature ideas, use the [Theseus Workshop Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions) instead.
-
-        Do not attach original customer files, unredacted business exports, supplier quotes, tender documents, credentials, or other confidential information. Use synthetic or anonymized examples.
+        Please use **anonymized quantities and rates**—never share live client quotations, addresses, or confidential supplier pricing.
 
   - type: dropdown
-    id: problem_area
+    id: excel-version
     attributes:
-      label: Which area is affected?
+      label: Spreadsheet Version
       options:
-        - Drawing measurements / quantity takeoff
-        - Schedule of Works / BOQ structure
-        - Labour rates or productivity
-        - Building materials, waste, or quantities
-        - Plant hire or subcontractor costs
-        - Site preliminaries, overhead, or profit markup
-        - Client quotation / cost summary
-        - UK units, rates, or currency presentation
-        - Browser tool behaviour
-        - Excel formula / calculation issue
-        - Compatibility or documentation
-        - Other
-    validations:
-      required: true
-
-  - type: dropdown
-    id: environment
-    attributes:
-      label: Where did this happen?
-      options:
-        - Microsoft Excel for Windows
-        - Microsoft Excel for Mac
-        - Excel for the web
-        - Free browser tool
-        - Google Sheets preview
-        - Other / not sure
+        - Microsoft 365 (Windows / Mac)
+        - Excel 2021 / 2024
+        - WPS Office
+        - Google Sheets Preview (Note: Dynamic array warnings here are preview-only)
+        - Older Excel (2016 / 2019 — unsupported for dynamic arrays)
     validations:
       required: true
 
   - type: input
-    id: version
+    id: worksheet
     attributes:
-      label: Excel version or browser-tool version
-      description: Optional. For Excel, include the version/build if known. For the browser tool, include the date you tested it.
-      placeholder: "Microsoft 365 desktop, Excel 2024, or browser tool tested on YYYY-MM-DD"
-    validations:
-      required: false
-
-  - type: textarea
-    id: summary
-    attributes:
-      label: What happened?
-      description: Describe the problem in plain language. Include the worksheet, feature, or browser page if known.
-      placeholder: "When I enter... the workbook/tool..."
+      label: Worksheet & Work Section
+      placeholder: "e.g., 04_Project_Estimate — MAS-001 (Facing Brickwork)"
     validations:
       required: true
 
   - type: textarea
-    id: expected_result
+    id: details
     attributes:
-      label: What did you expect to happen?
-      placeholder: "I expected the result to..."
+      label: Expected vs. Actual Result
+      description: Briefly describe your input (unit, quantity, rate) and what happened.
     validations:
       required: true
-
-  - type: textarea
-    id: actual_result
-    attributes:
-      label: What happened instead?
-      description: Include the displayed result, error message, or unexpected behaviour.
-      placeholder: "Instead, I see..."
-    validations:
-      required: true
-
-  - type: textarea
-    id: reproduction_steps
-    attributes:
-      label: Steps to reproduce
-      description: List the smallest sequence of actions that reproduces the issue. If you cannot reproduce it reliably, explain the conditions instead.
-      placeholder: |
-        1. Open the workbook/tool...
-        2. Enter a sample value...
-        3. Open the affected output...
-    validations:
-      required: false
-
-  - type: textarea
-    id: safe_example
-    attributes:
-      label: Sanitized example or affected cell / field
-      description: Optional. Include worksheet/cell names, column names, or a small synthetic example. Do not paste real business data.
-      placeholder: "Sheet: ... | Cell/field: ... | Synthetic input: ..."
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: privacy_check
-    attributes:
-      label: Data safety confirmation
-      options:
-        - label: I have removed customer-identifiable details, confidential financial or project data, supplier information, passwords, API keys, and other sensitive information.
-          required: true
