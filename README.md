@@ -1,192 +1,172 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
 # UK Residential Construction Estimating Excel Template, Builders Costing Spreadsheet & Free House Extension Quote Calculator
+
 <img width="1116" height="790" alt="UK Residential Construction Estimating Excel Template Dashboard" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%7C%20Local%20Excel-emerald.svg)](#)
-[![Pricing](https://img.shields.io/badge/Pricing-One--Time%20Purchase%20%C2%B7%20No%20SaaS-2251FF.svg)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
-[![Audience](https://img.shields.io/badge/Built%20For-UK%20Builders%2C%20Trades%20%26%20First--Time%20Estimators-orange.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Demo%20%7C%20Offline%20Excel-emerald.svg)](#free-web-demo-vs-full-offline-excel-workbook)
+[![Model](https://img.shields.io/badge/Model-One--Time%20Purchase%20%C2%B7%20No%20SaaS-2251FF.svg)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
+[![Actively Maintained](https://img.shields.io/badge/Status-Actively%20Maintained%20for%20UK%20Builders-orange.svg)](#questions-bug-reports--ongoing-updates)
 
-**Stop losing £4,000+ on house extensions and loft conversions to missed waste, unrecovered skips/scaffolding, and Sunday-night spreadsheet guesswork.** This plug-and-play **UK residential construction estimating Excel template** and **free online building quote calculator** turns raw architectural measurements into accurate labour, material, and subcontractor breakdowns—plus a clean, client-ready building quote—in minutes. Zero formula setup required.
+**Most small building firms do not lose money because of poor workmanship—they lose it on Sunday night when pricing the job.**
 
-> ### Choose How You Want to Start
+If you are pricing UK house extensions, loft conversions, or full refurbishments, you usually face two frustrating options: pay £100–£200 every month for bloated estimating software that takes weeks to learn, or wrestle with a fragile DIY spreadsheet where one missed waste percentage or unrecovered skip wipes out your take-home profit.
+
+This **UK residential construction estimating Excel template** and **free online house extension quote calculator** gives small builders, trades moving into main contracting, and first-time estimators a **Quantity Surveyor-grade pricing system** inside standard Microsoft Excel—ready to use out of the box, with zero formula setup and zero monthly subscriptions.
+
+> ### Start Here: Try the Logic Free or Get the Full Local Workbook
 >
-> - **Option 1 — Download the Full Reusable Local Excel Workbook (One-Time Purchase · 30-Day Money-Back Guarantee):** [Get the Complete 8-Tab UK Builders Estimating & Job Costing Excel Template on Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README) — pre-built with self-updating formulas, reusable across unlimited tenders, 100% offline for commercial privacy, with zero monthly SaaS subscriptions.
-> - **Option 2 — Try the Free Browser Calculator First (No Signup, Instant Test):** [Launch the Free Online UK Construction Estimating & Extension Cost Calculator](https://hyvoid.github.io/UK-residential-construction-estimating/) to run a quick single-job estimate directly in your browser.
-> - **New to Theseus Workshop? Test Our Offline Excel Quality for £0 First:** Grab our companion **[Free ($0+ Pay What You Want) Monthly Construction CVR & Accruals Excel Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** to see how our plug-and-play workbooks run on your desktop before upgrading your estimating workflow.
+> - **Want to test the estimating logic in 60 seconds?** [Launch the Free Browser-Based UK Building Quote Calculator](https://hyvoid.github.io/UK-residential-construction-estimating/) (no signup required) or [inspect the layout via Google Sheets Preview](#spreadsheet-preview).
+> - **Ready to price live residential jobs offline?** [View Full Walkthrough & Get the Complete 8-Tab Excel Workbook on Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README) — one-time purchase, reusable on unlimited tenders, 100% offline for commercial privacy.
 
 ---
 
-## The Complete Construction Profit Workflow: Price It Right Before You Build → Protect Your Margin On Site
+## Why Most DIY Building Quotes Quietly Lose Money (4 Industry Blind Spots)
 
-Most domestic contractors suffer from a two-part profit leak: they **underprice jobs before signing** because waste and site preliminaries get missed, and then they **lose track of real profit during the build** because supplier invoices lag behind site progress.
+Before choosing any estimating spreadsheet, it helps to understand **how commercial building pricing actually works**—and why even skilled tradespeople accidentally underprice fixed-price domestic jobs.
 
-These two lightweight Theseus Workshop Excel workbooks fit together as one clean, end-to-end commercial workflow—without paying £150/month for bloated construction ERP software:
+If you have ever finished a 12-week extension feeling busy the whole time, only to look at your bank account and wonder where the profit went, one of these four blind spots is almost always the culprit:
 
-| Project Stage | Toolkit | What It Protects | Access |
-| :--- | :--- | :--- | :--- |
-| **Stage 1: Pre-Contract Pricing & Quoting** *(This Workbook)* | **UK Residential Construction Estimating & Quote Engine** | Locks in accurate item-level waste, subcontractor rate comparisons, absorbed site preliminaries, breakeven floor, and a homeowner-safe PDF quote **before you win the job**. | **[One-Time Purchase · 30-Day Guarantee](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)** |
-| **Stage 2: Monthly On-Site Cost Control** *(Free Companion)* | **Monthly Construction CVR & Site Accruals Tracker** | Takes your winning baseline margin from Stage 1 and reconciles booked ledger costs, unbilled site accruals, variation risk, and Estimate at Completion (EAC) **every month on site**. | **[Free ($0+ Pay What You Want)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** |
+### 1. The "All-In Rate" Trap (Mixing Measurements with Blended Prices)
+- **What beginners usually do:** Type a single rough figure—such as £95 per sq m for brickwork or £1,800 per sq m for an extension—directly alongside drawing measurements.
+- **The industry reality:** Construction costs move in four independent buckets: **Labour, Materials, Subcontractors, and Plant Hire**. When brick prices jump 12% or a tight driveway forces you to hire a micro-dumper instead of a standard digger, an all-in rate hides the hit until the invoices land.
+- **How this workbook fixes it:** Physical measurements stay completely separate from your trade price library (`03_Rate_Library`). Update a material price or switch to a backup subcontractor once, and the entire job re-prices automatically without touching a single measurement row.
 
-> **Already using our Free Monthly CVR & Accruals template?** A monthly CVR report can only protect your target margin if your **original tender baseline** was priced accurately in the first place. This estimating workbook builds that rock-solid baseline in minutes—so you never start a build already in the red.
+### 2. The "Drawing vs. Delivery" Waste Blind Spot
+- **What beginners usually do:** Measure 100 sq m of facing brickwork or roof tiling from the architect's drawings, multiply by the supplier rate, and hope a flat 5% contingency at the bottom covers offcuts.
+- **The industry reality:** **Material waste is physical geometry, not financial contingency.** Diagonal porcelain tiles, staggered brick openings, and C24 timber joists routinely require 7% to 12% more material ordered than the net drawing area. On a £200,000 residential job, forgetting item-level waste silently drains £3,000 to £6,000 straight out of your net profit.
+- **How this workbook fixes it:** Every work item carries its own waste allowance (using a 3-tier rule: *Manual Job Override > Master Item Default > Global Default*). You paste the clean drawing measurement; the workbook calculates the true purchase quantity automatically.
+
+### 3. The Markup vs. Margin Illusion
+- **What beginners usually do:** Add 15% or 20% to their direct trade costs and assume they are making a 20% net profit margin.
+- **The industry reality:** Adding a 20% markup to £100,000 of costs produces £120,000 in revenue—which is only a **16.67% gross margin** ($\frac{£20,000}{£120,000}$), *before* accounting for site setup costs, business overheads, and risk contingency. Without seeing your exact **breakeven floor** in pounds (£), a small discount during negotiation can push a job into a cash loss before day one.
+- **How this workbook fixes it:** `06_Internal_Estimate` builds a clean commercial waterfall (**Direct Costs + Site Preliminaries = Prime Cost / Breakeven Floor**, followed by Overhead & Profit, Contingency, Provisional Sums, and VAT) so you always know the exact pound figure you cannot drop below.
+
+### 4. The "Exposed Preliminaries" Negotiation Trap
+- **What beginners usually do:** List scaffolding (£4,800), muck-away skips (£1,440), portable toilets (£1,250), and builder's profit as separate visible lines at the bottom of the client quote.
+- **The industry reality:** Homeowners gladly pay for walls, roofs, steel beams, and plastering—they hate paying for skips, portaloos, and "builder's margin." Exposing preliminaries invites clients to cross lines off your quote or insist on "ordering their own skips," stripping away your hard operating costs.
+- **How this workbook fixes it:** Established contractors track preliminaries strictly inside their internal cost sheet (`05_Adjustments` and `06_Internal_Estimate`), then **proportionally absorb** those site running costs and target profit into the client's billable work sections (`07_Customer_Estimate`). Your homeowner gets a clean, itemized, professional schedule that reconciles to £0.01—while your trade rates and profit stay completely private.
+
+> **Why this matters for you:** You do not need to memorize Quantity Surveying textbooks or build complex formulas from scratch. All four commercial guardrails are already wired into this workbook so you can walk into every client meeting confident in your numbers.
 
 ---
 
-## What It Helps You Track: Construction Estimating Pain Points & Automated Spreadsheet Solutions
+## How It Works: From Architect Drawings to a Client-Ready Quote in 4 Steps
 
-Most building quotes lose money because standard spreadsheets mix physical measurements with rough guesswork. This **bill of quantities (BOQ) and schedule of works Excel template** tracks every cost driver automatically so beginners and busy builders can price jobs accurately—and hand clients a sharp, confident tender on the first try.
+Built specifically for busy builders and first-time estimators—not Excel power users. You only enter data in clean input cells; every lookup, waste multiplier, and summary updates automatically:
 
-| Construction Estimating Pain Point (High-Frequency Search Query) | Automated Solution in the Builders Costing Spreadsheet | Instant Commercial Win for You |
-| :--- | :--- | :--- |
-| **Builder Markup vs. Profit Margin Calculator** | Separates direct trade costs, site preliminaries, business overhead, and risk contingency from your profit target | Know your exact breakeven floor in pounds (£) so a quoted markup never turns into a cash-flow loss on site |
-| **Subcontractor Quote Comparison & Rate Swapping** | Switches active trade pricing profiles across Labour, Materials, Subcontractors, and Plant on the exact same measurements | Compare two bricklaying or groundworks quotes in 1 second—without re-typing a single row |
-| **Brickwork, Timber & Roof Tile Waste Calculator** | Calculates extra purchase quantities at the item level for cutting waste and breakage (e.g., 10% on facing bricks, 7% on timber) | Stop paying £3,000–£6,000 out of your own pocket for extra bricks, tiles, and timber offcuts |
-| **Site Preliminaries & Overhead Cost Recovery** | Captures skip hire, scaffolding, portable toilets, Heras fencing, and site management, then blends them across billable items | Stop homeowners from crossing out your scaffolding or skip lines during price negotiations |
-| **Client Building Quote Generator vs. Hidden Trade Costs** | Outputs a clean, homeowner-ready quotation schedule that hides your internal day rates, allowances, and profit % | Look like an established contractor while matching your internal cost total to £0.01 |
-| **Error-Proof BOQ Reconciliation & Missing Price Alerts** | Auto-flags unpriced takeoff codes, zero-value trade rates, or balance mismatches inside `08_Checks` | Send out fixed-price tenders with green audit checks instead of praying you didn't break a `SUM` formula |
+1. **Set Your Job Rules & Active Subcontractor (`01_Setup`)**
+   Choose your active trade/subcontractor pricing profile from a dropdown menu. Set your target **Overhead & Profit (OHP %)**, **Contingency %**, **Preliminaries mode**, and **UK VAT rate**.
+2. **Paste Your Drawing Measurements (`04_Project_Estimate`)**
+   Paste your `Takeoff_Item_Code` and `Measured_Quantity` straight from your takeoff notes. The engine immediately matches each item to its Labour, Material, Subcontractor, Plant, and item-specific waste rates.
+3. **Add Site Preliminaries & Client Provisional Sums (`05_Adjustments`)**
+   Enter job-specific running costs (scaffolding hire weeks, skips, temporary welfare, site supervision) alongside homeowner allowances (kitchen units, sanitaryware, bifold doors).
+4. **Verify Your Profit Floor & Export the Client PDF (`06` to `08`)**
+   Review your exact breakeven floor and cash profit in `06_Internal_Estimate`, confirm all 6 automated audit lights are green in `08_Checks`, and print `07_Customer_Estimate` straight to a sharp, client-safe PDF quote.
 
 ---
 
 ## Spreadsheet Preview
 
-Want to inspect the layout, rate library, internal profit waterfall, and client-safe quote tab before downloading? Preview the workbook in Google Sheets:
+Want to inspect the 8-tab structure, rate library, internal profit waterfall, and client-safe quote schedule before deciding? Browse a read-only preview in Google Sheets:
 
 **[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1ZHLhSVekkB-s3p9X6T03heVHA71k5-Sp/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-> **Note on Compatibility:** Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to dynamic-array differences between Google Sheets and Microsoft Excel. These are preview-only compatibility artifacts and do not occur in the downloaded `.xlsx` file. Open the full workbook in Microsoft 365, Excel 2021/2024, or modern WPS for full automated functionality.
+> **Preview Compatibility Note:** Google Sheets may display occasional `#NAME?` warnings because of dynamic-array syntax differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the downloaded `.xlsx` file. Open the local workbook in **Microsoft 365, Excel 2021/2024, or modern WPS** for full automated performance.
 
 ---
 
-## Quick Start Tutorial: Price a Building Job & Generate a Client Quote in 4 Simple Steps
+## Pain-Point Breakdown: Manual Spreadsheets vs. This Automated Estimating Engine
 
-You do not need quantity surveying training or advanced Excel skills to produce a defensible building tender. Every lookup rule, waste multiplier, and dynamic spill array is already pre-built and self-updating:
+Every feature in this **Bill of Quantities (BOQ) and Schedule of Works Excel template** solves a specific quoting bottleneck that costs small contractors time and margin:
 
-1. **Select Your Trade Rates & Target Profit Margin (`01_Setup`)**: Pick your active trade pricing profile from the dropdown menu. Enter your target **Overhead & Profit (OHP %)**, **Contingency %**, **Preliminaries recovery mode**, and **UK VAT rate**.
-2. **Copy and Paste Your Building Quantities (`04_Project_Estimate`)**: Paste your item codes (`Takeoff_Item_Code`) and drawing measurements (`Measured_Quantity`) straight into the sheet. The engine automatically matches every line to its labour, material, plant, and item-level waste rates.
-3. **Add Site Preliminaries & Client Provisional Sums (`05_Adjustments`)**: Type in job-specific site setup costs (scaffolding weeks, muck-away skips, temporary welfare) and homeowner allowances (kitchen units, sanitaryware, bifold doors).
-4. **Check Your Profit Floor & Export the Client Quote (`06` to `08`)**: Confirm your breakeven floor and net cash profit in `06_Internal_Estimate`, verify all green audit lights in `08_Checks`, and print the client-safe schedule from `07_Customer_Estimate` straight to PDF.
-
----
-
-## Free Web Demo vs. Full Reusable Local Excel Workbook
-
-The browser demo is built for a quick 60-second test drive. When you are quoting live residential jobs—and want to save your own trade rates, compare subcontractors, and export clean client quotes without paying monthly software fees—step up to the full local workbook:
-
-| Capability | Free Online Web Calculator | Full Local Excel Workbook (**One-Time Purchase · 30-Day Guarantee**) |
+| Estimating Challenge (What You Are Trying to Do) | Standard Blank Spreadsheet (The Risk) | Automated UK Builders Costing Workbook (The Solution) |
 | :--- | :--- | :--- |
-| **Best For** | Quick single-job logic check in your browser | Unlimited live extensions, loft conversions & refurb tenders |
-| **Custom Trade & Subcontractor Rate Library** | Fixed sample rates | Save, edit, and switch unlimited regional subcontractor rate cards |
-| **Item-by-Item Material Waste & Overrides** | Basic demo | Full 3-tier waste engine (Manual Override → Item Master → Global Default) |
-| **Desensitized Homeowner PDF Quote (`07_Customer_Estimate`)** | Summary only | Client-safe schedule with prelims & OHP automatically absorbed to £0.01 |
-| **6-Point Anti-Error Audit (`08_Checks`)** | Not included | Auto-catches missing rates, unregistered codes & trial balance gaps |
-| **Commercial Privacy & Ongoing Cost** | Browser session | **100% offline local file** — pay once, reuse forever, zero SaaS fees |
-
-> **One missed brickwork waste allowance or haggled skip line costs £2,000–£5,000+.** This plug-and-play workbook pays for itself on your very first quote.
->
-> **[📥 Download the Full UK Residential Construction Estimating Excel Workbook (One-Time Purchase · 30-Day No-Questions-Asked Guarantee)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)**
+| **Comparing Subcontractor Quotes** | Retyping dozens of labour and material rows by hand and hoping no `SUM` range breaks | Switch the active contractor dropdown in `01_Setup` to re-price the entire tender across Labour, Materials, Subcontract, and Plant in 1 second |
+| **Calculating Brick, Tile & Timber Waste** | Guessing a flat percentage at the bottom, underfunding high-waste materials | Applies item-level waste multipliers to drawing quantities before calculating material spend (with per-line manual override) |
+| **Recovering Skips, Scaffolding & Welfare** | Listing prelims at the bottom where homeowners haggle them off | Tracks prelims transparently internally while mathematically absorbing them across client-facing work rates |
+| **Knowing Your True Profit vs. Breakeven** | Confusing markup with margin and losing sight of net cash profit | Auto-builds a full commercial waterfall separating Prime Cost (breakeven), OHP, Contingency, and Provisional Sums |
+| **Sending a Professional Homeowner Quote** | Manually deleting secret margin columns via "Save As" and risking accidental cost leaks | Auto-generates a separate, desensitized `07_Customer_Estimate` tab that hides your day rates and profit % while matching internal totals to £0.01 |
+| **Catching Broken Formulas & Missing Prices** | Sending a fixed-price quote and praying you didn't miss a row or leave a rate blank | Runs a continuous **6-Point Anti-Error Audit (`08_Checks`)** flagging unpriced codes, zero-value rates, and any balance gap before you send |
+| **Adding New Schedule of Works Lines** | Inserting rows mid-sheet breaks cell references or drops lines outside the total | Uses modern Excel dynamic spill arrays (`LET`, `XLOOKUP`, `FILTER`) that expand automatically the moment you paste new items |
 
 ---
 
-## Construction Estimating Spreadsheet Comparison: Manual DIY Quotes vs. Automated BOQ Engine
+## Who This Is Built For & Real-World Scenarios
 
-| Construction Quoting & Job Costing Task | Standard Blank Excel Spreadsheets & Manual Quotes | Automated UK Residential Costing Excel Template |
+This toolkit is designed for hands-on people in construction who want **clear commercial numbers and a professional quote without enterprise software bloat**:
+
+- **Small & Domestic UK Builders (`Builders Quote Template UK` / `Job Costing Spreadsheet`):** Hands-on builders pricing £50k–£500k extensions, conversions, and renovations who want to lock in net profit before signing JCT homeowner contracts.
+- **Tradespeople Stepping Into Main Contracting (`Beginner Construction Estimating Spreadsheet`):** Bricklayers, carpenters, and plumbers taking on their first full turnkey builds who need a structured **Schedule of Works framework** so hidden costs never slip through the cracks.
+- **Extension & Loft Conversion Specialists (`House Extension Cost Calculator`):** Contractors quoting single-storey rear extensions, double-storey wrap-arounds, and dormer lofts who need repeatable labour and material breakdowns.
+- **Junior Quantity Surveyors & Freelance Estimators (`BOQ Excel Template`):** Professionals managing multiple regional subcontractor rate cards who want a clean, zero-maintenance workbook.
+- **Self-Builders & Property Renovators (`House Building Cost Calculator`):** Project owners who want a bottom-up construction budget to sense-check builder tenders and spot missing provisional sums.
+
+### 3 Everyday Situations Where This Workbook Pays for Itself Immediately
+1. **Sunday-Night Extension Quote in Under 15 Minutes:** Paste measured foundations, cavity walls, flat warm roof, and plasterboarding into `04_Project_Estimate`. Walk into Monday's client meeting with a clean, itemized PDF quote instead of a rough lump-sum email.
+2. **Backup Subcontractor Reality Check:** Your regular groundworks crew is booked out and the backup crew is 15% pricier. Switch the contractor profile in `01_Setup` and see the exact impact on your net margin in seconds—*before* you commit to a fixed price.
+3. **Go / No-Go Margin Check:** Before tying up your team for 16 weeks during peak season, check `06_Internal_Estimate` to verify your exact cash profit after skips, scaffolding, and contingency—so you only take jobs worth building.
+
+*Honest Scope Note:* Purpose-built for UK domestic construction, extensions, refurbishments, and small new builds. It is **not** intended for multi-million-pound civil highways contracts, multi-user cloud ERPs, or 3D BIM polygon takeoff.
+
+---
+
+## Free Web Demo vs. Full Offline Excel Workbook
+
+Use the free browser demo to verify the logic on a quick test job. When you are quoting live residential projects—and want to save your own regional trade rates, protect your commercial data offline, and export homeowner-ready quotes without paying monthly SaaS fees—step up to the full local Excel workbook:
+
+| Capability | Free Online Web Demo | Full Local Excel Workbook (One-Time Purchase) |
 | :--- | :--- | :--- |
-| **Updating Subcontractor Rates Across a Tender** | Typing new labour and material prices into dozens of rows by hand and hoping no `SUM` formula breaks | Switch the contractor dropdown in `01_Setup` to re-price all groundwork, brickwork, carpentry, and M&E rows in under 1 second |
-| **Calculating Material Cutting & Breakage Waste** | Applying a single rough percentage at the bottom, underfunding high-waste items like facing bricks, porcelain tiles, and C24 joists | Applies item-specific waste multipliers to raw measurements before multiplying by supplier unit prices |
-| **Protecting Scaffolding, Skip Hire & Prelims** | Listing scaffolding, skips, and supervision as separate lines at the bottom—inviting clients to haggle them off | Mathematically absorbs site preliminaries and overhead into billable trade unit rates so every m² built covers your site costs |
-| **Adding New Schedule of Works Items** | Inserting rows mid-sheet often breaks cell references or drops new items outside the final total range | Modern Microsoft 365 / Excel 2021+ dynamic array formulas expand automatically the moment you paste new lines |
-| **Creating a Homeowner-Ready Quote Schedule** | Hours of deleting internal margin columns via "Save As", risking accidental leaks of your cost base | Generates a separate, client-safe quotation tab automatically while keeping your trade rates and profit strictly private |
+| **Best For** | 60-second logic test in your browser | Unlimited live extensions, loft conversions & refurb tenders |
+| **Custom Regional Trade & Subbie Rate Library** | Fixed sample rates | Save, edit, and switch unlimited regional subcontractor rate cards |
+| **3-Tier Item Material Waste Engine** | Basic demo | Full hierarchy: Manual Override > Master Item Default > Global Default |
+| **Client-Safe Homeowner PDF Quote (`07_Customer_Estimate`)** | Summary only | Full itemized schedule with prelims & OHP absorbed automatically to £0.01 |
+| **6-Point Anti-Error Audit (`08_Checks`)** | Not included | Auto-flags missing rates, unregistered codes & balance mismatches |
+| **Commercial Privacy & Ongoing Cost** | Temporary browser session | **100% offline `.xlsx` file** — pay once, own forever, zero monthly fees |
+
+One missed brickwork waste allowance or haggled skip line easily costs £2,000–£5,000. You get a complete, reusable estimating system for a single one-time payment—backed by a **30-day money-back guarantee** on the product page.
+
+**[View Full Screenshots, Details & Download the Complete Excel Workbook on Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
-## Who This Is For: Construction Estimating Templates by Role & Trade
+## Beyond Quoting: Protect Your Margin After You Win the Job
 
-This workbook is built for hands-on professionals who want **big-company estimating accuracy without spending months learning enterprise software**:
+Winning a well-priced job is Step 1. Protecting that profit once site work begins—when supplier invoices lag behind actual progress and client variations creep in—is Step 2.
 
-- **Small & Domestic Builders (`Builders Quote Template UK` & `Job Costing Spreadsheet`)**: Hands-on builders pricing £50k–£500k residential jobs who need a fast, repeatable **building quote template** to lock in net profit before signing JCT homeowner contracts.
-- **Home Extension & Loft Conversion Contractors (`House Extension Cost Calculator` & `Renovation Pricing Sheet`)**: Trade contractors quoting single-storey rear extensions, double-storey wrap-arounds, dormer loft conversions, and garage conversions who want instant **labour and material cost breakdowns**.
-- **First-Time Estimators & Subcontractors Moving into Main Contracting (`Beginner Construction Estimating Spreadsheet`)**: Bricklayers, carpenters, and tradespeople pricing their first turnkey projects who need a structured **schedule of works checklist** so no hidden site costs are forgotten.
-- **Freelance Estimators & Junior Quantity Surveyors (`BOQ Excel Template` & `Tender Schedule Workbook`)**: Estimating professionals managing multiple regional subcontractor rate cards who want a clean, zero-maintenance **bill of quantities pricing workbook**.
-- **Self-Builders, Property Flippers & Homeowners (`House Building Cost Calculator` & `Refurbishment Budget Tracker`)**: Project owners who want a bottom-up **construction budget spreadsheet** to sense-check builder quotes and spot missing provisional sums before work starts on site.
+At **Theseus Workshop**, our goal is to give small and mid-sized contractors a modular, cost-friendly set of offline Excel decision tools so you never have to overpay for complex enterprise ERP suites:
 
-*Scope Note*: Purpose-built for UK domestic construction, extensions, refurbishments, and new-build homes. Not intended for multi-million-pound civil highways contracts, multi-user cloud ERPs, or 3D BIM polygon takeoff.
+| Project Stage | Theseus Workshop Toolkit | What It Protects | Access |
+| :--- | :--- | :--- | :--- |
+| **Stage 1: Pre-Contract Pricing & Quoting** *(This Repo)* | **UK Residential Construction Estimating & Quote Engine** | Locks in accurate item-level waste, subcontractor rate swaps, absorbed prelims, breakeven floor, and a homeowner-safe quote **before you sign**. | **[Full Workbook (One-Time Purchase)](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)** |
+| **Stage 2: Monthly On-Site Cost Control** *(Free Companion)* | **Monthly Construction CVR & Site Accruals Tracker** | Takes your winning baseline budget from Stage 1 and tracks real profit, unbilled site accruals, variation risk, and Estimate at Completion (EAC) **every month on site**. | **[Free ($0+ Pay What You Want)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** |
 
----
-
-## Real-World Building Scenarios: How Busy Contractors Price Jobs Without an Estimating Department
-
-### Scenario 1: Pricing a Rear House Extension or Loft Conversion in Under 15 Minutes
-Instead of staring at a blank screen on Sunday night, paste your measured square meters of foundations, cavity walling, flat warm roof, and plasterboarding into `04_Project_Estimate`. The workbook pulls matching labour, material, and plant rates automatically, adds item-level cutting waste, and outputs both your internal cost sheet and the homeowner's clean PDF quote.
-
-### Scenario 2: Comparing Two Subcontractor Quotes Before Submitting a Tender
-When your usual groundworks or roofing crew is booked out, you often have to bring in a pricier subcontractor. Rather than re-typing the whole estimate, switch the active contractor profile in `01_Setup`. You see immediately how the new crew's rates shift your total tender price and net profit margin—letting you adjust your quote before sending it out.
-
-### Scenario 3: Checking If a Fixed-Price Job Is Actually Worth Taking
-Before tying up your crew on a 16-week refurbishment during peak season, paste the quantities in and check `06_Internal_Estimate`. You immediately see your exact breakeven floor in pounds (£), cash going to subcontractors vs. materials, and clear net profit left after site preliminaries and contingency.
+> **New to Theseus Workshop?** You can also grab our **[Free ($0+ Pay What You Want) Monthly Construction CVR & Accruals Excel Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** anytime to experience how clean and practical our local Excel workbooks feel on your own desktop.
 
 ---
 
-## Why I Built This Construction Costing Engine
+## Questions, Bug Reports & Ongoing Updates
 
-Most domestic building estimates between £100,000 and £500,000 lose money before the first digger arrives on site. That happens because small builders are forced to choose between bloated enterprise software that takes months to learn and fragile DIY spreadsheets where measurements, waste, and trade prices are typed into the same cell.
+This estimating workbook is a core flagship product at Theseus Workshop. It is **actively maintained and continuously refined** based on real builder feedback—fixing edge-case bugs, expanding UK residential work sections, and keeping formulas rock-solid across Excel updates.
 
-On a recent £260,000 double-storey extension, a builder added a flat 15% markup to an all-in square-meter brickwork rate. However, narrow rear access required small-dumper hire, and the chosen facing bricks had a 10% cutting waste rate instead of the standard 5%. Because the builder used a single combined rate, £4,200 in extra brick wastage and £3,800 in extra plant hire were never billed to the job. The quote won the work, but after 5 months on site, the builder walked away with a 3.4% net return instead of the planned 16%, wiping out his working cash flow.
+- **Ask a workflow or estimating question:** [Join Q&A Discussions (Schedule of Works, rates, prelims, quotes)](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Request a work section or feature:** [Suggest improvements & ideas](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or formula edge case:** [Open the UK residential costing issue form](https://github.com/HyVoid/UK-residential-construction-estimating/issues/new?template=bug-report.yml)
+- **Follow version improvements:** [View product updates & maintenance notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-I built this **UK residential construction estimating workbook** so any builder or beginner can prevent that mistake in 60 seconds. By keeping physical building measurements separate from trade price lists, calculating waste per material, and folding site preliminaries into client unit rates automatically, the spreadsheet does the commercial heavy lifting for you.
-
----
-
-## The Business Logic & Methodology: How This Spreadsheet Protects Your Profit (In Plain English)
-
-You do not need an accounting degree to run a profitable building company, because the commercial guardrails are already wired into the cells:
-
-### 1. Separating Building Measurements from Trade Prices (Fixing the Markup vs. Margin Trap)
-- **The Objective Fact**: Adding a 20% markup to £100,000 of costs only gives you a 16.67% profit margin (£20,000 profit divided by £120,000 revenue). Worse, if you type one blended price per m² into a cell, you lose visibility over materials, labour, tool hire, and subcontract shifts whenever supplier prices spike.
-- **How the Tool Protects You**: The workbook splits every task into four buckets: **Labour, Materials, Subcontractors, and Plant Hire**. Physical measurements stay fixed while rates pull dynamically from your library—update timber or brick prices once, and every quote recalculates instantly.
-
-### 2. Automatic Item-by-Item Material Waste Multipliers (Stopping Silent Cash Leaks)
-- **The Objective Fact**: If a drawing shows 100 m² of brickwork or roof tiling, cuts around openings and pallet breakage mean you actually have to purchase 105 to 115 m². On a £200,000 job, forgetting to price cutting waste silently drains £3,000–£6,000 straight out of your take-home profit.
-- **How the Tool Protects You**: Every item code carries its own waste percentage (with manual override support). Paste 100 m² of drawing takeoff, and the workbook automatically prices the true purchase volume required on site.
-
-### 3. Proportional Overhead & Preliminaries Absorption (Preventing Client Price Haggling)
-- **The Objective Fact**: Homeowners gladly pay for walls, roofs, and kitchens—they hate paying for skips, scaffolding, portable toilets, and site supervision. Listing £12,000 of preliminaries and £25,000 of builder's profit as exposed lines at the bottom invites clients to demand discounts or "order their own skips."
-- **How the Tool Protects You**: `07_Customer_Estimate` mathematically absorbs your site preliminaries, contingency, and target profit proportionally across visible work sections. The client sees a clean, itemized quote matching your internal sum down to £0.01, while your operating margin stays completely shielded.
+*When reporting a costing issue, please include the work section, unit, rate input, and expected vs. actual result using anonymized figures (never share live client names or addresses).*
 
 ---
 
-## Questions, Feedback & Product Updates
-
-This costing workbook is actively maintained around UK residential building quotes, measured work, trade costs, and client-facing estimates.
-
-- **Questions & workflow fit:** [Ask about measurements, Schedule of Works, labour/material rates, subcontractors, preliminaries, or builder's quotes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas & improvements:** [Suggest missing residential work sections, cost rules, or quote outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a technical problem:** [Open the UK residential costing issue form](https://github.com/HyVoid/UK-residential-construction-estimating/issues/new?template=bug-report.yml)
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-
-*When reporting a costing issue, please mention the work section, unit, rate input, and expected vs. actual result using anonymized figures (never post live client quotes or addresses).*
-
----
-
-## About Theseus Workshop — Plug-and-Play Local Excel Decision Toolkits
-
-**Theseus Workshop** builds lightweight, affordable, locally stored Excel decision toolkits for builders, contractors, and business operators who want **executive-level commercial clarity in minutes**—without bloated enterprise software or recurring monthly subscriptions.
-
-- [📥 **Get the Full UK Residential Construction Estimating Excel Workbook (One-Time Purchase · 30-Day Guarantee)**](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README)
-- [🎁 **Pair It With Our Free ($0+ PWYW) Monthly Construction CVR & Accruals Excel Template**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)
-- [🌐 **Try the Free Browser-Based UK Construction Costing Calculator First**](https://hyvoid.github.io/UK-residential-construction-estimating/)
-- [🛠️ **Browse All Plug-and-Play Construction & Business Decision Toolkits at Theseus Workshop**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
-
----
-
-## Technical Details
+## Technical Details & Worked Commercial Example
 
 <details>
-<summary>For technical reviewers, Excel practitioners, and collaborators (Architecture, Traps, Worked Example, Formulas & Validation Rules)</summary>
+<summary>For technical reviewers, Quantity Surveyors, and Excel practitioners (Architecture, 3 Detailed Estimating Traps, Worked Hertfordshire Example, Dynamic Formulas & Validation Rules)</summary>
 
 ### Workbook Architecture
 
-The system operates across four distinct functional layers across eight worksheets. Data flows strictly in one direction ($\text{Configuration} \rightarrow \text{Master Data} \rightarrow \text{Calculation} \rightarrow \text{Output}$), eliminating circular references and safeguarding data integrity:
+The workbook operates across four functional layers and eight worksheets. Data flows strictly in one direction ($\text{Configuration} \rightarrow \text{Master Data} \rightarrow \text{Calculation} \rightarrow \text{Output}$), eliminating circular references and protecting audit integrity:
 
 ```text
 [01_Setup] (Global Parameters & Contractor Switcher)
@@ -214,8 +194,8 @@ The system operates across four distinct functional layers across eight workshee
 
 | Layer | Worksheet Name | Operational Responsibility | Input / Formula Type |
 | :--- | :--- | :--- | :--- |
-| **01. Control** | `01_Setup` | Holds all global configuration variables, company metadata, target margins, and contractor dropdown triggers. | User Inputs & Dynamic Lists |
-| **02. Master Data** | `02_Item_Master` | Establishes the standard WBS, trade codes (`GW`, `MAS`, `CAR`, etc.), units of measure, and default material waste. | Master Taxonomy (Static / Append) |
+| **01. Control** | `01_Setup` | Holds global configuration variables, company metadata, target margins, and contractor dropdown triggers. | User Inputs & Dynamic Lists |
+| **02. Master Data** | `02_Item_Master` | Establishes standard WBS, trade codes (`GW`, `MAS`, `CAR`, etc.), units of measure, and default material waste. | Master Taxonomy (Static / Append) |
 | **02. Master Data** | `03_Rate_Library` | Maintains multi-contractor cost vectors across Labour, Material, Subcontract, and Plant. | Relational Pricing Tables |
 | **03. Calculation** | `04_Project_Estimate` | Primary workspace. Ingests takeoff quantities, evaluates effective waste, matches contractor rates, and aggregates direct cost lines. | Single-Point Dynamic Spill Arrays |
 | **03. Calculation** | `05_Adjustments` | Isolates site preliminaries, scaffold/skip durations, and client provisional allowances. | Structured Item Schedules |
@@ -225,15 +205,16 @@ The system operates across four distinct functional layers across eight workshee
 
 ---
 
-### Three Traps That Catch Even Experienced Estimators
+### Real-World Case Study: How One Missed Waste & Access Shift Wiped Out 12.6% Margin
+
+On a £260,000 double-storey extension, a small contractor applied a flat 15% markup onto a single blended square-metre brickwork rate from a previous job. However, narrow rear access required small-dumper hire, and the client's chosen facing bricks produced 10% cutting waste instead of the standard 5%. Because the quote used one blended rate, £4,200 in extra brick wastage and £3,800 in extra plant hire were never captured. The quote won the job—but after five months on site, the builder walked away with a 3.4% net return instead of the planned 16%.
+
+Below are the exact mathematical mechanisms built into the workbook to prevent these three core traps:
 
 #### Trap 1: Blended Subcontractor Rate Compression
-1. **Decision Made**: An estimator applies an aggregate historical rate of £85.00/$\text{m}^2$ to a $140\,\text{m}^2$ blockwork and brickwork package, assuming labor and materials will average out based on a previous job.
-2. **The Unnoticed Fault**: The project uses specialized handmade water-struck facing bricks (£1,150/1,000 bricks) rather than standard engineering bricks (£450/1,000 bricks), while the site is down an unpaved narrow lane requiring manual hod-carrying.
-3. **Flaw Impact**: The actual material cost jumps to £62.00/$\text{m}^2$ and labor climbs to £48.00/$\text{m}^2$, totaling £110.00/$\text{m}^2$ direct cost.
-4. **Why Reasoning Is Flawed**: Aggregated rates obscure shifts in resource ratios. Masonry is rarely a 50/50 split; material inflation and site logistics decouple labor and procurement velocity.
-5. **Corrected Approach**: Unbundle direct costs into four distinct vectors (Labour, Material, Subcontract, Plant) linked directly to the specific contractor's rate library.
-6. **Corrected Outcome**: The true cost is flagged at £110.00/$\text{m}^2$ direct cost, pricing the line at £15,400 instead of £11,900, protecting £3,500 of net cash.
+- **Flawed Decision:** Applying a historical blended rate of £85.00/$\text{m}^2$ to $140\,\text{m}^2$ of masonry when handmade water-struck facing bricks (£1,150/1,000 bricks) and manual hod-carrying push actual direct cost to £110.00/$\text{m}^2$ (£62.00 material + £48.00 labour).
+- **Financial Impact:** £3,500 net cash loss on a single trade line (£15,400 actual vs. £11,900 priced).
+- **Workbook Fix:** Unbundles direct costs into four vectors (Labour, Material, Subcontract, Plant) mapped by composite key (`Contractor|ItemCode`).
 
 <details>
 <summary>View Multi-Vector Rate Matching Logic</summary>
@@ -254,15 +235,10 @@ The system operates across four distinct functional layers across eight workshee
 ```
 </details>
 
----
-
 #### Trap 2: Uncompounded Waste on Net Quantities
-1. **Decision Made**: For a ground-floor slab and cavity wall, the estimator measures $100\,\text{m}^2$ of floor tiling and $80\,\text{m}^2$ of facing brickwork from the CAD drawing, applying a standard 5% overall budget contingency at tender summary.
-2. **The Unnoticed Fault**: Diagonal tile patterns on an L-shaped room generate 12% offcut waste; facing bricks around staggered openings yield 8% waste.
-3. **Flaw Impact**: The contractor under-orders materials by $7\,\text{m}^2$ of tile and $6.4\,\text{m}^2$ of masonry, forcing emergency replenishment at premium short-batch prices and halting tile setters for three days.
-4. **Why Reasoning Is Flawed**: Waste is physical geometry, not commercial financial contingency. Financial contingency cannot replenish missing pallets of batch-matched tiles.
-5. **Corrected Approach**: Calculate net procurement volume prior to unit pricing using a tiered hierarchy: $\text{Manual Override \%} > \text{Master Item Baseline \%} > \text{Global Default \%}$.
-6. **Corrected Outcome**: Procurement volumes accurately scale to $112\,\text{m}^2$ for tiles and $86.4\,\text{m}^2$ for bricks, eliminating emergency freight and site downtime.
+- **Flawed Decision:** Measuring $100\,\text{m}^2$ of diagonal floor tiling (12% real waste) and $80\,\text{m}^2$ of facing brickwork (8% real waste) from CAD drawings, relying on a flat 5% tender contingency.
+- **Financial Impact:** Under-ordering by $7\,\text{m}^2$ of tiles and $6.4\,\text{m}^2$ of bricks, causing emergency short-batch freight fees and three days of site downtime.
+- **Workbook Fix:** Applies tiered item-level waste before unit pricing: $\text{Manual Override \%} > \text{Master Item Baseline \%} > \text{Global Default \%}$.
 
 <details>
 <summary>View Effective Waste Determination Logic</summary>
@@ -284,15 +260,10 @@ The system operates across four distinct functional layers across eight workshee
 ```
 </details>
 
----
-
 #### Trap 3: Transparent Preliminary Items Negotiated Away by Clients
-1. **Decision Made**: The contractor includes scaffolding (£6,500), temporary toilet/site welfare (£1,800), and site supervisor management (£9,000) as explicit line items on the client quotation.
-2. **The Unnoticed Fault**: The client argues: *"I don't want to pay £1,800 for a portaloo and your scaffolding quote is higher than my friend paid; take those lines off or I'll find another builder."*
-3. **Flaw Impact**: To secure the contract, the contractor strikes £8,300 of preliminaries from the contract, intending to "absorb it into general profits."
-4. **Why Reasoning Is Flawed**: Site preliminaries are rigid direct operating expenses, not discretionary markup. Striking the line does not reduce site welfare or scaffold hire costs.
-5. **Corrected Approach**: Maintain absolute internal visibility of preliminaries in `05_Adjustments` and `06_Internal_Estimate`, but dynamically absorb them into the client-facing schedule via proportional markup distribution across physical work sections.
-6. **Corrected Outcome**: The client receives a clean schedule of work with all preliminaries and overheads mathematically embedded into trade unit rates, making logistics non-negotiable.
+- **Flawed Decision:** Exposing scaffolding (£6,500), temporary welfare (£1,800), and supervision (£9,000) as separate client quote lines, prompting the homeowner to demand £8,300 be removed to win the contract.
+- **Financial Impact:** Operating expenses do not disappear when crossed off a quote—striking them cuts straight out of take-home profit.
+- **Workbook Fix:** Isolates preliminaries internally in `05_Adjustments` and `06_Internal_Estimate`, then absorbs them proportionally across physical work sections in `07_Customer_Estimate`.
 
 <details>
 <summary>View Proportional Markup Absorption Logic</summary>
@@ -313,19 +284,19 @@ The system operates across four distinct functional layers across eight workshee
 
 ---
 
-### Example Scenario: Hertfordshire Extension & Loft Conversion
+### Worked Example: Hertfordshire Extension & Loft Conversion
 
 #### 1. Raw Inputs (`01_Setup` & `04_Project_Estimate`)
-- **Project**: $45\,\text{m}^2$ Ground-Floor Wrap-Around Extension + Rear Dormer Loft Conversion.
-- **Contractor Selected**: `Apex_Builders_Herts`
-- **Global Parameters**: Default Waste = $5.0\%$, Prelims Mode = Fixed (`05_Adjustments`), OHP = $15.0\%$, Contingency = $5.0\%$, VAT = $20.0\%$.
-- **Key Measured Takeoffs**:
+- **Project:** $45\,\text{m}^2$ Ground-Floor Wrap-Around Extension + Rear Dormer Loft Conversion.
+- **Contractor Selected:** `Apex_Builders_Herts`
+- **Global Parameters:** Default Waste = $5.0\%$, Prelims Mode = Fixed (`05_Adjustments`), OHP = $15.0\%$, Contingency = $5.0\%$, VAT = $20.0\%$.
+- **Key Measured Takeoffs:**
   - `GW-001` (Strip foundation excavation): $24.0\,\text{m}^3$
   - `GW-002` (Ready-mix concrete C20/25 poured): $16.5\,\text{m}^3$ (Standard waste $5.0\%$)
   - `MAS-001` (Facing brickwork 102.5mm skin): $68.0\,\text{m}^2$ (Manual override waste: $8.0\%$)
   - `STL-001` (Structural Steel Universal Beams fabricated & hoisted): $1.85\,\text{t}$
   - `ROO-001` (Concrete interlocking roof tiles): $52.0\,\text{m}^2$ (Standard waste $8.0\%$)
-- **Adjustments Entered (`05_Adjustments`)**:
+- **Adjustments Entered (`05_Adjustments`):**
   - Independent Scaffolding (10-week rental): £4,800.00
   - Site Waste Clearance (4x 8-yard skips): £1,440.00
   - Temporary Site Welfare & Secure Storage: £1,250.00
@@ -352,11 +323,11 @@ $$\begin{aligned}
 \text{Project Target Gross Margin} &= \frac{£163,928 - £119,940}{£163,928} = \mathbf{26.83\%} \quad (\text{includes Provisional Sums})
 \end{aligned}$$
 
-#### 4. Analytical Interpretation & Recommendation
-- **Markup Multiplier**: Proportional absorption factor applied to client items:
+#### 4. Client-Facing Translation (`07_Customer_Estimate`)
+- **Proportional Absorption Multiplier:**
   $$\text{Markup Factor} = \frac{£163,928 - £20,000}{£112,450} = 1.27993$$
-- **Client Facing Translation**: The client sees `MAS-001` priced at $£95.00 \times 1.27993 = \mathbf{£121.59/\text{m}^2}$, yielding a line sum of £8,929.57.
-- **Decision Outcome**: The builder tenders at **£163,928.00 + VAT (£196,713.60 gross)**. Zero individual preliminary items are exposed to line-by-line client cross-examination, and the company's £23,988 commercial cushion (OHP + Contingency) remains protected.
+- **Client Line Rate:** The homeowner sees `MAS-001` priced at $£95.00 \times 1.27993 = \mathbf{£121.59/\text{m}^2}$, yielding a line total of £8,929.57.
+- **Commercial Outcome:** The builder tenders at **£163,928.00 + VAT (£196,713.60 gross)** with zero exposed preliminary lines and a fully protected £23,988 commercial cushion (OHP + Contingency).
 
 ---
 
@@ -438,7 +409,7 @@ $$\begin{aligned}
 | Worksheet | Cell / Range | Rule Target | Validation Rule | Error Behavior |
 | :--- | :--- | :--- | :--- | :--- |
 | `01_Setup` | `$C$5` | Active Contractor | Dropdown list bound to `='01_Setup'!$F$4#` | Rejects unregistered contractor names. |
-| `01_Setup` | `$C$6:$C$11` | Financial Percentages | Number validation: $\ge 0.0\%$ and $\le 100.0\%$ | Prevents negative or mathematically catastrophic tax/markup inputs. |
+| `01_Setup` | `$C$6:$C$11` | Financial Percentages | Number validation: $\ge 0.0\%$ and $\le 100.0\%$ | Prevents negative or invalid tax/markup inputs. |
 | `02_Item_Master` | `A4:A500` | Master Item Code | Unique text string; duplicates audited in `08_Checks` | Flags warning in governance board if master key is duplicated. |
 | `04_Project_Estimate` | `A4:A500` | Takeoff Item Code | Must exist in `02_Item_Master!A4:A500` | Displays `"⚠️ Unregistered Code"` in description and triggers audit failure in `08_Checks`. |
 | `04_Project_Estimate` | `B4:B500` | Measured Quantity | Numeric value $\ge 0$ | Formula suppresses calculations if quantity is omitted or non-numeric. |
@@ -449,19 +420,20 @@ $$\begin{aligned}
 
 ---
 
-## Companion Construction & Property Toolkits in This Series
+## More Offline Construction & Business Decision Toolkits from Theseus Workshop
 
-Build a complete, offline commercial toolkit around your residential projects:
+**Theseus Workshop** builds lightweight, affordable, locally stored Excel decision toolkits for SME contractors and business operators who want **executive-level commercial clarity in minutes**—without paying recurring monthly fees for bloated enterprise software.
 
-- **[Free ($0+ PWYW) Construction Monthly CVR & Accruals Excel Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** — *Free Companion!* Track true forecast profit, site accruals, variation risk, and EAC margin drift every month once construction starts.
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? Connect lead estimation, job execution, and actual cost tracking.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does a residential development project remain bankable? Screen comparables, build costs, and profit-on-cost thresholds.
+- **[Browse All Plug-and-Play Construction & Business Toolkits at Theseus Workshop](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)**
+- **[Free ($0+ PWYW) Construction Monthly CVR & Accruals Excel Template](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** — Track true forecast profit, site accruals, variation risk, and EAC margin drift every month once construction starts.
+- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Identify which contractor projects and clients are truly profitable after all actual job costs.
+- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Determine the maximum bankable land acquisition price across comparables, build costs, and profit-on-cost targets.
 - **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Evaluate multifamily renovation returns under financing and operating scenarios.
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Calculate property value across multiple valuation methods with tax and CapEx modeling.
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? Forecast weekly/monthly liquidity across jobs and supplier payment terms.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast weekly and monthly liquidity across jobs and supplier payment terms.
 
 <details>
-<summary>Explore 20+ More Business, E-Commerce & Finance Excel Decision Toolkits from Theseus Workshop</summary>
+<summary>Explore 20+ More Business, E-Commerce & Finance Excel Decision Toolkits</summary>
 
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure multi-currency trade profitability across cross-border operations.
 - **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — Compare lending scenarios using risk-adjusted borrower and collateral assumptions.
