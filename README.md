@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # UK Residential Construction Estimating Excel Template, Builders Costing Spreadsheet & Free House Extension Quote Calculator
 
 <img width="1116" height="790" alt="UK Residential Construction Estimating Excel Template Dashboard" src="https://github.com/user-attachments/assets/ef19083b-5749-48f9-a64e-ce3f13936127" />
