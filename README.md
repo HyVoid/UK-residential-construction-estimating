@@ -17,7 +17,7 @@ We built this **UK residential construction estimating Excel template** and **fr
 
 > ### Start Here: Verify the Logic Free or Explore the Full Offline Workbook
 >
-> - **Test the estimating logic in 60 seconds (Free, No Signup):** [Launch the Free Browser-Based UK Building Quote Calculator](https://hyvoid.github.io/UK-residential-construction-estimating/) or [inspect the 8-tab layout in Google Sheets](#spreadsheet-preview).
+> - **Test the estimating logic in 60 seconds (Free, No Signup):** [Launch the Free Browser-Based UK Building Quote Calculator](https://hyvoid.github.io/UK-residential-construction-estimating/).
 > - **Ready for live residential tenders offline?** [View Full Walkthrough, Screenshots & Get the Complete 8-Tab Excel Workbook on Theseus Workshop](https://theseusworkshop.com/l/arnghy?utm_source=github&utm_medium=GitHub%20README) — one-time purchase, zero monthly SaaS fees, 100% local offline file.
 
 ---
@@ -74,13 +74,6 @@ Designed for busy builders, sole traders, and small teams—not Excel programmer
 
 ---
 
-## Spreadsheet Preview
-
-Want to inspect the 8-tab architecture, rate library, internal commercial waterfall, and desensitized client quote before deciding? Browse a read-only preview in Google Sheets:
-
-**[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1ZHLhSVekkB-s3p9X6T03heVHA71k5-Sp/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Compatibility Note on Preview:** Google Sheets may show occasional `#NAME?` messages due to dynamic-array syntax differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the downloaded `.xlsx` file. Open the local workbook in **Microsoft 365, Excel 2021/2024, or modern WPS Office** for full automated performance.
 
 ---
 
