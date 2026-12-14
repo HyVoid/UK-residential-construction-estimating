@@ -36,3 +36,16 @@ body:
       description: Briefly describe your input (unit, quantity, rate) and what happened.
     validations:
       required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the smallest repeatable sequence using anonymized quantities and rates.
+      placeholder: |
+        1. Open the relevant worksheet.
+        2. Enter anonymized sample quantities and rates.
+        3. Run the estimate.
+        4. Observe the unexpected result.
+    validations:
+      required: true
