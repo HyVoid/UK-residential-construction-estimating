@@ -431,7 +431,7 @@ Theseus Workshop turns established business and operational logic into practical
 These related workbooks cover adjacent stages of residential construction management, contractor profitability, and property planning:
 
 - **[Monthly Construction CVR & Site Accruals Tracker (Free / $0+ PWYW)](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=upsell_estimating_readme)** — Stage 2 on-site companion: uses your winning estimate baseline to track actual monthly profit, unbilled site accruals, variation risk, and Estimate at Completion (EAC).
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Identifies which contractor projects and clients are truly profitable once all actual labour, material, and overhead costs are recorded.
+- **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Identifies which contractor projects and clients are truly profitable once all actual labour, material, and overhead costs are recorded.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts weekly and monthly cash liquidity across active construction projects, stage payments, and supplier terms.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Determines maximum viable land acquisition cost across comparables, build budgets, and profit-on-cost targets.
 - **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Estimates finished property value across multiple valuation methods with tax and CapEx modeling.
