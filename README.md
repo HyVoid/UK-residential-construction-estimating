@@ -434,7 +434,7 @@ These related workbooks cover adjacent stages of residential construction manage
 - **[construction-Contractor-Estimating](https://github.com/HyVoid/construction-Contractor-Estimating)** — Identifies which contractor projects and clients are truly profitable once all actual labour, material, and overhead costs are recorded.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts weekly and monthly cash liquidity across active construction projects, stage payments, and supplier terms.
 - **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — Determines maximum viable land acquisition cost across comparables, build budgets, and profit-on-cost targets.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — Estimates finished property value across multiple valuation methods with tax and CapEx modeling.
+- **[Real-Estate-Valuation](https://github.com/HyVoid/Real-Estate-Valuation)** — Estimates finished property value across multiple valuation methods with tax and CapEx modeling.
 
 ---
 
